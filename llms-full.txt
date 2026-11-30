@@ -1,5 +1,97 @@
 # AIO対策ナビ 全記事
 
+# MCP・A2A・UCP・ACP・AP2の違い|AIエージェントの共通ルールを図解
+URL: https://aio.shiokonbu.com/aio/ai-agent-protocols/
+更新: 2026-11-30
+
+MCP・A2A・UCP・ACP・AP2 は、どれも **AIエージェント(人の代わりに調べたり、予約したり、買ったりするAI)が、ほかのものとつながるための共通ルール** です。ちがいは「何とつながるか」です。**MCP は道具やデータ、A2A はほかのAIエージェント、UCP と ACP はお店のレジ、AP2 は支払いの承認** とつながります。
+
+お使いにたとえると、AIエージェントは「**買い物や用事を頼まれた人**」です。その人が仕事をするには、①道具を使う(MCP)、②ほかのお使いの人と連絡を取る(A2A)、③お店で注文する(UCP・ACP)、④「本人がこれを買うのを OK した」と証明する(AP2)、が必要です。それぞれに「みんなで決めた共通のやり方」があるから、はじめての道具やお店でもとまどわずに済みます。ただし本物のお使いとちがって、AIエージェントは決めた範囲のことしかできず、大事な場面(支払いなど)では人の確認を入れるように作られています。
+
+略語が増えて「結局どれが自分に関係あるの?」と困っている人に向けて、5つのちがいと、マーケティングやサイト運営の担当者がいま知っておくことを、各社の公式発表(2026年11月30日に確認)で説明します。
+
+## 5つの共通ルールは、何がちがう? [初級]
+
+[図] 図1 5つの共通ルールを「お使い」にたとえると
+
+| 略語 | 正式な名前 | 何と何をつなぐ? | お使いでいうと | 作ったところ・発表 |
+|---|---|---|---|---|
+| [MCP](/glossary/mcp/) | Model Context Protocol | AI と、道具・データ | 道具をつなぐ差し込み口 | Anthropic、2024年11月 |
+| A2A | Agent2Agent Protocol | AIエージェントどうし | ほかのお使いの人との連絡 | Google、2025年4月 |
+| ACP | Agentic Commerce Protocol | AI と、お店(ChatGPT) | お店の共通の注文票 | OpenAI と Stripe、2025年9月 |
+| AP2 | Agent Payments Protocol | AI と、支払いの承認 | 本人の委任状 | Google、2025年9月 |
+| [UCP](/glossary/ucp/) | Universal Commerce Protocol | AI と、お店(Google の AI) | お店の共通の注文票 | Google ほか、2026年1月 |
+
+いちばん土台になるのが MCP で、ほかの4つは、その上で「AIどうし」「買い物」「支払い」に話をしぼった決まりです。どれも、だれでも中身を見て使える、ひらかれたルールとして公開されています。
+
+## それぞれ、どんなもの? [初級]
+
+### MCP:AIと道具をつなぐ差し込み口
+
+MCP は、Claude や ChatGPT などの AI を、Search Console・GA4・社内のデータなどの道具につなぐための共通のつなぎ方です。USB-C のように、一度 MCP の形で作れば、対応したいろいろな AI から使えます。Anthropic が2024年11月に発表し、2025年12月に、いろいろな会社が参加する団体 Agentic AI Foundation(Linux Foundation の基金)に預けました([Anthropic、2025年12月9日](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation))。くわしくは「[MCPとは?](/glossary/mcp/)」で説明しています。
+
+### A2A:AIエージェントどうしの連絡の決まり
+
+A2A は、ちがう会社が作った AIエージェントどうしが、おたがいに「何ができるか」を知らせ合い、仕事を頼み合うための決まりです。それぞれのエージェントは「Agent Card」という自己紹介の紙(JSON というデータの形)を出します。Google が2025年4月9日に発表しました([Announcing the Agent2Agent Protocol (A2A)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/))。今は MCP と同じ Agentic AI Foundation で育てられています([A2A プロジェクトのブログ、2026年8月27日](https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/))。
+
+MCP との分担は、**MCP は「AI と道具」、A2A は「AI と AI」** です。
+
+### ACP:ChatGPTの中で買うための注文票
+
+ACP は、ChatGPT の中で、チャットを出ずに商品を買える「Instant Checkout」のために、OpenAI と決済会社の Stripe が一緒に作った決まりです。2025年9月29日の発表では、まず米国の利用者が、米国の Etsy のお店から1つずつ買える形で始まり、Shopify のお店は「近日」とされていました([OpenAI「Buy it in ChatGPT」](https://openai.com/index/buy-it-in-chatgpt/)、[Stripe の発表](https://stripe.com/newsroom/news/stripe-openai-instant-checkout))。OpenAI は、お店は売れたときに手数料を払うが、**手数料は ChatGPT の検索結果の順番には影響しない** と説明しています。
+
+### UCP:GoogleのAIの中で買うための注文票
+
+UCP は、Google の AI モードや Gemini の中で買い物ができるようにする決まりで、Google が Shopify・Etsy・Wayfair・Target・Walmart と一緒に作り、2026年1月に発表しました。2026年11月時点で、対象は米国・カナダ・オーストラリアの一部のお店です。くわしくは「[UCPとは?](/glossary/ucp/)」で説明しています。
+
+### AP2:「本人がOKした」ことを証明する委任状
+
+AP2 は、AIエージェントが人の代わりに支払うときに、**「本人が、この買い物を、この条件で OK した」ことを、あとから確かめられる形で残す** ための決まりです。Google が2025年9月16日に発表し、Adyen・American Express・Mastercard・PayPal・JCB など60を超える会社が参加しました([Google Cloud Blog](https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol))。
+
+この証明を「Mandate(委任状)」と呼びます。「1万円以下なら、この靴を買っていい」のように最初に頼んだ内容と、実際にカートに入った商品と値段を、改ざんできない電子の署名で残します。AP2 は A2A や MCP、UCP と組み合わせて使えるように作られています。
+
+## マーケ担当・サイト運営者は、何をすればいい? [中級]
+
+2026年11月時点で、**日本の中小企業のサイトが、この5つに今すぐ対応しなければならないことはありません**。UCP も ACP も、日本のお店はまだ対象になっていません。
+
+そのうえで、今からできることは次の3つです。
+
+1. **商品やサービスの情報を、ページに文字で正確に書く**:値段・在庫・送料・対応地域など。AIエージェントがすすめるかどうかは、これまでどおり、AI が読める情報で決まります([LLMO対策のチェックリスト](/aio/llmo-checklist/))
+2. **AI のボットを止めていないか確かめる**:検索用の AI クローラーを robots.txt で止めていると、AI はページを読めません([AIクローラーのrobots.txt設定](/aio/ai-crawler-robots-txt/))
+3. **ネットショップなら、使っているサービスの対応を見ておく**:Shopify のように UCP・ACP の両方の発表に名前がある会社もあります。自分で作るより、使っているショップのしくみが対応するのを待つほうが早いことが多いです
+
+### 当サイトでの使い方(実例)
+
+当サイトは、5つのうち **MCP を毎日の仕事で使っています**。AI(Claude)を MCP で Search Console と GA4 につなぎ、検索語ごとの順位や、AI アシスタントからの訪問の数を読ませています。たとえば「[AIO効果測定レポートの雛形](/aio/aio-report-template/)」の記入例の数字(2026年11月の表示約1,100回・平均約28位など)は、この方法で集めました。一方、当サイトは商品を売っていないので、UCP・ACP・AP2 は使っていません。
+
+## 仕様を読むときのポイントは? [上級]
+
+- **見つけ方の決まり**:A2A はエージェントの自己紹介(Agent Card)、UCP はお店の `/.well-known/ucp` の一覧(マニフェスト)で、相手が何をできるかを知る。どちらも「決まった場所に、決まった形の JSON を置く」考え方で、robots.txt や llms.txt と似ている
+- **重なりと組み合わせ**:UCP は REST API・MCP・A2A のどれでもやり取りでき、AP2 とも組み合わせられると説明されている([Under the Hood: UCP](https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/))。AP2 の公式サイトは、AP2 を A2A と UCP の拡張と位置づけている([ap2-protocol.org](https://ap2-protocol.org/))
+- **支払いの情報の扱い**:ACP では Stripe が「Shared Payment Token」というトークンを出し、カード番号そのものはお店にも AI にも渡さない形にしている(Stripe の発表)。UCP も、支払い手段と処理を分けてトークンで渡す
+- **売り手の責任**:ACP・UCP とも、注文・支払い・配送の責任と顧客データはお店に残る、と説明している
+- **変わりやすさ**:どれも2024〜2026年に生まれた若いルールで、名前や機能の追加が続いている。たとえば AP2 の委任状の呼び名は、Google の発表(Intent Mandate・Cart Mandate)と、今の公式サイトの説明(Checkout Mandate・Payment Mandate)で変わっている。記事や資料を読むときは、日付を必ず確かめる
+
+## よくある質問
+
+### MCPとA2Aの違いは?
+
+MCP は AI と道具・データをつなぐ決まり、A2A は AIエージェントどうしをつなぐ決まりです。たとえば「Search Console のデータを読む」は MCP、「旅行の予約係の AI に、ホテル探しを別の AI へ頼ませる」は A2A です。両方を組み合わせて使うこともあります。
+
+### UCPとACPはどちらに対応すればいい?
+
+2026年11月時点では、日本のお店はどちらも対象になっていません。対象の国で売っているなら、Google の AI で売りたいなら UCP、ChatGPT で売りたいなら ACP です。Shopify など、使っているネットショップのサービスが対応するかを先に確かめるのが近道です。
+
+### AIエージェントの共通ルールに対応すると、AIにすすめられやすくなる?
+
+すすめられるかどうかを決めるルールではありません。どの商品やページをすすめるかは、AI が読める情報の中身で決まります。OpenAI も、ACP の手数料は検索結果の順番に影響しないと説明しています。共通ルールは、すすめられたあとの「買う」「予約する」を AI の中で進めやすくするものです。
+
+### AP2とは何の略?
+
+Agent Payments Protocol(エージェント・ペイメンツ・プロトコル)の略です。AIエージェントが人の代わりに支払うとき、本人が OK した内容を改ざんできない形で残し、お店や決済会社が安心して取引できるようにするための決まりです。
+
+---
+
 # AIOの勉強方法|資格はある?無料で読める公式資料と学ぶ順番
 URL: https://aio.shiokonbu.com/aio/aio-learning-resources/
 更新: 2026-11-30
@@ -443,6 +535,102 @@ AIO対策のお金は、大きく5つの形に分かれます。
 ### 費用をかければAIに必ず引用される?
 
 いいえ。AIの答えはその都度変わり、外から引用を約束することはできません。「必ず引用されます」「上位を保証します」と言う会社には注意してください。
+
+---
+
+# UCPとは?GoogleのAIで買い物できる仕組みと日本のお店への影響
+URL: https://aio.shiokonbu.com/glossary/ucp/
+更新: 2026-11-30
+
+UCP(ユー・シー・ピー、Universal Commerce Protocol)は、**Google の AI モードや Gemini などのAIが、お店のシステムと決まった形でやり取りして、利用者が AI の画面のまま商品を買えるようにする共通ルール** です。2026年1月に Google が発表しました。2026年11月時点で使えるのは、**米国・カナダ・オーストラリアの、一部のお店の商品** です。
+
+お使いにたとえると、AI は「**買い物を頼まれた人**」、UCP は **どのお店のレジでも使える「共通の注文票」** です。お店ごとに注文のしかたがちがうと、お使いの人は毎回とまどいます。注文票の書き方が決まっていれば、はじめてのお店でも「この商品を、この数、この支払い方法で」と同じ紙で頼めます。ただし本物のお使いとちがって、最後に「買う」を決めるのは利用者本人で、商品を売る責任と、お客さんの情報はお店に残ります。
+
+この記事では、UCP のしくみ、お店が参加する条件、日本のお店にいま関係があるか、よく一緒に出てくる MCP・A2A・ACP・AP2 との違いを、Google の公式情報(2026年11月30日に確認)で説明します。
+
+## UCPで、何ができるようになる? [初級]
+
+[図] 図1 UCPで買い物が進む流れ
+
+これまで、AI に「軽くて防水のスニーカーを探して」と聞くと、AI はおすすめを答え、買うときはお店のサイトに移動する必要がありました。UCP に対応したお店なら、**AI の画面の中で、カートに入れて支払いまで進められます**。
+
+Google の説明では、UCP でやり取りするのは次のようなことです([Under the Hood: Universal Commerce Protocol](https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/)、2026年1月11日)。
+
+- **商品をさがす**:AI がお店の商品の情報を読む
+- **カートに入れる**:2026年3月から、複数の商品を一度に入れられるようになった
+- **支払う**:支払い情報は安全な形(トークン)にして渡す
+- **注文を管理する**:注文の状態を確かめる
+
+利用者がこれを使える場所は、Google 検索の **AI モード** と **Gemini** です(Gemini のアプリは「近日」とされています)。AIモードそのものについては「[AIモードとは?](/aio/google-ai-mode/)」で説明しています。
+
+## だれが作った?日本で使える? [初級]
+
+UCP は Google が作り、**Shopify・Etsy・Wayfair・Target・Walmart** が一緒に開発しました。ほかにも Adyen・American Express・Mastercard・Stripe・Visa など20社以上が賛同しています(同上)。だれでも中身を見られる、ひらかれたルールです。
+
+**日本のお店は、2026年11月時点では対象になっていません**。Google の Merchant Center のヘルプでは、対象は米国・カナダ・オーストラリアの商品で、しかも「一部のお店(select merchants)」から順に始める早期アクセスとされています([About the Universal Commerce Protocol (UCP) and UCP-powered checkout feature on Google](https://support.google.com/merchants/answer/16837055)、2026年11月30日確認)。当サイトで、Google の UCP の公式ページ5つ(開発者向けの説明・発表ブログ・更新の発表・始め方・Merchant Center ヘルプ)を2026年11月30日に読み比べましたが、日本で使えるという記載はどこにもありませんでした。
+
+日本のお店が今すぐ何かを変える必要はありません。ただ、AI の中で買い物が完結する流れは広がっているので、**商品の情報を正確に、AI が読める形で出しておく** ことは、今からできる準備です。
+
+## お店が参加するには、何が必要? [中級]
+
+対象の国のお店が参加するには、Google の説明では次の準備が必要です([Getting started with Universal Commerce Protocol on Google](https://developers.google.com/merchant/ucp)、2026年11月30日確認)。
+
+1. **Google Merchant Center のアカウント** があり、商品データを登録している
+2. 参加の条件を読み、**関心フォーム(interest form)を出す**
+3. UCP の **技術的なつなぎこみ** をする(お店のシステムに、決まった形の窓口を作る)
+4. **Google Pay & Wallet Console のアカウント** を作る
+
+商品データでは、`native_commerce` の属性で「この商品は AI の中で買える」と指定した商品だけに「購入」のボタンが出ます。支払いは、2026年11月時点では Google Wallet に登録されたカードだけです。
+
+お店のシステムが UCP に対応すると、`/.well-known/ucp` という場所に「**このお店でできること**」を書いた一覧(JSON というデータの形)を置きます。AI はこれを読んで、そのお店で何ができるかを知ります。サイトの入口に robots.txt を置くのと似た考え方です([AIクローラーのrobots.txt設定](/aio/ai-crawler-robots-txt/))。
+
+### 宿泊・飲食にも広がる
+
+Google は、UCP を買い物以外にも広げると発表しています。宿泊(ホテルの予約)は AI モードで受付を始めていて、飲食(料理の注文)は「近日」とされています(Getting started with UCP on Google、2026年11月30日確認)。
+
+## MCP・ACP・AP2とは、何がちがう? [中級]
+
+UCP と一緒に、よく似た略語が出てきます。全体の比較は「[MCP・A2A・UCP・ACP・AP2の違い](/aio/ai-agent-protocols/)」にまとめていますが、ひとことで言うと次のとおりです。
+
+| 略語 | ひとことで | 作ったところ |
+|---|---|---|
+| [MCP](/glossary/mcp/) | AI と、道具・データをつなぐ共通の差し込み口 | Anthropic(2024年11月) |
+| UCP | AI と、お店のレジをつなぐ共通の注文票(Google の AI 向け) | Google ほか(2026年1月) |
+| ACP | AI と、お店のレジをつなぐ共通の注文票(ChatGPT 向け) | OpenAI と Stripe(2025年9月) |
+| AP2 | 「本人がこの買い物を OK した」ことを証明する委任状 | Google(2025年9月) |
+
+UCP は、MCP・A2A・AP2 と組み合わせて使えるように作られています。たとえば、UCP のやり取りは、ふつうのAPI(システムどうしの窓口)のほか、MCP の形でも行えます(Under the Hood: UCP)。
+
+## UCPの仕様を、もう少しくわしく [上級]
+
+- **見つけ方**:お店は `/.well-known/ucp` に JSON の一覧(マニフェスト)を置き、対応している機能(商品・カート・支払い・注文など)を書く。AI はそれを読んで、使える機能を判断する
+- **つなぎ方**:REST API、MCP、A2A のどれでもやり取りできる。ほかのルールには変換の部品(アダプタ)を用意するとしている
+- **支払い**:支払いの「手段」(カードなど)と、支払いを「処理するところ」を分けて扱い、カード番号そのものではなくトークンを渡す
+- **売り手の責任**:お店が Merchant of Record(売り手として責任を持つ立場)のままで、お客さんのデータもお店が持つ
+- **2026年3月19日の追加**:複数商品のカート(Cart)、商品の最新情報を取る Catalog、会員の特典をつなぐ Identity Linking([AI shopping gets simpler with Universal Commerce Protocol updates](https://blog.google/products-and-platforms/products/shopping/ucp-updates/))。同じ発表で、Salesforce・Stripe などがそれぞれのしくみで UCP に対応する予定とされた
+- **今後の予定**:配送の追跡や返品など、買ったあとの手続き(Getting started with UCP on Google のロードマップ)
+
+### AIOとの関係
+
+UCP は、AI の答えの中で「どの商品をすすめるか」を決めるルールではありません。決めるのは、これまでどおり AI が読んだ商品の情報とページの中身です。Google は、AI モードに出るために特別な対策は必要ないとしています([AI features and your website](https://developers.google.com/search/docs/appearance/ai-features))。UCP は、**すすめられたあとに、AI の中で買いやすくする** ためのしくみだと考えると、AIO 対策との関係を整理しやすくなります。
+
+## よくある質問
+
+### UCPとは何の略?
+
+Universal Commerce Protocol(ユニバーサル・コマース・プロトコル)の略です。AI とお店のシステムが、商品・カート・支払い・注文の情報を決まった形でやり取りするための、ひらかれたルールです。
+
+### 日本のお店はUCPに対応する必要がある?
+
+2026年11月時点では、日本は対象の国に入っていないので、今すぐの対応は必要ありません。Merchant Center に商品データを正しく登録し、商品の情報をページに文字で正確に書いておくことが、将来の準備になります。
+
+### UCPとACPの違いは?
+
+どちらも「AI の中で買い物をする」ための共通ルールです。UCP は Google が中心になって作り、Google の AI モードや Gemini で使われます。ACP(Agentic Commerce Protocol)は OpenAI と Stripe が作り、ChatGPT の中で買う「Instant Checkout」で使われています。
+
+### UCPとMCPの違いは?
+
+MCP は、AI を道具やデータにつなぐための、いちばん土台になるつなぎ方です。UCP は、その上で「買い物」に話をしぼった決まりです。UCP のやり取りは MCP の形でも行えるので、競争する関係ではなく、組み合わせて使う関係です。
 
 ---
 
@@ -909,6 +1097,9 @@ Google は「AI Overviews や AIモードに出るための追加の条件や、
 つまり、このサイトは今、2番目の関門で止まっています。公開して日が浅いサイトでは、AIモード向けの工夫より先に、**インデックスに登録されるのを待つこと・登録されやすくすること** がいちばん大事だとわかります。登録が進んだら、AIモードでの表示をこの記事で報告します。
 
 ## Search Consoleではどう見える? [中級]
+
+なお、米国などでは AI モードの中で商品を買えるしくみ(UCP)も始まっています。くわしくは「[UCPとは?](/glossary/ucp/)」で説明しています。
+
 
 AIモードからの表示とクリックは、Search Console の「検索パフォーマンス」の **「ウェブ」の中にまとめて数えられます**。AIモードだけを取り出す絞り込みはありません。Google のヘルプ([表示回数、掲載順位、クリック数とは](https://support.google.com/webmasters/answer/7042828?hl=ja)、2026年11月10日に確認)の数え方は次のとおりです。
 
@@ -4538,7 +4729,7 @@ Google 検索(AI Overviews・AIモードをふくむ)では使われていない
 
 # MCPとは?AIとツールをつなぐ仕組みをSEO・AIOの実例で図解
 URL: https://aio.shiokonbu.com/glossary/mcp/
-更新: 2026-11-09
+更新: 2026-11-30
 
 MCP(エム・シー・ピー)は、**AI を、ほかの道具やデータにつなぐための「みんなで決めた共通のつなぎ方」** です。正式な名前は Model Context Protocol(モデル・コンテキスト・プロトコル)といいます。
 
@@ -4657,6 +4848,10 @@ USB-C のたとえで言うと、**知らない人からもらった USB メモ�
 | スコープの最小化 | 権限を広くわたしすぎると、被害が大きくなる | 必要な権限(スコープ)だけを求める・わたす |
 
 自分で作らない場合でも、導入する窓口が「どの権限を求めているか」「データをどこに送るか」は、かならずたしかめてください。
+
+### MCPと、A2A・UCPなどほかの共通ルールの関係
+
+MCP のほかにも、AIエージェントどうしをつなぐ A2A、AI の中で買い物をするための UCP・ACP、支払いの承認を証明する AP2 などの共通ルールがあります。ちがいは「[MCP・A2A・UCP・ACP・AP2の違い](/aio/ai-agent-protocols/)」で比べています。
 
 ## よくある質問
 
