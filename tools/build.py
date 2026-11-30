@@ -280,7 +280,7 @@ def head(title, desc, path, extra_ld=(), og_type="website", noindex=False):
     if STEPS:
         nav.append(("/roadmap/", "ロードマップ"))
     nav_html = "".join(f'<a href="{h}"{" aria-current=\"page\"" if path.startswith(h) else ""}>{esc(t)}</a>' for h, t in nav)
-    cta = '<a class="hd-cta" href="/aio-checker/">無料AIO診断</a>' if checker_ready() else ""
+    cta = '<a class="hd-cta" href="/aio-checker/">無料AIOチェック</a>' if checker_ready() else ""
     return f"""<!doctype html>
 <html lang="{SITE['lang']}">
 <head>
