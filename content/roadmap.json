@@ -130,7 +130,9 @@
             "/ads/ads-seo-aio/",
             "/cost/aio-cost/",
             "/aio/aio-strategy-template/",
-            "/aio/aio-learning-resources/"
+            "/aio/aio-learning-resources/",
+            "/aio/ai-agent-protocols/",
+            "/glossary/ucp/"
           ],
           "links": []
         }

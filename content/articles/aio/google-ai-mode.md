@@ -100,6 +100,9 @@ Google は「AI Overviews や AIモードに出るための追加の条件や、
 
 ## Search Consoleではどう見える? [中級]
 
+なお、米国などでは AI モードの中で商品を買えるしくみ(UCP)も始まっています。くわしくは「[UCPとは?](/glossary/ucp/)」で説明しています。
+
+
 AIモードからの表示とクリックは、Search Console の「検索パフォーマンス」の **「ウェブ」の中にまとめて数えられます**。AIモードだけを取り出す絞り込みはありません。Google のヘルプ([表示回数、掲載順位、クリック数とは](https://support.google.com/webmasters/answer/7042828?hl=ja)、2026年11月10日に確認)の数え方は次のとおりです。
 
 | 数字 | AIモードでの数え方 |
