@@ -809,11 +809,50 @@ LINEヤフーの別の調査でも、検索を使う人の約8割が1日1回以�
 
 まとめると、日本では **「知る」はSNS、「確かめる」は検索、「わからないことを聞く」はAI** という使い分けが、若い人ほどはっきりしています。
 
+## 決算から見ると、お金はSNSに移っている? [中級]
+
+利用者の調査だけでなく、会社の決算(3か月ごとの売上の報告)と広告費の調査も見ました。たとえでいうと、町のお店が **案内所に置くチラシ(検索広告)と、通りの看板(SNS広告)のどちらにお金を使っているか** を見るようなものです。
+
+[図] 図3 決算と広告費の調査で見たお金の流れ。数字の出典は本文にあります
+
+**1. 広告のお金は、SNSのほうが速く増えている**
+
+- **米国**:2025年のネット広告費で、SNSの広告(1,177億ドル、前年より32.6%増)が、検索の広告(1,142億ドル、11.0%増)を初めて上回りました(IAB・PwC、[Internet Advertising Revenue Report](https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/)、2026年4月発表、2026年11月30日に確認)。
+- **日本**:2025年のネット広告の媒体費(広告を出す場所に払うお金)では、検索連動型広告(検索結果に出る広告)が1兆2,814億円で、種類別ではまだいちばん大きい(38.7%)ものの、伸びは7.4%でした。動画広告は21.8%増で初めて1兆円を超え、SNSなどのソーシャル広告は18.7%増の1兆3,067億円です(電通ほか「2025年 日本の広告費 インターネット広告媒体費 詳細分析」、[電通デジタル](https://www.dentsudigital.co.jp/news/release/services/2026-0305-000300)、2026年3月5日発表、2026年11月30日に確認)。ソーシャル広告は「どこに出したか」で数えた別の分け方なので、検索や動画の数字とは一部重なります。
+
+**2. それでも検索は小さくなっていない**
+
+- **Google**:2026年7〜9月の検索の売上は633億ドルで、前年より12%増えました。ただ、前の年の同じ時期(15%増)より伸びは落ち、アナリスト(株の専門家)の予想にも届きませんでした。一方で CEO のピチャイ氏は「検索の回数の伸びは、この5年でいちばん高い」と話しています。AIモードの検索は、まだ広告でお金をかせぎにくいことも説明されました([Alphabet 2026年第3四半期決算](https://abc.xyz/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf)、[CEOのコメント](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/)、2026年10月28日、2026年11月30日に確認)。
+- **LINEヤフー**:2026年7〜9月の検索広告は424億円で、前年より1.7%減りました。5四半期続けて減っていますが、減り方は小さくなっています。会社は理由の1つに、提携サイトでの「検索数の減少」を挙げています。一方で、LINE公式アカウントの広告は11.7%増えました([LINEヤフー 2026年度第2四半期 決算説明会資料](https://www.lycorp.co.jp/ja/ir/library/presentations/main/015/teaserItems2/02/linkList/02/link/jp2026q2_presentation.pdf)、2026年11月5日、2026年11月30日に確認)。
+
+**3. SNSの会社も、みんなが伸びているわけではない**
+
+- **Meta(Facebook・Instagram)**:2026年7〜9月の広告の売上は631億ドルで26%増。広告1件あたりの値段が14%上がり、動画(リール)を見る時間が伸びたと説明しています([Meta 2026年第3四半期決算](https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html)、2026年10月21日)。
+- **Pinterest** は売上12%増、**Snap(Snapchat)** は広告の売上が4%増にとどまりました([Pinterest](https://www.sec.gov/Archives/edgar/data/0001506293/000150629326000151/q3-26xpressrelease.htm)、[Snap](https://investingnews.com/snap-inc-announces-third-quarter-2026-financial-results/)、2026年10〜11月)。お金が集まっているのは、SNSの中でも動画とAIのおすすめが強い大手です。
+
+**4. 「検索から来る人」が減りはじめた会社がある**
+
+掲示板型SNSの **Reddit** は、広告の売上が54%増えた一方で、「検索からの訪問が7〜9月に大きく減り、月末にかけて減り方が速くなった」と株主への手紙に書きました。CEO は決算説明会で、いちばんの原因は AI Overviews や AIモード で、「AIの答えは訪問を生まない」と話したと報じられています([PPC Land](https://ppc.land/reddit-ad-revenue-gains-54-to-847m-as-daily-users-stall-at-130-3m/)、2026年10月29日の決算の報道、2026年11月30日に確認)。
+
+**5. AIは、もう広告を売る大きさになった**
+
+OpenAI は、ChatGPT を毎週使う人が12億人になったと発表しています([OpenAI DevDay 2026](https://openai.com/index/devday-2026-recap/)、2026年9月)。ChatGPT の広告は、始めて200日たたずに年10億ドルのペースに届きました([OpenAI](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/)、2026年8月31日)。
+
+### 決算からの考察
+
+決算を並べると、**「SNSが検索に勝った」より「検索とSNSの両方の中で、AIが答える・AIがすすめる形に変わっている」** と読むのが正確です。
+
+- 広告のお金は、米国ではSNSが検索を追い抜きました。動画とAIのおすすめで、SNSを見る時間が伸びたからです。
+- 検索の回数は減っていません。ただ、AIが答えを先に出すので、**検索から各サイトへ来る人は減りやすく** なっています(Reddit、LINEヤフーの提携サイト)。
+- だから中小企業にとっては、「検索をやめてSNSへ」ではなく、**検索でもAIの答えに名前が出るようにする(AIO)** ことと、**見て選ぶ分野ならSNSの動画で知ってもらう** ことの2つが大事になります。
+
+これは決算から読んだ当サイトの考えで、各社がそう言っているわけではありません。各社の言い方は上の出典で確かめてください。
+
 ## お客さんはどう動く?SNSで知って、検索で確かめる [初級]
 
 データをつなげると、お客さんの動きはこうなります。通りでうわさを聞いた人も、行く前には案内所で場所や営業時間を確かめます。
 
-[図] 図3 お客さんがお店や商品を選ぶ流れ。SNSで知り、検索やAIで確かめ、比べて決める
+[図] 図4 お客さんがお店や商品を選ぶ流れ。SNSで知り、検索やAIで確かめ、比べて決める
 
 1. **SNSで知る**:おすすめに流れてきた動画で、お店や商品を見かける
 2. **検索・AIで確かめる**:「店名 営業時間」「商品名 口コミ」「〇〇 料金」と調べる。AIに「〇〇ってどう?」と聞く
@@ -882,6 +921,8 @@ SNSと検索の比べ方そのものも、変わりはじめています。Googl
 - TikTok を検索に使う人:[Adobe Express](https://www.adobe.com/express/learn/blog/using-tiktok-as-a-search-engine)(米国の消費者807人、2026年)
 - 日本のメディアの使い方:[総務省 情報通信政策研究所](https://www.soumu.go.jp/menu_news/s-news/01iicp01_02000130.html)(13〜79歳1,800人、2025年12月1〜7日)
 - 日本の調べものの道具:[メディアリーチ調べ(Web担当者Forum)](https://webtan.impress.co.jp/n/2025/04/24/49058)(18〜65歳1,200人、2025年4月9日)
+- 決算:[Alphabet](https://abc.xyz/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf)・[Meta](https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html)・[LINEヤフー](https://www.lycorp.co.jp/ja/ir/library/presentations/main/015/teaserItems2/02/linkList/02/link/jp2026q2_presentation.pdf)(いずれも2026年7〜9月期)
+- 広告費:[IAB・PwC](https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/)(米国2025年)・[電通ほか](https://www.dentsudigital.co.jp/news/release/services/2026-0305-000300)(日本2025年)
 - 日本の問い合わせ前の行動:[LINEヤフーコミュニケーションズ(PR TIMES)](https://prtimes.jp/main/html/rd/p/000000051.000152561.html)(18〜79歳1,066人、2026年6月16〜23日)
 
 ## よくある質問
@@ -897,6 +938,10 @@ SNSと検索の比べ方そのものも、変わりはじめています。Googl
 ### SNSと検索、少ない時間ならどちらからやる?
 
 まず検索からがおすすめです。Googleビジネスプロフィールと、料金・よくある質問を書いた公式サイトは、一度整えれば毎日見つけてもらえます。SNSは、知ってもらう力は強い一方で、投稿を続けないと流れて見えなくなります。検索の土台を作ってから、続けられる量でSNSを足してください。
+
+### 広告費はSNSに移っている?
+
+米国では移っています。2025年はSNSの広告費が検索の広告費を初めて上回りました。日本では、検索連動型広告がまだ種類別でいちばん大きいものの、動画広告やSNSの広告のほうが速く伸びています。ただ、Google の検索の売上も12%増えていて、検索が小さくなったわけではありません。
 
 ### AI検索の時代に、SNSはもっと大事になる?
 
