@@ -1216,4 +1216,32 @@ cards_fig("aio-cost-ranges", "公開料金の集計で見たAIO対策の費用�
     ("f-g", "自分でやる", ["無料の道具で始められる", "かわりに時間がかかる"]),
 ], numbered=False, gap=6)
 
+
+# ---- 「AIO効果測定レポートの雛形」(ガイドブックの掲載を毎月報告する)
+steps_fig("aio-report-sections", "AIO効果測定レポートの5つの欄:1今月のまとめを3行で、2検索の数字(Search Consoleの表示・クリック・順位と生成AIの表示回数)、3AIからの訪問(GA4のAIアシスタントと参照元)、4定点観測(決めた質問でAIの答えに出たか)、5やったことと来月やること", [
+    ("f-o", "今月のまとめ(3行)", ["よかったこと・悪かったこと・次の一手"]),
+    ("f-b", "検索の数字", ["Search Console:表示・クリック・順位", "生成 AI レポート:AIでの表示回数"]),
+    ("f-b", "AIからの訪問", ["GA4:AI アシスタントのチャネル", "chatgpt.com などの参照元"]),
+    ("f-p", "定点観測", ["決めた質問で、AIの答えに出たか"]),
+    ("f-g", "やったこと・来月やること", ["直した記事と、次に直す記事"]),
+])
+
+# ---- 「AIO戦略の立て方」(お店がガイドブックに紹介されるための作戦)
+steps_fig("aio-strategy-steps", "AIO戦略を立てる5つの手順:1ゴールを決める(問い合わせ何件)、2お客さんがAIに聞く質問を集める、3今の状態を診断する、4勝てる質問から順番を決める、5測り方と見直す日を決める", [
+    ("f-o", "ゴールを決める", ["例:AI経由の問い合わせを月3件"]),
+    ("f-b", "お客さんがAIに聞く質問を集める", ["営業・問い合わせ・Search Console から"]),
+    ("f-b", "今の状態を診断する", ["AIに読まれるか・答えに出ているか"]),
+    ("f-p", "勝てる質問から順番を決める", ["大きな言葉より、細かい困りごと"]),
+    ("f-g", "測り方と見直す日を決める", ["月1回、同じ質問で記録する"]),
+])
+
+# ---- 「AIOの勉強方法」(料理を習う:レシピ本の元になった公式の説明書から)
+cards_fig("aio-learning-sources", "AIOを学ぶための無料の一次資料:Googleの検索セントラル(AI機能とサイト、生成AI向けの最適化ガイド)、Bing Webmaster Blog(AI Performance)、OpenAIのヘルプ(OAI-SearchBotとChatGPT検索)、GEOの論文、llmstxt.org", [
+    ("f-o", "Google 検索セントラル", ["AI features and your website", "生成AI向けの最適化ガイド"]),
+    ("f-b", "Bing Webmaster Blog", ["AI Performance(引用回数)"]),
+    ("f-p", "OpenAI のヘルプ", ["OAI-SearchBot・ChatGPT 検索"]),
+    ("f-w", "GEO の論文(2023年)", ["書き方で何が変わるかの実験"]),
+    ("f-g", "自分のサイトの数字", ["Search Console・GA4"]),
+], numbered=False, gap=6)
+
 print(sorted(os.listdir(OUT)))
