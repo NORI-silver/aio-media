@@ -29,7 +29,7 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## SEO実務
-- [SNSと検索どっちが大事?海外と日本のデータで比べた答え](https://aio.shiokonbu.com/seo/sns-vs-search/): 「検索よりSNSが大事?」に海外と日本の調査データで答えます。検索は今も最大の入口で、SNSは若い人と見た目で選ぶ分野の「知るきっかけ」。伸びているのは生成AI。中小企業の分け方を図解します。
+- [SNSと検索どっちが大事?海外と日本のデータで比べた答え](https://aio.shiokonbu.com/seo/sns-vs-search/): 「検索よりSNSが大事?」に海外と日本の調査とGoogle・Meta・LINEヤフーなどの決算で答えます。検索は今も最大の入口、広告費はSNSへ、伸びているのは生成AI。中小企業の分け方を図解します。
 - [SEOは時間がかかるって本当?効果が出るまでの期間と理由](https://aio.shiokonbu.com/seo/how-long-seo-takes/): SEOは時間がかかるのは本当?Googleの公式説明と調査データ、当サイトの公開直後の実際の記録で、効果が出るまでの期間の目安、時間がかかる4つの理由、待つあいだにやることを解説します。
 - [中小企業のSEO対策|人手も知識もなくてもできる集客・受注の始め方](https://aio.shiokonbu.com/seo/small-business-seo/): 人手も専門知識もない中小企業のためのSEO対策。大きな言葉を追わず、Googleビジネスプロフィール、お客さんの質問に答えるページ、問い合わせの導線の3つに絞って、月数時間で集客と受注を増やす手順を図解します。
 - [canonical(正規URL)とは?書き方と重複ページの正しい整理方法](https://aio.shiokonbu.com/seo/canonical-url/): canonical(正規URL)は、同じ内容のページが複数あるときに検索に出したいURLを伝える仕組みです。書き方、リダイレクトとの使い分け、よくある間違い、Googleの選んだURLの確かめ方を解説します。
