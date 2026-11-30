@@ -128,7 +128,9 @@
             "/aio/how-search-and-ai-work/",
             "/aio/ai-vs-human-access/",
             "/ads/ads-seo-aio/",
-            "/cost/aio-cost/"
+            "/cost/aio-cost/",
+            "/aio/aio-strategy-template/",
+            "/aio/aio-learning-resources/"
           ],
           "links": []
         }
@@ -265,6 +267,7 @@
           ],
           "checks": [],
           "articles": [
+            "/aio/aio-report-template/",
             "/seo/how-long-seo-takes/",
             "/seo/search-console-start/",
             "/glossary/mcp/",
@@ -316,7 +319,8 @@
             "/aio/ai-overviews/",
             "/aio/aio-llmo-geo-aeo-difference/",
             "/aio/ai-vs-human-access/",
-            "/news/ai-search-more-links-2026-10/"
+            "/news/ai-search-more-links-2026-10/",
+            "/aio/aio-report-template/"
           ],
           "links": []
         },
