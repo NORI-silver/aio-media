@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-11-30 / Claude / 新記事 seo/sns-vs-search(SNSと検索どっちが大事?海外・日本の調査+6サイトのGA4チャネル実測)/ 下のPR / 調査の数字は2026年11月30日確認。Pew・総務省の次の年の調査が出たら更新
 - 2026-11-30 / Claude / Nori「MCPやUCPなども記事化」→ 新記事 glossary/ucp と aio/ai-agent-protocols(MCP・A2A・UCP・ACP・AP2の比較) / PR #56 / UCP・ACP の日本対応が発表されたら両記事を更新
 - 2026-11-30 / Claude / 新記事3本(aio-report-template・aio-strategy-template・aio-learning-resources)。guides.md に Nori の新方針(1日複数本・読者の困りごと優先)を追記 / PR #55 / —
 - 2026-11-30 / Claude / 新記事 cost/aio-cost(AIO対策の費用相場。公開料金の集計3つ+当サイトの実費)を公開、ヘッダーの診断ボタンを「無料AIOチェック」に / PR #54 / 公開料金の集計は各社の記事なので、更新されたら数字を見直す

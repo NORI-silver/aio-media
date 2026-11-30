@@ -103,6 +103,7 @@
 | 30 | 用語:エンティティとは | glossary/entity | 未着手 |
 | 31 | SEOは時間がかかる?効果が出るまでの期間(SEO 時間がかかる) | seo/how-long-seo-takes | 公開:content/articles/seo/how-long-seo-takes.md (2026-11-10、Nori さんの依頼) |
 | 32 | 中小企業のSEO対策(中小企業 SEO) | seo/small-business-seo | 公開:content/articles/seo/small-business-seo.md (2026-11-10、Nori さんの依頼。Googleビジネスプロフィールは #24 で深掘り) |
+| 33 | SNSと検索どっちが大事?(SNS 検索 どっち) | seo/sns-vs-search | 公開:content/articles/seo/sns-vs-search.md (2026-11-30、Nori さんの依頼。海外・日本の調査7本と shiokonbu 6サイトの GA4 チャネル実測) |
 
 ## テーマを足し続ける(逆算の前提)
 
