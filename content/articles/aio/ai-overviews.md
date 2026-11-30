@@ -1,8 +1,8 @@
 ---
-title: AI Overviews(AIによる概要)とは?表示される条件と出ない原因
+title: AI Overviewsとは?表示されない原因5つと表示させる方法
 description: GoogleのAI Overviews(AIによる概要)は、検索結果の上にAIの答えと出典リンクを出す機能です。表示される条件、自分のページが出ないときに確かめる5つ、出したくないときの方法を図解でやさしく解説します。
 date: 2026-11-09
-updated: 2026-11-11
+updated: 2026-11-30
 summary: AI Overviews(日本語の画面では「AIによる概要」)は、Google 検索の結果の上に、AIが作った答えと、その答えのもとになったページへのリンクを出す機能です。出るために特別なことは必要なく、Google はふつうに検索結果に出せるページなら対象になるとしています。
 ---
 AI Overviews(エーアイ・オーバービュー)は、**Google で検索したとき、いつもの検索結果の上に、AI が作った「答えのまとめ」と、そのもとになったページへのリンクを出す機能** です。日本語の画面では「**AIによる概要**」と表示されます。日本では2024年8月に始まりました。
@@ -56,7 +56,7 @@ Google が示している条件は、ふつうの検索と同じです。
 
 Google は「AI Overviews や AIモードに出るための追加の条件や、特別な工夫は必要ない」とはっきり書いています。AI 向けの特別なファイルや、専用の書き方もいりません。ただし、条件を満たしても、かならず出るわけではありません。
 
-## 出やすくするには何をする? [中級]
+## AI Overviewsに表示させる方法は? [中級]
 
 裏ワザはありませんが、Google は次のような「ふつうの SEO の基本」をあげています([AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)、[Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide))。
 
@@ -84,7 +84,7 @@ Google は「AI Overviews や AIモードに出るための追加の条件や、
 
 つまりこの記事は、条件の上では AI Overviews に出られる状態になりました。実際に引用されるかは、Search Console の数字がたまってから確かめて、このサイトでお知らせします。
 
-## 自分のページが表示されないときは何を確かめる? [中級]
+## AI Overviewsに表示されないのはなぜ?確かめる5つ [中級]
 
 「AI Overviews に出ない」と感じたら、図書館のたとえで考えると、原因は大きく2つに分かれます。**司書さんがその質問では答えを先に教えない(AI Overviews がそもそも出ない)** か、**答えは教えているが、自分の本が手もとの棚にない・読めない(自分のページが引用の候補にならない)** かです。上から順に確かめると、むだがありません。
 

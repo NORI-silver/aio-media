@@ -16,7 +16,7 @@
 - [AIモードとは?AI Overviewsとの違いとサイト側の対策](https://aio.shiokonbu.com/aio/google-ai-mode/): GoogleのAIモードは、長い質問に会話で答え、出典リンクを出す検索の画面です。しくみ、自分のページを出す4つの条件、Search Consoleでの数え方と除外の設定を公式情報で解説します。
 - [AIに引用されているか確認する方法と無料ツール|AI Overviews](https://aio.shiokonbu.com/aio/ai-citation-tracking/): 自社サイトがAI Overviews・ChatGPT・Perplexityに引用されているかを確認する方法と無料ツールを解説。Search ConsoleとBingのAIレポート、質問リストと記録表、GA4の見方も紹介。
 - [AIクローラーのrobots.txt設定|GPTBotなどの許可とブロック方法](https://aio.shiokonbu.com/aio/ai-crawler-robots-txt/): GPTBot・OAI-SearchBot・ClaudeBot・PerplexityBotなどAIのボットの役割と、robots.txtで許可・おことわりする書き方を、入口の張り紙のたとえと図でやさしく解説します。
-- [AI Overviews(AIによる概要)とは?表示される条件と出ない原因](https://aio.shiokonbu.com/aio/ai-overviews/): GoogleのAI Overviews(AIによる概要)は、検索結果の上にAIの答えと出典リンクを出す機能です。表示される条件、自分のページが出ないときに確かめる5つ、出したくないときの方法を図解でやさしく解説します。
+- [AI Overviewsとは?表示されない原因5つと表示させる方法](https://aio.shiokonbu.com/aio/ai-overviews/): GoogleのAI Overviews(AIによる概要)は、検索結果の上にAIの答えと出典リンクを出す機能です。表示される条件、自分のページが出ないときに確かめる5つ、出したくないときの方法を図解でやさしく解説します。
 - [AIのアクセスと人のアクセスの違いを図解|ログとGA4での見え方](https://aio.shiokonbu.com/aio/ai-vs-human-access/): サイトへのアクセスは、人の閲覧・AIクローラー・AIがその場で読みに来るアクセス・AIの答えから来た人の4種類。お店のたとえと図で、読み方のちがいとログ・GA4での見え方をやさしく解説します。
 - [AIO・LLMO・GEO・AEOの違いとは?呼び方別の意味とやるべき対策](https://aio.shiokonbu.com/aio/aio-llmo-geo-aeo-difference/): AIO・LLMO・GEO・AEOは、どれもAIの答えの中で自社のサイトを紹介してもらうための取り組みです。4つの呼び方の違い、Googleの見解、今日からやる5つの対策を図解でやさしく解説します。
 - [AIに引用される文章の書き方|冒頭で答える型と見出し・FAQ](https://aio.shiokonbu.com/aio/answer-first-writing/): AI検索や検索結果で引用されやすい文章の型を解説します。冒頭で結論を言い切る書き方、問いの形の見出し、FAQの作り方、GEO研究でわかった効く書き方と効かない書き方まで実例つきでまとめます。
