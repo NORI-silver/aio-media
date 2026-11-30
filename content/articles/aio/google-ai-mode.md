@@ -2,7 +2,7 @@
 title: AIモードとは?AI Overviewsとの違いとサイト側の対策
 description: GoogleのAIモードは、長い質問に会話で答え、出典リンクを出す検索の画面です。しくみ、自分のページを出す4つの条件、Search Consoleでの数え方と除外の設定を公式情報で解説します。
 date: 2026-11-10
-updated: 2026-11-29
+updated: 2026-11-30
 summary: AIモードは、Google 検索の中で、長い質問にAIが会話の形で答え、もとになったページへのリンクを出す機能です。自分のページを出すための特別な対策はなく、Google が読めてインデックスに登録され、説明文(スニペット)を出せて、Search Console の「検索の生成 AI 設定」が「含める」になっていることが条件です。
 ---
 AIモードは、**Google 検索の中にある「AIとの相談窓口」で、長い質問にAIが会話の形で答え、答えのもとになったページへのリンクを出す機能** です。日本語では2025年9月9日に始まりました。
@@ -30,6 +30,10 @@ Google のヘルプ([AI モードについて](https://support.google.com/websea
 3. Google アプリのホーム画面の AI モードのアイコンを押す
 
 文字のほか、マイクで話しかけたり、写真を撮って質問したりもできます。日本語版の始まりは [Google Japan Blog「Google 検索の AI モードを日本語で提供開始します」](https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/)(2025年9月9日)で発表されました。
+
+### アメリカではどれくらい使われている?
+
+AIモードはアメリカで先に始まりました。2025年3月に試験として始まり、2025年7月には「アメリカとインドで月1億人以上」、10月には「アメリカで質問の数が3か月で2倍」、2026年7月には「世界で月10億人以上」と Google は説明しています。2026年10月には、AIモードの質問はふつうの検索の平均約3倍の長さだとも説明しました([Alphabet 2026年第3四半期の決算説明](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/))。アメリカでは AIモードの中で商品を買えるしくみ(UCP)も始まっています。数字と事例は「[アメリカのAI検索・AIショッピング事例](/aio/us-ai-search-cases/)」にまとめています。
 
 ## AI Overviewsとはどうちがう? [初級]
 
