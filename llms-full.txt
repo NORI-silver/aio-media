@@ -60,6 +60,15 @@ AP2 は、AIエージェントが人の代わりに支払うときに、**「本
 2. **AI のボットを止めていないか確かめる**:検索用の AI クローラーを robots.txt で止めていると、AI はページを読めません([AIクローラーのrobots.txt設定](/aio/ai-crawler-robots-txt/))
 3. **ネットショップなら、使っているサービスの対応を見ておく**:Shopify のように UCP・ACP の両方の発表に名前がある会社もあります。自分で作るより、使っているショップのしくみが対応するのを待つほうが早いことが多いです
 
+### 海外では、だれがどう使っている?
+
+- **MCP**:Anthropic の発表から4か月後の2025年3月に、競争相手の OpenAI が自社の開発キットで対応し、ChatGPT にも広げると発表しました([TechCrunch、2025年3月26日](https://techcrunch.com/2025/03/26/openai-adopts-rival-anthropics-standard-for-connecting-ai-models-to-data))
+- **ACP**:2025年9月にアメリカの Etsy のお店から ChatGPT の中で買えるようになり、10月にはアメリカ最大の小売チェーン Walmart が、ChatGPT の中で買える形にすると発表しました([Walmart、2025年10月14日](https://corporate.walmart.com/news/2025/10/14/walmart-partners-with-openai-to-create-ai-first-shopping-experiences))
+- **UCP**:Shopify・Etsy・Wayfair・Target・Walmart が Google と一緒に作り、Best Buy・The Home Depot・Macy's や、Visa・Mastercard などの決済会社が賛同しました
+- **AP2**:Mastercard・American Express・PayPal・日本の JCB など60を超える会社が参加を表明しました
+
+アメリカの小売の数字(AI からの訪問が年末商戦で約8倍など)は「[アメリカのAI検索・AIショッピング事例](/aio/us-ai-search-cases/)」にまとめています。
+
 ### 当サイトでの使い方(実例)
 
 当サイトは、5つのうち **MCP を毎日の仕事で使っています**。AI(Claude)を MCP で Search Console と GA4 につなぎ、検索語ごとの順位や、AI アシスタントからの訪問の数を読ませています。たとえば「[AIO効果測定レポートの雛形](/aio/aio-report-template/)」の記入例の数字(2026年11月の表示約1,100回・平均約28位など)は、この方法で集めました。一方、当サイトは商品を売っていないので、UCP・ACP・AP2 は使っていません。
@@ -418,6 +427,115 @@ Search Console の「検索パフォーマンス」で、期間を過去3か月�
 
 ---
 
+# アメリカのAI検索・AIショッピング事例|数字で見る日本の少し先
+URL: https://aio.shiokonbu.com/aio/us-ai-search-cases/
+更新: 2026-11-30
+
+アメリカでは、**AI で調べて、AI の中で買う** 流れがはっきり数字に出ています。Adobe の調べでは、2025年の年末商戦(11〜12月)に、**生成AIからアメリカの小売サイトへの訪問が前年の約8倍(693%増)** になり、**AI から来た人は、ほかの経路から来た人より31%多く購入** しました。Walmart は ChatGPT の中で買える形に、Shopify・Etsy・Target・Walmart は Google の AI の中で買える共通ルールづくりに加わっています。
+
+たとえるなら、アメリカは **新しいお店のしくみが先に始まった「となり町」** です。日本の AI 検索の機能は、アメリカで始まってから数か月〜1年ほどで来ることが多いので、となり町で何が起きて、どのお店がどう対応したかを見ておくと、自分の町に来たときにあわてずにすみます。ただし本物のとなり町とちがって、法律や人気のサービス、買い物の習慣がちがうので、同じことがそのまま起きるとはかぎりません。
+
+この記事では、アメリカを中心にした海外の事例を、各社の公式発表の数字(2026年11月30日に確認)で紹介し、日本の中小企業が今から何を準備すればよいかをまとめます。
+
+## アメリカでは、AIからどれくらい人が来ている? [初級]
+
+[図] 図1 アメリカのAI検索・AIショッピングの主な数字
+
+### Adobe:年末商戦でAIからの訪問が約8倍
+
+Adobe は、アメリカの小売サイトのアクセスを集計しています。2025年11月1日〜12月31日の年末商戦では、ネットでの買い物の合計が **2,578億ドル(前年比6.8%増)** で、**生成AIのツールから小売サイトへの訪問は前年比693.4%増** でした。ただし Adobe 自身も「使う人の数はまだ多くない」と書いています([Adobe、2026年1月7日](https://news.adobe.com/news/2026/01/adobe-holiday-shopping-season))。
+
+同じ期間の業界別では、AI からの訪問の増え方は、小売693%、旅行539%、金融266%、テック・ソフトウェア120%、メディア・エンタメ92%でした([Adobe のブログ、2026年1月](https://business.adobe.com/blog/ai-driven-traffic-surges-across-industries))。
+
+### AIから来た人は「買う気がある」
+
+同じ Adobe の集計では、AI から来た人は、ほかの経路から来た人とくらべて、
+
+- **31%多く購入した**(前年の差の約2倍)
+- すぐに帰ってしまう割合が33%少ない
+- サイトにいる時間が45%長い
+- 見るページの数が13%多い
+
+という結果でした(同上)。AI で下調べをすませてから来るので、来た時点で「買う気」が高いと考えられます。
+
+### Shopify:AI経由の注文が前年の3.3倍
+
+ネットショップを作るサービスの Shopify は、2026年11月13日の発表で、**直近の四半期に、AI から Shopify のお店への訪問は前年の2.6倍、注文は3.3倍** になったと書いています。AI からの訪問は、ふつうの検索(オーガニック検索)とくらべて **商品ページに直接来る割合が3倍** で、**購入する割合が64%高い** とも書いています([Shopify「More places to shop, one place to sell」](https://www.shopify.com/news/a-stronger-network))。Shopify 自身の集計なので、ほかの会社が確かめた数字ではない点は注意してください。
+
+## AIの中で買えるようになった事例は? [初級]
+
+### Etsy・Walmart:ChatGPTの中で買う
+
+OpenAI は2025年9月29日に、ChatGPT のチャットを出ずに商品を買える「Instant Checkout」を始めました。最初は **アメリカの Etsy のお店** の商品から、1つずつ買える形でした。このとき OpenAI と決済会社の Stripe が作った共通ルールが ACP です([OpenAI「Buy it in ChatGPT」](https://openai.com/index/buy-it-in-chatgpt/))。
+
+2025年10月14日には、アメリカ最大の小売チェーン **Walmart** が OpenAI との提携を発表し、Walmart と会員制の Sam's Club の買い物を、ChatGPT の中で Instant Checkout を使ってできるようにすると発表しました([Walmart、2025年10月14日](https://corporate.walmart.com/news/2025/10/14/walmart-partners-with-openai-to-create-ai-first-shopping-experiences))。
+
+### Shopify・Target・Walmart:GoogleのAIの中で買う
+
+Google は2026年1月に、AI モードや Gemini の中で買い物ができる共通ルール **UCP** を発表しました。一緒に作ったのは Shopify・Etsy・Wayfair・Target・Walmart で、Best Buy・The Home Depot・Macy's などの小売や、Visa・Mastercard・American Express などの決済会社も賛同しています。2026年11月時点で、対象は米国・カナダ・オーストラリアの一部のお店です(くわしくは「[UCPとは?](/glossary/ucp/)」)。
+
+Shopify は2026年10月に、ChatGPT・Microsoft Copilot・Google の AI モードや Gemini などと同じ商品の一覧とレジのしくみを、ほかの AI からも使えるようにしたと発表しています([Shopify、2026年10月28日](https://www.shopify.com/news/fall-26-edition-developer))。**お店が1つずつ AI に対応するのではなく、ネットショップのサービスがまとめて対応する** のが、アメリカの流れです。
+
+## GoogleのAIモードは、どれくらい使われている? [中級]
+
+Google の AI モード(検索の中の AI との相談窓口。くわしくは「[AIモードとは?](/aio/google-ai-mode/)」)は、アメリカで先に始まり、世界に広がりました。Google の決算の説明から、数字を時間の順に並べます。
+
+| 時期 | Google の説明 | 出典 |
+|---|---|---|
+| 2025年3月 | アメリカで、有料の利用者向けの試験(Labs)として AI モードを始める | [Google、2025年3月5日](https://blog.google/products/search/ai-mode-search/) |
+| 2025年7月 | AI モードはアメリカとインドで、月1億人以上が使っている。AI Overviews は月20億人以上 | [2025年第2四半期の決算説明](https://blog.google/inside-google/message-ceo/alphabet-earnings-q2-2025/) |
+| 2025年9月 | 日本語で AI モードが始まる | [Google Japan Blog、2025年9月9日](https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/) |
+| 2025年10月 | アメリカで、AI モードへの質問の数が3か月で2倍に。1日7,500万人以上が使い、40の言語で世界に広げた | [2025年第3四半期の決算説明、10月29日](https://blog.google/inside-google/message-ceo/alphabet-earnings-q3-2025/) |
+| 2026年7月 | 世界で月10億人以上が AI モードを使っている | [2026年第2四半期の決算説明、7月22日](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/) |
+| 2026年10月 | AI モードの質問は、ふつうの検索の平均約3倍の長さ。5回に1回は声・画像・資料を使った質問 | [2026年第3四半期の決算説明、10月28日](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) |
+
+アメリカで2025年3月に試験が始まってから、日本語版まで約半年でした。また、2026年11月6日には、日本でも AI モードでレストランの予約検索が始まっています(「[AIモードでレストラン予約検索が日本で開始](/news/ai-mode-restaurant-booking-japan/)」)。**AI が「調べる」だけでなく「予約する・買う」まで進める流れは、日本にも来はじめています**。
+
+## 日本の中小企業は、何を準備すればいい? [中級]
+
+アメリカの事例から、日本の中小企業が今から準備できることは次の4つです。
+
+1. **商品・サービスの情報を、ページに文字で正確に書く**:AI は、値段・在庫・送料・対応地域・営業時間などを読んで、すすめるかを決めます。AI モードの質問はふつうの検索の約3倍の長さなので、「名古屋で、土日に、予算3万円で」のような細かい条件に答えられる情報が強くなります([冒頭で答える書き方](/aio/answer-first-writing/))
+2. **AI からの少ない訪問を大事にする**:AI から来た人は買う気が高いので、数が少なくても売上への影響は小さくありません。GA4 の「AI アシスタント」のチャネルで、毎月の数を記録しておきます([AIO効果測定レポートの雛形](/aio/aio-report-template/))
+3. **ネットショップのサービスの対応を確かめる**:アメリカでは、Shopify のようなサービスがまとめて AI に対応しました。自社で作りこむより、使っているサービスが対応するのを待つほうが早いことが多いです
+4. **Google の Merchant Center に商品を正しく登録する**:物を売っているなら、UCP が日本に来たときの入口になります
+
+### 当サイトの数字とくらべると
+
+当サイトの運営元のサイト全体(ペット・農業などのブログ)で、2026年8月11日〜11月8日の90日間の GA4 を見ると、AI サービスから来た訪問は **7回** でした。当サイト(AIO対策ナビ)単体では、2026年11月2日〜29日の「AI アシスタント」のチャネルは **0回** です。アメリカの小売の数字とくらべると、**日本の、しかも小さなサイトでは、AI からの訪問はまだほとんどない** のが実感です。だからこそ、数が少ないうちに記録を始めておくと、増えはじめたときに「何をしたら増えたか」がわかります。
+
+## 海外の数字を読むときの注意は? [上級]
+
+- **「何倍」は、もとの数が小さいと大きく出る**:Adobe の693%増は、AI からの訪問がもともと少なかったから大きく見える面があります。Adobe 自身も「使う人の数はまだ多くない」と書いています。割合だけでなく、全体に占める大きさも見る
+- **集計した会社の立場**:Shopify の2.6倍・3.3倍は Shopify 自身のお店の数字で、AI の中で買える機能を売る立場の会社の発表です。Adobe も分析ツールの会社です。どちらも、まちがいではないが、ほかの会社が確かめた数字ではない
+- **「何とくらべたか」**:「31%多く購入」は「ほかのすべての経路」とくらべた数字、「64%高い」は Shopify の文章ではオーガニック検索とくらべていると読めますが、基準ははっきり書かれていません。くらべる相手がちがう数字を並べて「AI はいつも○%よい」と言わない
+- **アメリカと日本のちがい**:ChatGPT の Instant Checkout も UCP も、2026年11月時点で日本は対象外です。買い物の習慣や決済の方法(コンビニ払い・代引きなど)もちがうので、時期や形は変わる可能性があります
+- **「近日」の扱い**:Walmart の発表や Shopify の一部の機能は、発表の時点で「近日」と書かれていました。発表と実際の開始は別なので、記事や資料で引用するときは「発表」なのか「開始」なのかを分ける
+
+### MCPの広がりも、アメリカの大手が後押しした
+
+AI と道具をつなぐ共通ルール [MCP](/glossary/mcp/) は、Anthropic が2024年11月に発表したあと、2025年3月に OpenAI が自社の開発キット(Agents SDK)で対応し、ChatGPT のデスクトップアプリなどにも広げると発表しました([TechCrunch、2025年3月26日](https://techcrunch.com/2025/03/26/openai-adopts-rival-anthropics-standard-for-connecting-ai-models-to-data))。競争している会社どうしが同じルールを使いはじめたことで、MCP は業界の共通ルールになりました。こうした共通ルールの全体像は「[MCP・A2A・UCP・ACP・AP2の違い](/aio/ai-agent-protocols/)」にまとめています。
+
+## よくある質問
+
+### アメリカではAIから買い物をする人はどれくらいいる?
+
+Adobe の集計では、2025年の年末商戦で、生成AIからアメリカの小売サイトへの訪問は前年の約8倍(693%増)になりました。ただし、ネットで買い物をする人全体から見ると、使う人の数はまだ多くないと Adobe 自身が書いています。
+
+### AIから来たお客さんは、本当に買ってくれる?
+
+Adobe の集計では、AI から来た人はほかの経路から来た人より31%多く購入し、サイトにいる時間も45%長くなりました。AI で下調べをしてから来るため、来た時点で買う気が高いと考えられます。
+
+### ChatGPTやGoogleのAIの中で買う機能は、日本で使える?
+
+2026年11月時点では使えません。ChatGPT の Instant Checkout はアメリカで始まり、Google の UCP は米国・カナダ・オーストラリアの一部のお店が対象です。日本では、AI モードでのレストランの予約検索が2026年11月6日に始まっています。
+
+### 海外の事例は、日本の中小企業にも関係ある?
+
+あります。Google の AI モードは、アメリカで試験が始まってから約半年で日本語版が始まりました。AI の中で予約や買い物まで進む流れも、日本にも来はじめています。今のうちに、商品やサービスの情報を正確に文字で書き、AI からの訪問を記録しておくのが準備になります。
+
+---
+
 # AIO対策の費用相場は?月額・診断の料金と自分でやる場合の実費
 URL: https://aio.shiokonbu.com/cost/aio-cost/
 更新: 2026-11-30
@@ -570,6 +688,10 @@ UCP は Google が作り、**Shopify・Etsy・Wayfair・Target・Walmart** が�
 **日本のお店は、2026年11月時点では対象になっていません**。Google の Merchant Center のヘルプでは、対象は米国・カナダ・オーストラリアの商品で、しかも「一部のお店(select merchants)」から順に始める早期アクセスとされています([About the Universal Commerce Protocol (UCP) and UCP-powered checkout feature on Google](https://support.google.com/merchants/answer/16837055)、2026年11月30日確認)。当サイトで、Google の UCP の公式ページ5つ(開発者向けの説明・発表ブログ・更新の発表・始め方・Merchant Center ヘルプ)を2026年11月30日に読み比べましたが、日本で使えるという記載はどこにもありませんでした。
 
 日本のお店が今すぐ何かを変える必要はありません。ただ、AI の中で買い物が完結する流れは広がっているので、**商品の情報を正確に、AI が読める形で出しておく** ことは、今からできる準備です。
+
+### 海外のお店は、どう動いている?
+
+アメリカでは、お店が1つずつ対応するのではなく、ネットショップのサービスがまとめて対応する形が進んでいます。UCP を一緒に作った Shopify は、2026年10月に、自社の商品の一覧とレジのしくみをいろいろな AI から使えるようにしたと発表し、11月には、直近の四半期に AI から Shopify のお店への注文が前年の3.3倍になったと発表しました([Shopify、2026年11月13日](https://www.shopify.com/news/a-stronger-network)。Shopify 自身の集計)。2026年3月には、Salesforce や Stripe も自社のしくみで UCP に対応する予定だと Google が発表しています。ChatGPT 側の事例(Walmart・Etsy)とあわせて「[アメリカのAI検索・AIショッピング事例](/aio/us-ai-search-cases/)」にまとめています。
 
 ## お店が参加するには、何が必要? [中級]
 
@@ -1149,7 +1271,7 @@ robots.txt や設定のまちがいを直すことは、ボットが次に読み
 
 # AIモードとは?AI Overviewsとの違いとサイト側の対策
 URL: https://aio.shiokonbu.com/aio/google-ai-mode/
-更新: 2026-11-29
+更新: 2026-11-30
 
 AIモードは、**Google 検索の中にある「AIとの相談窓口」で、長い質問にAIが会話の形で答え、答えのもとになったページへのリンクを出す機能** です。日本語では2025年9月9日に始まりました。
 
@@ -1176,6 +1298,10 @@ Google のヘルプ([AI モードについて](https://support.google.com/websea
 3. Google アプリのホーム画面の AI モードのアイコンを押す
 
 文字のほか、マイクで話しかけたり、写真を撮って質問したりもできます。日本語版の始まりは [Google Japan Blog「Google 検索の AI モードを日本語で提供開始します」](https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/)(2025年9月9日)で発表されました。
+
+### アメリカではどれくらい使われている?
+
+AIモードはアメリカで先に始まりました。2025年3月に試験として始まり、2025年7月には「アメリカとインドで月1億人以上」、10月には「アメリカで質問の数が3か月で2倍」、2026年7月には「世界で月10億人以上」と Google は説明しています。2026年10月には、AIモードの質問はふつうの検索の平均約3倍の長さだとも説明しました([Alphabet 2026年第3四半期の決算説明](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/))。アメリカでは AIモードの中で商品を買えるしくみ(UCP)も始まっています。数字と事例は「[アメリカのAI検索・AIショッピング事例](/aio/us-ai-search-cases/)」にまとめています。
 
 ## AI Overviewsとはどうちがう? [初級]
 

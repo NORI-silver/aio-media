@@ -61,6 +61,15 @@ AP2 は、AIエージェントが人の代わりに支払うときに、**「本
 2. **AI のボットを止めていないか確かめる**:検索用の AI クローラーを robots.txt で止めていると、AI はページを読めません([AIクローラーのrobots.txt設定](/aio/ai-crawler-robots-txt/))
 3. **ネットショップなら、使っているサービスの対応を見ておく**:Shopify のように UCP・ACP の両方の発表に名前がある会社もあります。自分で作るより、使っているショップのしくみが対応するのを待つほうが早いことが多いです
 
+### 海外では、だれがどう使っている?
+
+- **MCP**:Anthropic の発表から4か月後の2025年3月に、競争相手の OpenAI が自社の開発キットで対応し、ChatGPT にも広げると発表しました([TechCrunch、2025年3月26日](https://techcrunch.com/2025/03/26/openai-adopts-rival-anthropics-standard-for-connecting-ai-models-to-data))
+- **ACP**:2025年9月にアメリカの Etsy のお店から ChatGPT の中で買えるようになり、10月にはアメリカ最大の小売チェーン Walmart が、ChatGPT の中で買える形にすると発表しました([Walmart、2025年10月14日](https://corporate.walmart.com/news/2025/10/14/walmart-partners-with-openai-to-create-ai-first-shopping-experiences))
+- **UCP**:Shopify・Etsy・Wayfair・Target・Walmart が Google と一緒に作り、Best Buy・The Home Depot・Macy's や、Visa・Mastercard などの決済会社が賛同しました
+- **AP2**:Mastercard・American Express・PayPal・日本の JCB など60を超える会社が参加を表明しました
+
+アメリカの小売の数字(AI からの訪問が年末商戦で約8倍など)は「[アメリカのAI検索・AIショッピング事例](/aio/us-ai-search-cases/)」にまとめています。
+
 ### 当サイトでの使い方(実例)
 
 当サイトは、5つのうち **MCP を毎日の仕事で使っています**。AI(Claude)を MCP で Search Console と GA4 につなぎ、検索語ごとの順位や、AI アシスタントからの訪問の数を読ませています。たとえば「[AIO効果測定レポートの雛形](/aio/aio-report-template/)」の記入例の数字(2026年11月の表示約1,100回・平均約28位など)は、この方法で集めました。一方、当サイトは商品を売っていないので、UCP・ACP・AP2 は使っていません。

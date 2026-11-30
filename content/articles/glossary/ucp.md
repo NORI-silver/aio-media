@@ -34,6 +34,10 @@ UCP は Google が作り、**Shopify・Etsy・Wayfair・Target・Walmart** が�
 
 日本のお店が今すぐ何かを変える必要はありません。ただ、AI の中で買い物が完結する流れは広がっているので、**商品の情報を正確に、AI が読める形で出しておく** ことは、今からできる準備です。
 
+### 海外のお店は、どう動いている?
+
+アメリカでは、お店が1つずつ対応するのではなく、ネットショップのサービスがまとめて対応する形が進んでいます。UCP を一緒に作った Shopify は、2026年10月に、自社の商品の一覧とレジのしくみをいろいろな AI から使えるようにしたと発表し、11月には、直近の四半期に AI から Shopify のお店への注文が前年の3.3倍になったと発表しました([Shopify、2026年11月13日](https://www.shopify.com/news/a-stronger-network)。Shopify 自身の集計)。2026年3月には、Salesforce や Stripe も自社のしくみで UCP に対応する予定だと Google が発表しています。ChatGPT 側の事例(Walmart・Etsy)とあわせて「[アメリカのAI検索・AIショッピング事例](/aio/us-ai-search-cases/)」にまとめています。
+
 ## お店が参加するには、何が必要? [中級]
 
 対象の国のお店が参加するには、Google の説明では次の準備が必要です([Getting started with Universal Commerce Protocol on Google](https://developers.google.com/merchant/ucp)、2026年11月30日確認)。
