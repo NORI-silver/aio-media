@@ -92,8 +92,34 @@ def figure(name, caption):
     return f'<figure class="fig" id="fig-{name}"><div class="fig-svg">{svg}</div><figcaption>{inline(caption)}</figcaption></figure>'
 
 
+# 実際の画面:本文に {{screen:名前|キャプション}} と1行で書くと assets/img/screens/名前.webp を入れる
+# (tools/screens.py で赤枠を付けて書き出した画像。キャプションは画像の alt にも使う)
+def webp_size(path):
+    """WebP の幅と高さ(Pillow なしで読む)"""
+    b = open(path, "rb").read(30)
+    kind = b[12:16]
+    if kind == b"VP8X":
+        return 1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little")
+    if kind == b"VP8L":
+        n = int.from_bytes(b[21:25], "little")
+        return (n & 0x3FFF) + 1, ((n >> 14) & 0x3FFF) + 1
+    return int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF
+
+
+def screen(name, caption):
+    path = os.path.join(ROOT, "assets", "img", "screens", name + ".webp")
+    if not os.path.exists(path):
+        sys.exit(f"画面の画像が見つかりません: assets/img/screens/{name}.webp")
+    w, h = webp_size(path)
+    alt = html.escape(re.sub(r"[*`]|\[([^\]]*)\]\([^)]*\)", r"\1", caption), quote=True)
+    return (f'<figure class="shot" id="shot-{name}"><a href="/assets/img/screens/{name}.webp">'
+            f'<img src="/assets/img/screens/{name}.webp" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"></a>'
+            f'<figcaption>{inline(caption)}</figcaption></figure>')
+
+
 def plain_body(md):
-    """llms-full.txt 用:図の行をキャプションの文章に置きかえる"""
+    """llms-full.txt 用:図・画面の行をキャプションの文章に置きかえる"""
+    md = re.sub(r"^\{\{screen:[a-z0-9-]+\|(.+)\}\}$", r"[画面] \1", md, flags=re.M)
     return re.sub(r"^\{\{figure:[a-z0-9-]+\|(.+)\}\}$", r"[図] \1", md, flags=re.M)
 
 
@@ -117,6 +143,11 @@ def markdown(md):
         fm = re.fullmatch(r"\{\{figure:([a-z0-9-]+)\|(.+)\}\}", line.strip())
         if fm:
             out.append(figure(fm.group(1), fm.group(2).strip()))
+            i += 1
+            continue
+        sm = re.fullmatch(r"\{\{screen:([a-z0-9-]+)\|(.+)\}\}", line.strip())
+        if sm:
+            out.append(screen(sm.group(1), sm.group(2).strip()))
             i += 1
             continue
         if line.startswith("```"):
@@ -183,7 +214,7 @@ def markdown(md):
             out.append("<blockquote><p>" + inline(" ".join(buf)) + "</p></blockquote>")
             continue
         buf = []
-        while i < len(lines) and lines[i].strip() and not re.match(r"(#{2,4}\s|```|\||>|\{\{figure:|\s*([-*]|\d+\.)\s)", lines[i]):
+        while i < len(lines) and lines[i].strip() and not re.match(r"(#{2,4}\s|```|\||>|\{\{(?:figure|screen):|\s*([-*]|\d+\.)\s)", lines[i]):
             buf.append(lines[i].strip())
             i += 1
         p = inline("".join(buf))

@@ -97,6 +97,8 @@ Allow: /</code></pre>
 <ul><li>IETF の文書は <strong>個人提出の Internet-Draft</strong> で、IETF として承認されたものではなく、2027年5月3日が期限です。今後、中身が変わる可能性があります(<a href="https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/" target="_blank" rel="noopener">IETF Datatracker</a>)。</li><li>「学習」の定義は、IETF の AIPREF ワーキンググループの用語定義から来ています。「生成AIモデルの学習済みパラメータを変更するためにコンテンツを使うこと」で、生成AIではないモデルだけに使う場合は含まれません。</li><li>パスの照合は robots.txt の標準(RFC 9309)と同じで、より長く一致したルールが優先されます。</li></ul>
 <h2 id="私たちのサイトはどうする">私たちのサイトはどうする? <span class="lv lv-basic">初級</span></h2>
 <p>当サイト(AIO対策ナビ)は、AI検索で引用されることを目指しているので、<strong>学習・検索ともにAIクローラーをブロックしない</strong> 方針のまま変えません。<code>__usage_ai-training</code> のグループは書かず、「意思表示なし(=許可)」にしています。</p>
+<p>今の当サイトの robots.txt は、次のとおりです。</p>
+<figure class="shot" id="shot-site-robots"><a href="/assets/img/screens/site-robots.webp"><img src="/assets/img/screens/site-robots.webp" alt="画面1 当サイトの robots.txt をブラウザで開いたところ。①GPTBot などの AI のボットを許可し、②最後にサイトマップの場所を書いている(2026年12月3日撮影)" width="728" height="767" loading="lazy" decoding="async"></a><figcaption>画面1 当サイトの robots.txt をブラウザで開いたところ。①GPTBot などの AI のボットを許可し、②最後にサイトマップの場所を書いている(2026年12月3日撮影)</figcaption></figure>
 <p>あなたのサイトで判断するときの目安は次のとおりです。</p>
 <div class="table"><table><tr><th>サイトの方針</th><th>おすすめの設定</th></tr><tr><td>AI検索で紹介・引用されたい(多くの企業サイト)</td><td>何も書かない。検索用クローラーも許可したまま</td></tr><tr><td>学習には使われたくないが、AI検索には出たい</td><td><code>__usage_ai-training</code> で Disallow。検索用クローラーは許可したまま。Gemini での露出を残すなら Google-Extended を明示的に Allow</td></tr><tr><td>有料記事など、AIに一切使われたくない</td><td>学習の Disallow に加えて、各社の検索用クローラーも個別に検討。ただしAI検索での露出はなくなる</td></tr></table></div>
 <p>自分のサイトの robots.txt が今どうなっているかは、<a href="/aio-checker/">AIO診断ツール</a> で URL を入れるだけで確認できます。</p>

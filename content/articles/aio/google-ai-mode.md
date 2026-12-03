@@ -30,6 +30,10 @@ Google のヘルプ([AI モードについて](https://support.google.com/websea
 2. Google で検索して、検索結果の上に並ぶ「AI モード」を押す
 3. Google アプリのホーム画面の AI モードのアイコンを押す
 
+AI モードを開くと、次のように会話の形で答えが出ます。
+
+{{screen:g-ai-mode|画面1 Google の AI モードで質問した画面。②の質問に、③の印で引用元を示しながら答える(履歴とアカウントの表示は隠しています。2026年12月3日撮影)}}
+
 文字のほか、マイクで話しかけたり、写真を撮って質問したりもできます。日本語版の始まりは [Google Japan Blog「Google 検索の AI モードを日本語で提供開始します」](https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/)(2025年9月9日)で発表されました。
 
 ### アメリカではどれくらい使われている?
@@ -106,6 +110,10 @@ Google は「AI Overviews や AIモードに出るための追加の条件や、
 ## Search Consoleではどう見える? [中級]
 
 なお、米国などでは AI モードの中で商品を買えるしくみ(UCP)も始まっています。くわしくは「[UCPとは?](/glossary/ucp/)」で説明しています。
+
+実際の「生成 AI 機能」レポートの画面です。
+
+{{screen:gsc-ai-report|画面2 Search Console の「生成 AI 機能」レポート(ベータ版)。②当サイトは過去3か月で表示回数17回、クリック0回だった(2026年12月3日撮影)}}
 
 
 AIモードからの表示とクリックは、Search Console の「検索パフォーマンス」の **「ウェブ」の中にまとめて数えられます**。AIモードだけを取り出す絞り込みはありません。Google のヘルプ([表示回数、掲載順位、クリック数とは](https://support.google.com/webmasters/answer/7042828?hl=ja)、2026年11月10日に確認)の数え方は次のとおりです。

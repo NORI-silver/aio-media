@@ -72,6 +72,10 @@ AI に読まれやすくするには、人に読みやすくするのと同じ�
 | ③ AI のユーザー代理の取得 | 残る(User-Agent に ChatGPT-User など) | ふつう記録されない |
 | ④ AI 経由の人 | 残る(Referer に chatgpt.com などが入ることがある) | 記録される(参照元が chatgpt.com など) |
 
+GA4 で見えるのは、人がブラウザで開いたアクセスだけです。「トラフィック獲得」の画面では、次のように来た道ごとに数が出ます。
+
+{{screen:ga4-channels|画面1 GA4 の「トラフィック獲得」。②どこから来たか(チャネル)ごとのセッション数が出る。当サイトは過去28日で86セッション、ほとんどが Direct だった(2026年12月3日撮影)}}
+
 GA4 に記録されないのには、2つの理由があります。
 
 - **GA4 は JavaScript で動く**:GA4 の計測タグは、ブラウザで JavaScript が実行されたときに初めてデータを送ります。JavaScript を実行しないクローラーが HTML を取っていっても、GA4 には何も届きません。このサイトのページでも、GA4 は `<script async src="https://www.googletagmanager.com/gtag/js?id=…">` という JavaScript のタグで入っています。

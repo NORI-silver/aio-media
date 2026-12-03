@@ -3,11 +3,9 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
-<<<<<<< HEAD
+- 2026-12-03 / Claude / Nori「実際の画面の画像を」「これまでの記事も」→ 内蔵ブラウザで30画面を撮り、赤枠つきで50記事すべてに入れた({{screen:…}} と tools/screens.py、手順は docs/writing.md) / 下のPR / 新しい記事も同じ仕組みで画面を入れる。画面が変わったら撮り直す
 - 2026-12-03 / Claude / Nori「ニュースは一日一記事」→ 11/11から止まっていた毎日のニュース予約を作り直し(毎日17:37、新しいスレッドで1本)。今日の記事 news/december-2026-core-update(12月コアアップデート予告+11月完了、当サイトのGSC実測つき) / 下のPR / 12月の分が始まったら・完了したら同じ記事に追記
-=======
 - 2026-12-03 / Claude / SEO強化:AIOツール・AIモードSEO・AIO対策チェックリスト・執筆者プロフィールの検索語に合わせて5ページを直した(docs/guides.md の記録) / 下のPR / 12/8ごろ新記事の表示を確認
->>>>>>> origin/main
 - 2026-11-30 / Claude / 新記事 aio/ai-visibility-tools(計測ツールの選び方。Semrush・Ahrefs の公式料金)と aio/btob-aio(BtoBのメリット。Forrester・Responsive の調査) / PR #60前後 / ツールの料金は変わりやすいので3か月ごとに確認
 - 2026-11-30 / Claude / Nori「海外の事例も」→ 新記事 aio/us-ai-search-cases(Adobe・Shopify・Walmart・Etsy・Google決算の数字)、google-ai-mode・ucp・ai-agent-protocols に海外事例の章、writing.md に「海外の事例を入れる」ルール / PR #57 / 新しい決算・Adobe の数字が出たら更新
 - 2026-11-30 / Claude / seo/sns-vs-search に決算の章(Alphabet・Meta・Reddit・Pinterest・Snap・LINEヤフー・OpenAI、IAB・電通の広告費)を追加 / 下のPR / 次の決算(2027年1〜2月)で数字を更新

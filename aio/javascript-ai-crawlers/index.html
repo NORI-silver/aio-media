@@ -69,6 +69,8 @@
 <p>これは企業による調査で、各社の公式の説明ではありません。仕組みは変わることもあるので、「AIクローラーは JavaScript を実行しない前提で作っておくのが安全」と考えてください。AIクローラーの種類は「<a href="/aio/ai-crawler-robots-txt/">AIクローラーのrobots.txt設定</a>」で解説しています。</p>
 <h2 id="自分のサイトはどう確かめる">自分のサイトはどう確かめる? <span class="lv lv-mid">中級</span></h2>
 <ol><li><strong><a href="/aio-checker/">AIO診断ツール</a> で診断する</strong>:「本文がHTMLに入っている」の項目で、最初のHTMLに含まれる本文の文字数を確かめられます。</li><li><strong>ブラウザで「ページのソースを表示」する</strong>:右クリック →「ページのソースを表示」(Chrome)で、本文の文章が HTML の中にあるか探します。開発者ツールの「要素」タブは JavaScript 実行後の状態なので、確認には使いません。</li><li><strong>Search Console の URL検査で「クロール済みのページを表示」する</strong>:Google がレンダリングした後の HTML を確認できます(Google から見えているかの確認)。</li></ol>
+<p>Google の「リッチリザルト テスト」に URL を入れ、「テスト済みのページを表示」を押すと、Google が受け取った HTML が見られます。ここに本文が入っていれば、Google には読まれています。</p>
+<figure class="shot" id="shot-richresults-html"><a href="/assets/img/screens/richresults-html.webp"><img src="/assets/img/screens/richresults-html.webp" alt="画面1 リッチリザルト テストの「テスト済みのページ」。①Google が受け取った HTML(JavaScript を動かしたあと)を見られる(2026年12月3日撮影)" width="448" height="686" loading="lazy" decoding="async"></a><figcaption>画面1 リッチリザルト テストの「テスト済みのページ」。①Google が受け取った HTML(JavaScript を動かしたあと)を見られる(2026年12月3日撮影)</figcaption></figure>
 <p>ソースに本文がなく、<code>&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;</code> や <code>&lt;div id=&quot;app&quot;&gt;&lt;/div&gt;</code> のような空の箱しかない場合は CSR です。</p>
 <h2 id="csrのサイトはどう直す">CSRのサイトはどう直す? <span class="lv lv-adv">上級</span></h2>
 <h3 id="選択肢は3つ">選択肢は3つ</h3>
