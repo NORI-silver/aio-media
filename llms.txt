@@ -48,6 +48,9 @@
 - [MCPとは?AIとツールをつなぐ仕組みをSEO・AIOの実例で図解](https://aio.shiokonbu.com/glossary/mcp/): MCPは、AIとほかの道具やデータをつなぐ「みんなで決めた共通のつなぎ方」です。USB-Cのたとえと7枚の図で、しくみ、Search ConsoleをAIから使う実例、安全な使い方をやさしく解説します。
 
 ## 広告運用
+- [AI Maxとは?Google検索広告のAI最大化設定の使い方と実績](https://aio.shiokonbu.com/ads/ai-max/): Google広告のAI Max(検索キャンペーン向けAI最大化設定)の仕組み、3つの機能、米国と日本の実績の数字、動的検索広告からの切り替え時期、失敗しない設定の手順を公式情報つきで解説します。
+- [AI検索の広告とは?AIモード・ChatGPT広告の今と日本の状況](https://aio.shiokonbu.com/ads/ai-search-ads/): GoogleのAIによる概要・AIモードの広告、ChatGPTの広告、Microsoft Copilotの広告の仕組みと、米国で始まった機能、日本で使えるもの・使えないもの、出し方と注意点を公式情報で解説します。
+- [アメリカで始まった広告の新機能と実績まとめ【2026年】](https://aio.shiokonbu.com/ads/us-ad-ai-features/): AI Max、AIモードの広告、ChatGPTの広告、Metaの Advantage+ など、アメリカで先に始まった広告の新機能と発表された実績の数字を、日本で使えるかどうかとあわせて公式情報で整理しました。
 - [広告アカウントの構成とは?Google広告とMeta広告の作り方](https://aio.shiokonbu.com/ads/account-structure/): Google広告とMeta広告のアカウント構成(キャンペーン・広告グループ・広告セット・広告)の違いを図で解説。どこで予算やターゲットを決めるか、分けすぎない設計の考え方、命名ルールの例まで紹介します。
 - [広告運用のよくある失敗10選|Google広告・Meta広告](https://aio.shiokonbu.com/ads/ad-mistakes/): Google広告・Meta広告でよくある失敗10個と、その直し方をまとめました。計測の設定ミス、成果の選び方、構成の分けすぎ、学習中の触りすぎ、指名検索の混在など、成果が出ないときに上から順に確かめられるチェックリストです。
 - [広告とSEO・AIOの関係とは?AI検索時代の正しい使い分け](https://aio.shiokonbu.com/ads/ads-seo-aio/): 検索広告とSEO・AIOの関係を解説。広告はSEOの順位に影響するのか、どう使い分けるか、広告のデータをSEOとAIOに生かす方法、AI Overviews・AIモード・ChatGPTの広告の最新状況まで公式情報でまとめます。

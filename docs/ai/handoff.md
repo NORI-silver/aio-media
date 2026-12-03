@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-03 / Claude / Nori「広告運用をもっとリッチに、米国の機能や実績も」→ 新記事 ads/ai-max・ads/ai-search-ads・ads/us-ad-ai-features、meta-advantage-plus に Meta 決算(2026年4〜6月期)の数字、ads-seo-aio の ChatGPT 広告の日本開始(8/11)、図7枚 / 下のPR / AIモード広告の日本開始・Meta の次の決算(2027年1月)・ChatGPT広告の数字が出たら更新
 - 2026-11-30 / Claude / 新記事 aio/ai-visibility-tools(計測ツールの選び方。Semrush・Ahrefs の公式料金)と aio/btob-aio(BtoBのメリット。Forrester・Responsive の調査) / PR #60前後 / ツールの料金は変わりやすいので3か月ごとに確認
 - 2026-11-30 / Claude / Nori「海外の事例も」→ 新記事 aio/us-ai-search-cases(Adobe・Shopify・Walmart・Etsy・Google決算の数字)、google-ai-mode・ucp・ai-agent-protocols に海外事例の章、writing.md に「海外の事例を入れる」ルール / PR #57 / 新しい決算・Adobe の数字が出たら更新
 - 2026-11-30 / Claude / seo/sns-vs-search に決算の章(Alphabet・Meta・Reddit・Pinterest・Snap・LINEヤフー・OpenAI、IAB・電通の広告費)を追加 / 下のPR / 次の決算(2027年1〜2月)で数字を更新
