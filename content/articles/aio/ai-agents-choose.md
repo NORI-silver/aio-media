@@ -55,6 +55,10 @@ Muse の頭脳になっている AI のモデル「Muse Spark」は、2026年4�
 - 2026年8月には、2億5,000万ドルの資金を集めていると報じられた([SiliconANGLE、2026年8月27日](https://siliconangle.com/2026/08/27/consumer-focused-ai-assistant-startup-instinct-reportedly-raising-250m/))
 - 2026年9月には、Shopify のお店の商品を探して、価格・サイズ・在庫を調べられるようになったと、創業者の投稿として報じられている
 
+![Instinctの公式サイトのトップ。棒人間のロゴと、「Instinctは、あなたが取り組んでいることと大事なことを理解する個人アシスタント」「メッセージや電話で頼める」「レシピの材料の注文、週末の電車の予約などができる」という英語の説明、「Text Instinct」のリンクがある](/assets/img/screens/instinct-home.png)
+
+(Instinct の公式サイト instinct.com のトップ。アプリはなく、「Text Instinct」からメッセージで頼む形。2026年12月3日に撮影)
+
 利用できる国は公式に書かれておらず、料金はドルで扱われています。**日本向けの提供は発表されていません**(2026年12月3日時点)。
 
 ### Google:検索の中で予約・買い物まで

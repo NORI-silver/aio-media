@@ -29,6 +29,10 @@ Perplexity のいちばんの特ちょうは、**出典を必ず見せる** こ�
 
 使い方はかんたんです。[perplexity.ai](https://www.perplexity.ai/) を開いて質問を入れるだけで、アカウントがなくても試せます。スマホのアプリもあります。
 
+![Perplexityのトップ画面。左上にperplexityのロゴ、中央に「何を知りたいですか?」と表示されている](/assets/img/screens/perplexity-home.png)
+
+(Perplexity のトップ画面、スマホの幅。ログインせずに2026年12月3日に撮影。画面の一部を切り取っています)
+
 ### どれくらい使われている?
 
 ウェブ解析サービスの Statcounter の調べでは、**AI のチャットからサイトへ紹介された訪問のうち、Perplexity は7.07%**(2026年3月、世界)で、ChatGPT(78.16%)、Gemini(8.65%)に次ぐ3位でした。1年前(2025年4月)の12.07%からは下がっています([Statcounter、2026年4月2日](https://gs.statcounter.com/press/google-gemini-overtakes-perplexity-to-become-second-largest-source-of-ai-chatbot-referrals-to-websites))。AI検索全体のシェアは[AI検索のシェアは?](/aio/ai-search-share/)にまとめています。

@@ -38,6 +38,12 @@ AI検索の中で、いちばん多く使われているのは **ChatGPT** で�
 - **ChatGPT**:週9億人、有料の利用者は5,000万人(2026年2月27日、OpenAI の発表を報じた [TechCrunch](https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users))。2026年7月には週10億人に近づいたと報じられています([The Next Web、2026年7月29日](https://thenextweb.com/news/chatgpt-1-billion-weekly-active-users-openai-target))
 - **Gemini アプリ**:月10億人をこえ、「Google の歴史でいちばん速く伸びた製品」(2026年10月28日、[Alphabet 決算の CEO 発言](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/))
 
+![ChatGPTのログインしていないときの画面。右上に「ログイン」「無料で新規登録」、質問「AIO対策とは」、下の入力欄に「ウェブ検索」のボタンがある](/assets/img/screens/chatgpt-logged-out.png)
+
+![Geminiのログインしていないときの画面。「こんにちは、Gemini です。何から始めますか?」と、「Gemini に相談」の入力欄がある](/assets/img/screens/gemini-home.png)
+
+(上:ChatGPT、下:Gemini。どちらもログインせずに使い始められる。2026年12月3日に撮影。画面の一部を切り取っています)
+
 ChatGPT は「週」、Gemini は「月」の利用者なので、そのままはくらべられません。週に1回でも使った人と、月に1回でも使った人では、月のほうが数が大きくなります。
 
 ### AI からサイトへの訪問の割合(世界)
@@ -101,6 +107,16 @@ Similarweb の推計では、生成AIのサイトへの訪問のうち ChatGPT �
 Statcounter は、Statcounter の計測タグを入れたサイトで、**どのサイトから来たか(リファラー)** を数えています。Grok のように、来たサイトの情報(リファラー)を送らない AI は数えられていません。また、AI のアプリから来た訪問は、リファラーが付かずに「直接」に入ることがあります。**AI からの本当の訪問は、どの計測でも少なめに出る** と考えておきます。
 
 なお Statcounter はアクセス解析サービスを売る会社、Similarweb は AI検索の計測ツールを売る会社です。数字を読むときは、その立場も頭に入れておきます。
+
+### 2026年11月の Statcounter の数字は、そのまま使わない
+
+Statcounter の公開ページを2026年12月3日に開くと、2026年11月の世界の数字は **Gemini 60.38%・Perplexity 29.58%・ChatGPT 4.92%** と、それまでと大きくちがう値になっていました。グラフでは、2026年9月まで約80%だった ChatGPT が、10月・11月に急に下がっています。
+
+![Statcounterの「AI Chatbot Market Share Worldwide」の画面。2026年11月の値はGoogle Gemini 60.38%、Perplexity 29.58%、ChatGPT 4.92%、Claude 4.68%。折れ線グラフでは、ChatGPTが2026年9月以降に急に下がり、Geminiが急に上がっている](/assets/img/screens/statcounter-ai-chatbot-2026-11.png)
+
+(Statcounter Global Stats「AI Chatbot Market Share Worldwide」、スマホの幅。2026年12月3日に撮影)
+
+この急な変化の理由は、Statcounter のページには書かれていません。同じ時期には、2026年10月8日ごろから ChatGPT の答えの中のリンクが、来た元(リファラー)や `utm_source=chatgpt.com` を付けずに開かれ、ChatGPT からの訪問が「直接」に数えられる問題が起きたと、複数の計測会社が報告しています。10月15〜17日ごろには直ったとされ、OpenAI は公式には説明していません([LLM Pulse、2026年10月13日・11月23日更新](https://llmpulse.ai/blog/chatgpt-referral-traffic-fell/))。11月の数字をこれだけで説明できるかはわからないため、この記事では **3月の数字を使い、11月の数字は「計測の仕方が変わった可能性がある」として参考にとどめます**。AI からの訪問の数字は、こうした計測の変化で大きく動くことを覚えておきましょう。
 
 ### GA4 の「openai」と「chatgpt.com」
 
