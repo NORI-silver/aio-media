@@ -87,6 +87,11 @@
 <p>作るときに気をつけていることは3つです。</p>
 <ul><li><strong>テーマごとに見出しで分ける</strong>:AI がサイトの全体をつかみやすくなります。</li><li><strong>リンクのうしろに短い説明を書く</strong>:各記事の説明文をそのまま入れています。</li><li><strong>運営者の情報を最初に置く</strong>:だれが書いているサイトかを先に伝えます。</li></ul>
 <p>「llms-full.txt」は、全記事の本文を1つのファイルにまとめたものです。llmstxt.org の決まりには入っていませんが、一部のサイトやツールで使われているやり方で、このサイトでもためしに置いています。</p>
+<h3 id="置く前に決めることのチェックリスト">置く前に決めることのチェックリスト</h3>
+<p>llms.txt は「置いても損はないが、置けば上がるものでもない」ファイルです。時間をかける前に、次を順に確かめます。</p>
+<ul class="checklist"><li><span class="ck" aria-hidden="true"></span>先に、robots.txt で AI のボットを止めていないか確かめた(<a href="/aio/ai-crawler-robots-txt/">AIクローラーとrobots.txt</a>)</li><li><span class="ck" aria-hidden="true"></span>先に、大事なページの冒頭で質問に答えているか見直した(<a href="/aio/answer-first-writing/">冒頭で答える書き方</a>)</li><li><span class="ck" aria-hidden="true"></span>そのうえで置くなら、サイト名・ひとことの説明・主なページ5〜10本のリンクだけの短いものから始めた</li><li><span class="ck" aria-hidden="true"></span>リンク先のページが、ちゃんと開けて中身があるか確かめた</li><li><span class="ck" aria-hidden="true"></span>ページを足したり消したりしたら、llms.txt も直す人と手順を決めた</li></ul>
+<h3 id="やってはいけないこと">やってはいけないこと</h3>
+<ul><li><strong>llms.txt を置けば AI の答えに出ると考えて、お金や時間をかける</strong>:Google 検索は使っていません</li><li><strong>llms.txt にだけ書いて、ページには書いていない情報を入れる</strong>:AI にも人にも、ページの中身のほうが大事です</li></ul>
 <h2 id="決まりどおりに作り込むなら何をする">決まりどおりに作り込むなら何をする? <span class="lv lv-adv">上級</span></h2>
 <p>llmstxt.org の仕様には、llms.txt 本体のほかに、次のような提案も含まれています(2026年11月9日に確認)。</p>
 <ul><li><strong>各ページの Markdown 版を用意する</strong>:<code>/page.html</code> なら <code>/page.html.md</code>、末尾が <code>/</code> の URL なら <code>index.html.md</code> のように、同じ場所に Markdown 版を置きます。HTML からメニューや広告を取り除いた本文だけを、AIが読みやすい形で渡すためです。</li><li><strong>link タグで場所を知らせる</strong>:HTML の <code>&lt;link rel=&quot;alternate&quot; type=&quot;text/markdown&quot; href=&quot;...&quot;&gt;</code> で Markdown 版の場所を、<code>rel=&quot;describedby&quot;</code> でそのページをカバーする llms.txt の場所を示します。HTTP の <code>Link:</code> ヘッダーでも指定できます。</li><li><strong>フォルダごとに置ける</strong>:<code>/docs/llms.txt</code> のように置くと、その下のページだけを案内する llms.txt になります。複数あるときは、より近い(具体的な)ものを使うとされています。</li></ul>

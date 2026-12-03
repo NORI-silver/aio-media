@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-04 / Claude / Nori「過去記事全て見直して」「濃い内容、役に立つ内容」→ 21記事に「読んだあと何をする?」(手順・チェックリスト・やってはいけないこと)を追加、`- [ ] ` をチェックリスト表示に(build.py・style.css)、writing.md・news.md に「濃さ優先」 / 下のPR / 残り:たとえのスレッドが直している23本と、やることの章はあるがチェックリストがない約15本
 - 2026-12-04 / Claude / Nori「サイト運営者がなにをしたらいいかを書かないと価値がない」→ news/december-2026-core-update に「サイト運営者がやること」(前・最中・後、10の質問、やってはいけないこと)、docs/news.md・writing.md に必須ルール、毎日のニュース予約にも追加 / 下のPR / たとえの差し替えは「記事のたとえ」スレッドが担当
 - 2026-12-03 / Claude / Nori「実際の画面の画像を」「これまでの記事も」→ 内蔵ブラウザで30画面を撮り、赤枠つきで50記事すべてに入れた({{screen:…}} と tools/screens.py、手順は docs/writing.md) / 下のPR / 新しい記事も同じ仕組みで画面を入れる。画面が変わったら撮り直す
 - 2026-12-03 / Claude / Nori「アメリカのAIO・AIの記事をたくさんリッチに」→ 新記事5本 aio/us-ai-search-trends(2026年の米国の動き+日本で使えるか一覧)・ai-overviews-clicks(Pew・Ahrefs・Seer・Google)・perplexity・ai-search-share(Statcounter・Similarweb+6サイトのGA4)・ai-agents-choose(Instinct・MetaのMuse)。Search Console の生成AIレポートにクリック数が出るようになったので3記事を直した。writing.md のたとえ一覧に追加 / 下のPR / 画面の画像は Mac で撮って足す。日本でMuse・ユニバーサルカート・AIモードのホテル予約が始まったら us-ai-search-trends の表を更新

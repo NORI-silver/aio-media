@@ -68,6 +68,11 @@
 <p>お店のシステムが UCP に対応すると、<code>/.well-known/ucp</code> という場所に「<strong>このお店でできること</strong>」を書いた一覧(JSON というデータの形)を置きます。AI はこれを読んで、そのお店で何ができるかを知ります。サイトの入口に robots.txt を置くのと似た考え方です(<a href="/aio/ai-crawler-robots-txt/">AIクローラーのrobots.txt設定</a>)。</p>
 <h3 id="宿泊・飲食にも広がる">宿泊・飲食にも広がる</h3>
 <p>Google は、UCP を買い物以外にも広げると発表しています。宿泊(ホテルの予約)は AI モードで受付を始めていて、飲食(料理の注文)は「近日」とされています(Getting started with UCP on Google、2026年11月30日確認)。</p>
+<h3 id="日本のお店が今やること">日本のお店が今やること</h3>
+<p>UCP は、2026年11月時点で日本のお店は対象ではありません。それでも、今のうちにやっておくと、対象が広がったときにすぐ動けることがあります。</p>
+<ul class="checklist"><li><span class="ck" aria-hidden="true"></span><strong>Google Merchant Center に商品を登録しておく</strong>:UCP の前提です。登録しておけば、今でも Google の無料の商品一覧(ショッピングタブなど)に出られます</li><li><span class="ck" aria-hidden="true"></span><strong>商品データを正しく、くわしくする</strong>:商品名・値段・在庫・送料・返品の条件をそろえます。AI が商品をくらべるときの材料になります</li><li><span class="ck" aria-hidden="true"></span><strong>使っているネットショップのサービスに、対応の予定を聞く</strong>:自分でシステムを作らなくても、サービス側が対応することがあります</li><li><span class="ck" aria-hidden="true"></span><strong>Google の UCP のページを、3か月に1回見る</strong>:対象の国が広がったときに気づけます</li></ul>
+<h3 id="やってはいけないこと">やってはいけないこと</h3>
+<ul><li><strong>日本で使えないうちから、自前で UCP のつなぎこみを作る</strong>:仕様や条件が変わる途中で、むだになるおそれがあります</li><li><strong>「AI の中で売れる」とうたう業者に、まだ使えない機能の費用を払う</strong>:対象の国かどうかを、Google の公式ページで確かめてからにします</li></ul>
 <h2 id="mcp・acp・ap2とは-何がちがう">MCP・ACP・AP2とは、何がちがう? <span class="lv lv-mid">中級</span></h2>
 <p>UCP と一緒に、よく似た略語が出てきます。全体の比較は「<a href="/aio/ai-agent-protocols/">MCP・A2A・UCP・ACP・AP2の違い</a>」にまとめていますが、ひとことで言うと次のとおりです。</p>
 <div class="table"><table><tr><th>略語</th><th>ひとことで</th><th>作ったところ</th></tr><tr><td><a href="/glossary/mcp/">MCP</a></td><td>AI と、道具・データをつなぐ共通の差し込み口</td><td>Anthropic(2024年11月)</td></tr><tr><td>UCP</td><td>AI と、お店のレジをつなぐ共通の注文票(Google の AI 向け)</td><td>Google ほか(2026年1月)</td></tr><tr><td>ACP</td><td>AI と、お店のレジをつなぐ共通の注文票(ChatGPT 向け)</td><td>OpenAI と Stripe(2025年9月)</td></tr><tr><td>AP2</td><td>「本人がこの買い物を OK した」ことを証明する委任状</td><td>Google(2025年9月)</td></tr></table></div>

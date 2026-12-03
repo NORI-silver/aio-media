@@ -522,3 +522,7 @@ td.ok{color:var(--ok)}td.ng{color:var(--ng);font-weight:700}td.warn{color:var(--
 .shot a{display:block;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .shot img{display:block;width:100%;height:auto}
 .shot figcaption{margin-top:8px;font-size:.84rem;line-height:1.6;color:var(--muted);text-align:center}
+/* 記事のチェックリスト(本文の「- [ ] 〜」) */
+.checklist{list-style:none;padding-left:0}
+.checklist li{position:relative;padding-left:1.9em;margin:.45em 0}
+.checklist .ck{position:absolute;left:.15em;top:.3em;width:1.05em;height:1.05em;border:2px solid var(--brand);border-radius:4px;background:#fff}

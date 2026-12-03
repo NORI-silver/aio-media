@@ -201,8 +201,14 @@ def markdown(md):
                 items.append(re.sub(r"^\s*([-*]|\d+\.)\s+", "", lines[i]))
                 i += 1
             tag = "ol" if ordered else "ul"
-            body = "".join(f"<li>{inline(x)}</li>" for x in items)
-            out.append(f"<{tag}>{body}</{tag}>")
+            # 「- [ ] 〜」はチェックリスト(読者が自分で確かめる項目)として、四角の印つきで出す
+            checklist = not ordered and items and all(x.startswith("[ ] ") for x in items)
+            if checklist:
+                body = "".join(f'<li><span class="ck" aria-hidden="true"></span>{inline(x[4:])}</li>' for x in items)
+                out.append(f'<ul class="checklist">{body}</ul>')
+            else:
+                body = "".join(f"<li>{inline(x)}</li>" for x in items)
+                out.append(f"<{tag}>{body}</{tag}>")
             if cur_q:
                 cur_a.append(body)
             continue
