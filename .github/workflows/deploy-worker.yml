@@ -1,4 +1,4 @@
-# AIO診断ツールのAPI(worker/)を Cloudflare Workers にデプロイする。
+# AIO診断ツールのAPIとニュースのプッシュ通知(worker/)を Cloudflare Workers にデプロイする。
 # 必要な Secrets: CLOUDFLARE_API_TOKEN(テンプレート「Edit Cloudflare Workers」で作ったトークン)、CLOUDFLARE_ACCOUNT_ID
 # Secrets がまだないときは何もしない(赤くならない)。
 name: Deploy worker
@@ -18,7 +18,9 @@ jobs:
         with:
           node-version: 22
       - name: Test
-        run: node worker/test.mjs
+        run: |
+          node --import ./worker/test-hooks.mjs worker/test.mjs
+          node --import ./worker/test-hooks.mjs worker/test-push.mjs
   deploy:
     needs: test
     if: github.event_name != 'pull_request'

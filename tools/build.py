@@ -10,7 +10,8 @@
 
 作るもの(リポジトリ直下。GitHub Pages がそのまま配信する)
   index.html, <カテゴリ>/index.html, <カテゴリ>/<スラッグ>/index.html, <固定ページ>/index.html,
-  404.html, sitemap.xml, feed.xml, robots.txt, llms.txt, llms-full.txt
+  404.html, sitemap.xml, feed.xml, news/feed.xml, robots.txt, llms.txt, llms-full.txt,
+  manifest.webmanifest, sw.js(ニュースのプッシュ通知)
 
 記事の書き方は docs/writing.md。
 """
@@ -338,7 +339,10 @@ def head(title, desc, path, extra_ld=(), og_type="website", noindex=False):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1736">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE['name'])}" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="{esc(SITE['name'])} ニュース" href="/news/feed.xml">
 <link rel="stylesheet" href="/assets/style.css">
 {lds}
 </head>
@@ -364,7 +368,7 @@ def foot():
 <p>{esc(SITE['tagline'])}。中小企業のマーケ担当者・SEO担当者向けに、一次情報と公式の資料をもとに解説します。</p></div>
 <nav class="ft-col" aria-label="テーマ"><p class="ft-h">テーマ</p><ul>{cats}</ul></nav>
 <nav class="ft-col" aria-label="ツールとサイト情報"><p class="ft-h">ツール</p><ul>{''.join(tools)}</ul>
-<p class="ft-h">サイトについて</p><ul><li><a href="/about/">運営者情報</a></li><li><a href="/editorial-policy/">編集方針</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/llms.txt">llms.txt</a> ・ <a href="/feed.xml">RSS</a></li></ul></nav>
+<p class="ft-h">サイトについて</p><ul><li><a href="/about/">運営者情報</a></li><li><a href="/editorial-policy/">編集方針</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/llms.txt">llms.txt</a> ・ <a href="/feed.xml">RSS</a> ・ <a href="/news/#notify">ニュース通知</a></li></ul></nav>
 </div><div class="wrap ft-bottom"><p>© {year} {esc(SITE['publisher'])}</p></div></footer>
 </body>
 </html>
@@ -470,6 +474,7 @@ def build_article(a, arts):
 </div>
 </article>
 {rm_html}
+{push_box() if a["cat"] == "news" else ""}
 {rel_html}
 </div>
 <script src="/assets/progress.js" defer></script>
@@ -534,10 +539,12 @@ def build_category(c, arts):
     coll = {"@type": "CollectionPage", "name": c["name"], "description": c["desc"], "url": BASE + path,
             "isPartOf": {"@id": BASE + "/#website"}}
     lst = cards(items, show_cat=False) if items else '<p class="empty">記事を準備しています。</p>'
+    top = push_box() if c["slug"] == "news" else ""
     extra = news_watch_html(arts) if c["slug"] == "news" else ""
     count = f'<p class="band-count">{len(items)} 本の記事</p>' if items else ""
     page = head(f'{c["name"]}の記事一覧|{SITE["name"]}', c["desc"], path, [coll, bc_ld], noindex=not items) + band(
         f'{bc_html}<h1>{esc(c["name"])}</h1><p class="lead">{esc(c["desc"])}</p>{count}', f"c-{c['slug']}") + f"""<div class="wrap sec">
+{top}
 {lst}
 {extra}
 </div>
@@ -625,7 +632,7 @@ def build_home(arts):
     if rows or any(a["cat"] == "news" for a in arts):
         news_arts = [a for a in arts if a["cat"] == "news"][:3]
         news = (f'<section class="sec"><div class="sec-top"><h2 class="sec-h"><a href="/news/">ニュース・仕様変更</a></h2><a class="more" href="/news/">もっと見る</a></div>'
-                + (cards(news_arts, show_cat=False) if news_arts else "")
+                + (cards(news_arts, show_cat=False) if news_arts else "") + push_box()
                 + (f'<h3 class="sub-h">公式発表の新着(自動更新)</h3><ul class="watch-list">{"".join(rows)}</ul>' if rows else "") + "</section>")
     topics = "".join(
         f'<li class="topic c-{c["slug"]}"><a href="/{c["slug"]}/"><span class="chip">{esc(short(c["slug"]))}</span>'
@@ -643,6 +650,15 @@ def build_home(arts):
 {roadmap_data() + '<script src="/assets/progress.js" defer></script>' if STEPS else ''}
 """ + foot()
     write("/", page)
+
+
+def push_box():
+    """ニュースのプッシュ通知の登録ボタン(assets/push.js が中身を作る。API は診断ツールと同じ Worker の /api/push/)"""
+    if not checker_ready():
+        return ""
+    return (f'<div class="push-box" id="notify" data-api="{esc(SITE["checker_api"].rstrip("/"))}"><p class="push-h">🔔 新しいニュースを通知で受け取る</p>'
+            '<noscript><p class="push-p">通知の登録には JavaScript が必要です。<a href="/news/feed.xml">ニュースのRSS</a>でも受け取れます。</p></noscript></div>'
+            '<script src="/assets/push.js" defer></script>')
 
 
 def checker_ready():
@@ -708,6 +724,34 @@ def build_404():
     write("/404.html", page)
 
 
+# 通知を受け取って表示する service worker(/sw.js。ページのキャッシュはしない)
+SW_JS = """// AIO対策ナビ:ニュースのプッシュ通知を表示する(tools/build.py が作る。直接直さない)
+self.addEventListener("install", () => self.skipWaiting());
+self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (_) { d = { body: e.data && e.data.text() }; }
+  e.waitUntil(self.registration.showNotification(d.title || "AIO対策ナビ", {
+    body: d.body || "新しいニュースがあります",
+    icon: "/assets/icon-192.png",
+    badge: "/assets/icon-192.png",
+    tag: d.url || "aio-news",
+    data: { url: d.url || "/news/" },
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || "/news/", self.location.origin);
+  url.searchParams.set("utm_source", "push");
+  url.searchParams.set("utm_medium", "notification");
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
+    for (const c of list) if (c.url.split("?")[0] === url.href.split("?")[0] && "focus" in c) return c.focus();
+    return self.clients.openWindow(url.href);
+  }));
+});
+"""
+
+
 def build_feeds(arts, pages):
     today = dt.date.today().isoformat()
     urls = [("/", arts[0]["updated"] if arts else today)]
@@ -728,6 +772,25 @@ def build_feeds(arts, pages):
         f"<description>{esc(a.get('description', ''))}</description></item>" for a in arts[:30])
     write("/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(SITE["name"])}</title>'
           f'<link>{BASE}/</link><description>{esc(SITE["tagline"])}</description><language>ja</language>{items}</channel></rss>\n')
+
+    # ニュースだけのRSS(読みこみアプリ用。プッシュ通知の Worker もこれを5分ごとに見て新着を送る)
+    news = [a for a in arts if a["cat"] == "news"][:20]
+    items = "".join(
+        f"<item><title>{esc(a['title'])}</title><link>{BASE}{a['path']}</link><guid>{BASE}{a['path']}</guid>"
+        f"<pubDate>{dt.datetime.fromisoformat(a['date']).strftime('%a, %d %b %Y 00:00:00 +0900')}</pubDate>"
+        f"<description>{esc(a.get('description', ''))}</description></item>" for a in news)
+    write("/news/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(SITE["name"])} ニュース</title>'
+          f'<link>{BASE}/news/</link><description>{esc(CATS["news"]["desc"])}</description><language>ja</language>{items}</channel></rss>\n')
+
+    # ホーム画面に追加したときの名前・アイコン(iPhone の通知はホーム画面に追加したときだけ使える)
+    write("/manifest.webmanifest", json.dumps({
+        "name": SITE["name"], "short_name": SITE["name"], "description": SITE["tagline"], "lang": "ja",
+        "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0b1736",
+        "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                  {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+                  {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},
+        ensure_ascii=False, indent=1) + "\n")
+    write("/sw.js", SW_JS)
 
     bots = "\n".join(f"User-agent: {b}\nAllow: /\n" for b in AI_BOTS)
     write("/robots.txt", f"""# 検索エンジンとAIクローラーを両方許可する(AIOのため。AGENTS.md)
