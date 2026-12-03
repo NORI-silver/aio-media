@@ -42,7 +42,8 @@
             "soft-404"
           ],
           "articles": [
-            "/aio/ai-crawler-robots-txt/"
+            "/aio/ai-crawler-robots-txt/",
+            "/aio/perplexity/"
           ],
           "links": []
         },
@@ -135,7 +136,11 @@
             "/glossary/ucp/",
             "/seo/sns-vs-search/",
             "/aio/us-ai-search-cases/",
-            "/aio/btob-aio/"
+            "/aio/btob-aio/",
+            "/aio/us-ai-search-trends/",
+            "/aio/ai-search-share/",
+            "/aio/perplexity/",
+            "/aio/ai-agents-choose/"
           ],
           "links": []
         }
@@ -300,7 +305,8 @@
           ],
           "articles": [
             "/seo/first-party-information/",
-            "/seo/small-business-seo/"
+            "/seo/small-business-seo/",
+            "/aio/ai-overviews-clicks/"
           ],
           "links": [
             [
@@ -326,7 +332,9 @@
             "/aio/ai-vs-human-access/",
             "/news/ai-search-more-links-2026-10/",
             "/aio/aio-report-template/",
-            "/aio/ai-visibility-tools/"
+            "/aio/ai-visibility-tools/",
+            "/aio/ai-overviews-clicks/",
+            "/aio/ai-search-share/"
           ],
           "links": []
         },

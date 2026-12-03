@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-03 / Claude / Nori「アメリカのAIO・AIの記事をたくさんリッチに」→ 新記事5本 aio/us-ai-search-trends(2026年の米国の動き+日本で使えるか一覧)・ai-overviews-clicks(Pew・Ahrefs・Seer・Google)・perplexity・ai-search-share(Statcounter・Similarweb+6サイトのGA4)・ai-agents-choose(Instinct・MetaのMuse)。Search Console の生成AIレポートにクリック数が出るようになったので3記事を直した。writing.md のたとえ一覧に追加 / 下のPR / 画面の画像は Mac で撮って足す。日本でMuse・ユニバーサルカート・AIモードのホテル予約が始まったら us-ai-search-trends の表を更新
 - 2026-12-03 / Claude / SEO強化:AIOツール・AIモードSEO・AIO対策チェックリスト・執筆者プロフィールの検索語に合わせて5ページを直した(docs/guides.md の記録) / 下のPR / 12/8ごろ新記事の表示を確認
 - 2026-11-30 / Claude / 新記事 aio/ai-visibility-tools(計測ツールの選び方。Semrush・Ahrefs の公式料金)と aio/btob-aio(BtoBのメリット。Forrester・Responsive の調査) / PR #60前後 / ツールの料金は変わりやすいので3か月ごとに確認
 - 2026-11-30 / Claude / Nori「海外の事例も」→ 新記事 aio/us-ai-search-cases(Adobe・Shopify・Walmart・Etsy・Google決算の数字)、google-ai-mode・ucp・ai-agent-protocols に海外事例の章、writing.md に「海外の事例を入れる」ルール / PR #57 / 新しい決算・Adobe の数字が出たら更新
