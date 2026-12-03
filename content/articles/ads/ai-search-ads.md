@@ -34,6 +34,10 @@ AI検索の広告とは、**Google の AI による概要や AI モード、Chat
 | ChatGPT | 答えの下に「スポンサー」の枠 | **出る**(2026年8月から) |
 | Microsoft Copilot | 会話の中の広告 | 公式の提供地域を要確認 |
 
+日本でも、商品を探す検索では、AI による概要のすぐ上にショッピング広告が出ることがあります。
+
+{{screen:g-shopping|画面1 「ワイヤレスイヤホン」で検索した画面。①ショッピング広告が、②AI による概要より上に出ている(2026年12月3日撮影)}}
+
 {{figure:ads-ai-overviews|図2 AIによる概要と広告の位置(Google 広告ヘルプをもとに作成)}}
 
 出典:Google 広告ヘルプ「[About ads in AI-powered experiences in Google Search](https://support.google.com/google-ads/answer/18826097?hl=en)」、OpenAI「[Testing ads in ChatGPT](https://openai.com/index/testing-ads-in-chatgpt/)」(2026年8月11日の追記)。どちらも2026年12月3日確認。
