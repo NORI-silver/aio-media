@@ -59,7 +59,7 @@ Google は、AI Overviews(検索結果の上の AI の答え)と AIモード(AI 
 
 OpenAI は2026年2月9日、アメリカで ChatGPT の広告のテストを始めました。対象は、ログインしている大人の、無料プランと Go プランの利用者です。Plus・Pro・Business・Enterprise・Education のプランには広告は出ません。広告は「スポンサー」と表示され、答えとは分けて表示されます。OpenAI は「**広告は ChatGPT の答えに影響しない**」と書いています。その後、2026年8月11日に **日本**・イギリス・メキシコ・ブラジル・韓国でも始まりました([OpenAI、2026年2月9日・8月11日更新](https://openai.com/index/testing-ads-in-chatgpt/))。
 
-AIO 対策としては、**広告とは別に、答えの中で引用されるかどうか** がこれまでどおり大事です。ChatGPT の検索に見つけてもらう方法は[ChatGPT検索とは?](/aio/chatgpt-search/)にあります。
+ChatGPT や AIモードの広告の出し方は[AI検索の広告](/ads/ai-search-ads/)、アメリカの広告の新機能は[アメリカで始まった広告の新機能と実績まとめ](/ads/us-ad-ai-features/)にまとめています。AIO 対策としては、**広告とは別に、答えの中で引用されるかどうか** がこれまでどおり大事です。ChatGPT の検索に見つけてもらう方法は[ChatGPT検索とは?](/aio/chatgpt-search/)にあります。
 
 ### Perplexity:出典つきの AI検索
 
