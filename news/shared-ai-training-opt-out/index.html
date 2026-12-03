@@ -105,6 +105,9 @@ Allow: /</code></pre>
 <p>あなたのサイトで判断するときの目安は次のとおりです。</p>
 <div class="table"><table><tr><th>サイトの方針</th><th>おすすめの設定</th></tr><tr><td>AI検索で紹介・引用されたい(多くの企業サイト)</td><td>何も書かない。検索用クローラーも許可したまま</td></tr><tr><td>学習には使われたくないが、AI検索には出たい</td><td><code>__usage_ai-training</code> で Disallow。検索用クローラーは許可したまま。Gemini での露出を残すなら Google-Extended を明示的に Allow</td></tr><tr><td>有料記事など、AIに一切使われたくない</td><td>学習の Disallow に加えて、各社の検索用クローラーも個別に検討。ただしAI検索での露出はなくなる</td></tr></table></div>
 <p>自分のサイトの robots.txt が今どうなっているかは、<a href="/aio-checker/">AIO診断ツール</a> で URL を入れるだけで確認できます。</p>
+<h3 id="自分のサイトで決めることのチェックリスト">自分のサイトで決めることのチェックリスト</h3>
+<ul class="checklist"><li><span class="ck" aria-hidden="true"></span><code>https://あなたのサイト/robots.txt</code> を開き、今 GPTBot・Google-Extended・ClaudeBot などをどう書いているかメモした</li><li><span class="ck" aria-hidden="true"></span>「AI 検索で紹介されたいか」「学習に使われたくないか」を、上の表のどれに当たるか社内で決めた</li><li><span class="ck" aria-hidden="true"></span>学習だけ断るなら、<code>__usage_ai-training</code> のグループを足し、検索用のボット(OAI-SearchBot など)は許可のまま残した</li><li><span class="ck" aria-hidden="true"></span>今ある個別の指定(GPTBot・Google-Extended など)は、各社が対応するまで消さずに残した</li><li><span class="ck" aria-hidden="true"></span>書きかえたあと、もう一度 robots.txt を開いて、書いたとおりになっているか確かめた</li><li><span class="ck" aria-hidden="true"></span>Bing を使うなら、Bing Webmaster Tools の AI の設定も確かめる日を決めた</li></ul>
+<p>やってはいけないのは、<strong>学習を断るつもりで、検索用のボットまで止めてしまうこと</strong> です。AI 検索で紹介される入口もなくなります。</p>
 <h2 id="よくある質問">よくある質問</h2>
 <h3 id="__usage_ai-trainingを書けば-今日からaiの学習を止められる" class="faq-q">__usage_ai-trainingを書けば、今日からAIの学習を止められる?</h3>
 <p>まだです。Google は2027年前半、Microsoft は2027年2月1日から、OpenAI は「今後数か月のうちに」対応する予定です(2026年11月9日時点)。それまでは GPTBot や Google-Extended など、会社ごとの指定も残しておきましょう。</p>
