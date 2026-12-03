@@ -81,5 +81,7 @@
   "https://www.seroundtable.com/google-email-site-reputation-policy-eea-42462.html": "skipped:EEA(欧州)だけの話で日本の読者に影響なし",
   "https://www.seroundtable.com/chatgpt-20-percent-google-42451.html": "skipped:OpenAI 側の発言の報道。openai.com を開いて確かめられない",
   "https://www.seroundtable.com/openai-updates-chatgpt-ads-bidding-options-42470.html": "skipped:ChatGPT 広告の入札の変更。openai.com を開いて確かめられない",
-  "https://www.seroundtable.com/google-ai-overview-local-pack-action-buttons-42483.html": "skipped:表示の観察報道。公式発表なし"
+  "https://www.seroundtable.com/google-ai-overview-local-pack-action-buttons-42483.html": "skipped:表示の観察報道。公式発表なし",
+  "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X": "written:december-2026-core-update",
+  "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc": "written:december-2026-core-update"
 }
