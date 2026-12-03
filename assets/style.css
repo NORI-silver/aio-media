@@ -522,3 +522,20 @@ td.ok{color:var(--ok)}td.ng{color:var(--ng);font-weight:700}td.warn{color:var(--
 .shot a{display:block;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .shot img{display:block;width:100%;height:auto}
 .shot figcaption{margin-top:8px;font-size:.84rem;line-height:1.6;color:var(--muted);text-align:center}
+
+/* ---------- ニュースのプッシュ通知(assets/push.js) ---------- */
+.push-box{border:1px solid #cbd9fb;background:linear-gradient(135deg,#f2f6ff,#f8f4ff);border-radius:var(--r);padding:16px 20px;margin:28px 0}
+.sec>.push-box:first-child{margin-top:0}
+.push-h{font-weight:800;margin:0 0 .3em;color:var(--ink)}
+.push-p{margin:.3em 0;font-size:.94rem}
+.push-ok{margin:.3em 0;color:var(--ok);font-weight:700}
+.push-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:.7em 0 .2em}
+.push-btn{font:inherit;font-weight:700;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:10px 22px;cursor:pointer;min-height:44px}
+.push-btn:hover{background:var(--brand-d)}
+.push-btn.push-sub{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+.push-btn.push-sub:hover{background:var(--soft2)}
+.push-btn:disabled{opacity:.6;cursor:wait}
+.push-link{font:inherit;font-size:.88rem;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;padding:6px 0}
+.push-steps{margin:.4em 0;padding-left:1.4em;font-size:.94rem}
+.push-steps li{margin:4px 0}
+.push-note{margin:.6em 0 0;font-size:.88rem;color:var(--ink2);background:#fff;border-radius:var(--r-sm);padding:8px 12px}

@@ -4,6 +4,7 @@
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
 - 2026-12-04 / Claude / Nori「サイト運営者がなにをしたらいいかを書かないと価値がない」→ news/december-2026-core-update に「サイト運営者がやること」(前・最中・後、10の質問、やってはいけないこと)、docs/news.md・writing.md に必須ルール、毎日のニュース予約にも追加 / 下のPR / たとえの差し替えは「記事のたとえ」スレッドが担当
+- 2026-12-04 / Claude / Nori「ニュースは通知できるようにしたい、サイト側で」→ ブラウザのプッシュ通知。/news/・トップ・ニュース記事に「通知を受け取る」、Worker(worker/src/push.js、Durable Object)が5分ごとに /news/feed.xml を見て新しいニュース記事を自動で送る。iPhone はホーム画面に追加で対応(manifest) / 下のPR / 登録数は PushHub の stats()。届かない報告があれば sw.js と push.js を確認
 - 2026-12-03 / Claude / Nori「実際の画面の画像を」「これまでの記事も」→ 内蔵ブラウザで30画面を撮り、赤枠つきで50記事すべてに入れた({{screen:…}} と tools/screens.py、手順は docs/writing.md) / 下のPR / 新しい記事も同じ仕組みで画面を入れる。画面が変わったら撮り直す
 - 2026-12-03 / Claude / Nori「アメリカのAIO・AIの記事をたくさんリッチに」→ 新記事5本 aio/us-ai-search-trends(2026年の米国の動き+日本で使えるか一覧)・ai-overviews-clicks(Pew・Ahrefs・Seer・Google)・perplexity・ai-search-share(Statcounter・Similarweb+6サイトのGA4)・ai-agents-choose(Instinct・MetaのMuse)。Search Console の生成AIレポートにクリック数が出るようになったので3記事を直した。writing.md のたとえ一覧に追加 / 下のPR / 画面の画像は Mac で撮って足す。日本でMuse・ユニバーサルカート・AIモードのホテル予約が始まったら us-ai-search-trends の表を更新
 - 2026-12-03 / Claude / Nori「広告運用をもっとリッチに、米国の機能や実績も」→ 新記事 ads/ai-max・ads/ai-search-ads・ads/us-ad-ai-features、meta-advantage-plus に Meta 決算(2026年4〜6月期)の数字、ads-seo-aio の ChatGPT 広告の日本開始(8/11)、図7枚 / 下のPR / AIモード広告の日本開始・Meta の次の決算(2027年1月)・ChatGPT広告の数字が出たら更新
