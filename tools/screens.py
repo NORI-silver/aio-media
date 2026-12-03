@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""実際の画面の画像(スクリーンショット)に赤枠・番号を付けて assets/img/screens/<名前>.webp に書き出す。
+
+使い方: python3 tools/screens.py <撮った画像のフォルダ> [名前 ...]
+  - 撮った画像(<名前>.jpg / .png)はリポジトリに入れない(アカウントのアイコンなどが写っているため)。
+  - SHOTS に「切り取る範囲・隠す範囲・赤枠と説明」を書く。座標は撮った画像のピクセル。
+  - 隠す範囲(mask)は、すぐ左のピクセルの色でぬりつぶす(アカウントのアイコン・履歴など)。
+くわしい手順は docs/writing.md の「実際の画面の画像を入れる」。
+"""
+import os
+import sys
+
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "assets", "img", "screens")
+FONT = "/usr/share/fonts/opentype/ipafont-gothic/ipagp.ttf"
+RED = (220, 38, 38)
+AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントのアイコン
+
+# 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
+SHOTS = {
+    "g-aio-overview": dict(crop=(0, 0, 800, 600), mask=[(748, 18, 792, 64)],
+        marks=[(62, 132, 592, 244, "AIによる概要"), (94, 245, 193, 265, "引用元", (200, 246))]),
+    "g-aio-sources": dict(crop=(55, 125, 600, 510), mask=[],
+        marks=[(88, 268, 376, 500, "引用元のサイト"), (94, 245, 193, 265, "ここを押す", (200, 246))]),
+    "g-aio-own": dict(crop=(55, 185, 600, 640), mask=[],
+        marks=[(62, 222, 595, 425, "AIによる概要(当サイトの説明)"), (62, 528, 595, 632, "ふつうの検索結果")]),
+    "g-organic-own": dict(crop=(55, 285, 800, 395), mask=[],
+        marks=[(62, 290, 250, 324, "サイト名・URL", (258, 294)), (62, 323, 548, 350, "タイトル", (556, 324)), (62, 350, 598, 388, "説明文", (606, 356))]),
+    "g-search-ads": dict(crop=(0, 0, 800, 560), mask=[(748, 18, 792, 64)],
+        marks=[(62, 143, 188, 174, "広告の印"), (62, 200, 598, 316, "検索広告")]),
+    "g-ai-mode": dict(crop=(0, 0, 800, 525), mask=[(748, 18, 792, 62), (618, 22, 668, 58)],
+        marks=[(60, 26, 122, 54, "AIモード"), (308, 93, 592, 132, "質問"), (374, 189, 461, 208, "引用元", (468, 189))]),
+    "g-ai-mode-booking": dict(crop=(215, 0, 790, 525), mask=[],
+        marks=[(228, 146, 462, 230, "お店の情報", (470, 150)), (228, 350, 732, 438, "予約できる時間", (482, 352))]),
+    "g-local": dict(crop=(0, 110, 800, 630), mask=[],
+        marks=[(74, 244, 422, 552, "お店の一覧"), (426, 250, 792, 626, "地図")]),
+    "g-shopping": dict(crop=(0, 170, 800, 640), mask=[],
+        marks=[(62, 180, 238, 210, "ショッピング広告"), (62, 549, 172, 574, "AIによる概要")]),
+    "gsc-performance": dict(crop=(0, 62, 800, 640), mask=[],
+        marks=[(18, 192, 596, 281, "4つの数字"), (549, 107, 737, 137, "aio だけに絞りこみ"), (40, 570, 760, 624, "生成AI機能のレポート")]),
+    "gsc-ai-report": dict(crop=(0, 0, 800, 545), mask=[AVATAR],
+        marks=[(18, 58, 196, 90, "生成AI機能のレポート"), (18, 192, 452, 281, "AIでの表示回数")]),
+    "gsc-index": dict(crop=(0, 55, 800, 525), mask=[],
+        marks=[(34, 95, 326, 190, "登録済み・未登録の数", (340, 100))]),
+    "gsc-index-reasons": dict(crop=(30, 150, 770, 610), mask=[],
+        marks=[(38, 284, 762, 323, "canonical", (252, 288)), (38, 444, 762, 482, "検出", (232, 447)), (38, 483, 762, 521, "クロール済み", (232, 486))]),
+    "gsc-sitemaps": dict(crop=(0, 55, 800, 640), mask=[],
+        marks=[(52, 168, 748, 202, "サイトマップのURLを入れて送信", (290, 128)), (38, 410, 762, 486, "成功しました", (300, 448))]),
+    "gsc-inspect": dict(crop=(0, 0, 800, 545), mask=[AVATAR],
+        marks=[(16, 63, 266, 90, "調べたURL"), (48, 182, 562, 250, "登録の状態"), (576, 278, 752, 304, "登録をリクエスト")]),
+    "gsc-inspect-canonical": dict(crop=(35, 100, 770, 470), mask=[],
+        marks=[(80, 250, 460, 274, "スマートフォン用Googlebot", (468, 247)), (80, 397, 562, 462, "正規URL(canonical)", (570, 400))]),
+    "ga4-channels": dict(crop=(0, 0, 800, 560), mask=[AVATAR],
+        marks=[(398, 64, 556, 90, "期間"), (100, 482, 760, 549, "どこから来たか(チャネル)")]),
+    "site-robots": dict(crop=(0, 0, 520, 548), mask=[],
+        marks=[(4, 66, 180, 100, "OpenAIのクローラーを許可", (188, 66)), (4, 522, 320, 545, "サイトマップの場所", (328, 518))]),
+    "site-llms": dict(crop=(0, 0, 800, 240), mask=[],
+        marks=[(4, 8, 130, 30, "サイト名", (138, 4)), (4, 82, 798, 150, "ページの一覧と説明", (300, 62))]),
+    "site-sitemap": dict(crop=(0, 70, 560, 380), mask=[],
+        marks=[(20, 94, 300, 148, "1ページ分(URLと更新日)", (308, 100))]),
+    "checker-input": dict(crop=(0, 50, 800, 420), mask=[],
+        marks=[(76, 304, 724, 360, "URLを入れて「診断する」")]),
+    "checker-result": dict(crop=(60, 140, 740, 640), mask=[],
+        marks=[(80, 175, 206, 302, "点数"), (78, 344, 726, 456, "点数の内訳")]),
+    "checker-items": dict(crop=(60, 50, 740, 640), mask=[],
+        marks=[(62, 150, 738, 324, "AIクローラーへの公開"), (64, 371, 738, 508, "注意と直し方", (300, 340))]),
+    "richresults": dict(crop=(0, 0, 800, 615), mask=[(748, 6, 794, 46)],
+        marks=[(50, 204, 462, 252, "有効なアイテム"), (36, 506, 765, 613, "見つかった構造化データ")]),
+    "richresults-html": dict(crop=(480, 150, 800, 640), mask=[],
+        marks=[(482, 198, 592, 244, "Googleが受け取ったHTML")]),
+    "status-dashboard": dict(crop=(0, 0, 800, 640), mask=[],
+        marks=[(8, 338, 792, 373, "予告(Information)", (180, 342)), (8, 376, 792, 411, "完了(13日20時間)", (180, 380))]),
+    "ads-transparency": dict(crop=(0, 0, 800, 640), mask=[(748, 6, 794, 46)],
+        marks=[(266, 199, 534, 243, "広告主名やサイトで検索"), (0, 438, 434, 504, "広告の数と絞りこみ")]),
+    "meta-adlibrary": dict(crop=(0, 0, 800, 640), mask=[],
+        marks=[(30, 56, 770, 90, "キーワードで検索"), (44, 370, 218, 390, "出ている場所", (226, 368))]),
+    "jpcert-alert": dict(crop=(180, 180, 800, 640), mask=[],
+        marks=[(224, 198, 672, 256, "注意喚起の題名"), (224, 306, 346, 392, "番号と公開・更新日", (354, 330))]),
+    "chatgpt-answer": dict(crop=(100, 40, 750, 470), mask=[],
+        marks=[(428, 61, 732, 99, "質問"), (114, 370, 366, 440, "出典(引用元リンク)", (374, 384))]),
+}
+
+
+def render(src, name, spec):
+    im = Image.open(src).convert("RGB")
+    d = ImageDraw.Draw(im)
+    for (x0, y0, x1, y1) in spec["mask"]:
+        color = im.getpixel((max(x0 - 3, 0), y0 + 2))
+        d.rectangle((x0, y0, x1, y1), fill=color)
+    cx0, cy0, cx1, cy1 = spec["crop"]
+    im = im.crop((cx0, cy0, cx1, cy1))
+    scale = 2
+    im = im.resize((im.width * scale, im.height * scale), Image.LANCZOS)
+    d = ImageDraw.Draw(im)
+    font = ImageFont.truetype(FONT, 34)
+    for i, m in enumerate(spec["marks"], 1):
+        x0, y0, x1, y1, label = m[:5]
+        pos = m[5] if len(m) > 5 else None  # 説明の札の左上(撮った画像の座標)。ないときは枠の上
+        box = [(x0 - cx0) * scale, (y0 - cy0) * scale, (x1 - cx0) * scale, (y1 - cy0) * scale]
+        box = [max(box[0], 2), max(box[1], 2), min(box[2], im.width - 3), min(box[3], im.height - 3)]
+        d.rounded_rectangle(box, radius=8, outline=RED, width=5)
+        text = f"{'①②③④⑤'[i - 1]} {label}"
+        tw = d.textlength(text, font=font)
+        th = 46
+        if pos:
+            lx = min((pos[0] - cx0) * scale, im.width - tw - 24)
+            ly = min(max((pos[1] - cy0) * scale, 0), im.height - th)
+        else:
+            lx = min(max(box[0], 2), im.width - tw - 24)
+            ly = box[1] - th - 4 if box[1] - th - 4 >= 0 else box[3] + 4
+            if ly + th > im.height:
+                ly = box[1] + 4
+        d.rounded_rectangle((lx, ly, lx + tw + 20, ly + th), radius=10, fill=RED)
+        d.text((lx + 10, ly + 5), text, font=font, fill="white")
+    # 本文の幅(最大760px)に合わせて縮める。文字がつぶれないよう 2 倍で描いてから縮める
+    w = min(im.width // scale * 1.4, 1100)
+    if im.width > w:
+        im = im.resize((int(w), int(im.height * w / im.width)), Image.LANCZOS)
+    os.makedirs(OUT, exist_ok=True)
+    out = os.path.join(OUT, name + ".webp")
+    im.save(out, "WEBP", quality=80, method=6)
+    return out, im.size
+
+
+def main():
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    src_dir, names = sys.argv[1], sys.argv[2:] or list(SHOTS)
+    for name in names:
+        src = next((os.path.join(src_dir, name + e) for e in (".jpg", ".png") if os.path.exists(os.path.join(src_dir, name + e))), None)
+        if not src:
+            print("撮った画像がありません:", name)
+            continue
+        out, size = render(src, name, SHOTS[name])
+        print(f"{os.path.relpath(out, ROOT)} {size[0]}x{size[1]} {os.path.getsize(out) // 1024}KB")
+
+
+if __name__ == "__main__":
+    main()

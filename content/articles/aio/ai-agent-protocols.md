@@ -45,6 +45,10 @@ ACP は、ChatGPT の中で、チャットを出ずに商品を買える「Insta
 
 UCP は、Google の AI モードや Gemini の中で買い物ができるようにする決まりで、Google が Shopify・Etsy・Wayfair・Target・Walmart と一緒に作り、2026年1月に発表しました。2026年11月時点で、対象は米国・カナダ・オーストラリアの一部のお店です。くわしくは「[UCPとは?](/glossary/ucp/)」で説明しています。
 
+日本でも、AI モードの答えの中で予約できる時間まで出るようになっています。UCP は、こうした「AI の中で手続きまで進む」流れを買い物にも広げるためのルールです。
+
+{{screen:g-ai-mode-booking|画面1 AI モードで「今夜19時に渋谷で2人で予約できるイタリアン」と聞いた画面。①お店の情報と②予約できる時間が答えの中に出る(2026年12月3日撮影)}}
+
 ### AP2:「本人がOKした」ことを証明する委任状
 
 AP2 は、AIエージェントが人の代わりに支払うときに、**「本人が、この買い物を、この条件で OK した」ことを、あとから確かめられる形で残す** ための決まりです。Google が2025年9月16日に発表し、Adyen・American Express・Mastercard・PayPal・JCB など60を超える会社が参加しました([Google Cloud Blog](https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol))。

@@ -66,6 +66,10 @@ AI 検索そのもの(広告ではない部分)のアメリカの事例は、[�
 
 {{figure:ads-meta-ai-numbers|図2 Metaの決算説明で出たAI広告の数字(2026年7月29日)}}
 
+Meta の広告ライブラリで日本の広告を見ると、「この広告には複数のバージョンがあります」と書かれたものがあります。1つの広告に何種類もの素材を入れ、AI が組み合わせを選ぶ形です。
+
+{{screen:meta-adlibrary|画面1 Meta の広告ライブラリで「パン屋」を検索した画面。②どこ(Facebook・Instagram など)に出ているかもわかる(2026年12月3日撮影)}}
+
 Meta(Facebook・Instagram の会社)は、2026年7月29日の決算説明(2026年4〜6月期)で、AI 広告について次のように話しています(Meta「[Q2 2026 Earnings Call Transcript](https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/META-Q2-2026-Earnings-Call-Transcript.pdf)」、2026年12月3日確認)。
 
 - **Advantage+ の売上のペースは年750億ドル超**(Advantage+ を使った広告の売上を1年分にした数字。Meta の広告の売上は同じ期に594億ドルで、前年より27%増)

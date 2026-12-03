@@ -33,6 +33,10 @@ Google の検索結果の上に出る「**AI Overviews(エーアイ・オーバ�
 - AI 検索全体への工夫の「AIO」
 - Google の機能の名前の「AIO」
 
+実際に ChatGPT に「AIO対策とは」と聞くと、AI Optimization(AI 検索の最適化)の意味で答えました。
+
+{{screen:chatgpt-answer|画面1 ChatGPT(ログインなし)に「AIO対策とは何ですか?出典をつけて短く教えて」と聞いた画面。②答えの下に出典のリンクが付く(2026年12月3日撮影)}}
+
 どちらの話なのかは、話の流れで見分ける必要があります。このサイトでは、Google の機能のほうは「AI Overviews」と書いて区別しています(くわしくは「[AI Overviewsとは?](/aio/ai-overviews/)」)。
 
 ### それぞれの言葉の生まれ
@@ -45,6 +49,10 @@ Google の検索結果の上に出る「**AI Overviews(エーアイ・オーバ�
 ## Googleはどう考えている? [初級]
 
 呼び方よりも大事なのが、Google の考え方です。
+
+呼び方はちがっても、目ざす場所は同じです。たとえば Google の検索結果の上に出る「AI による概要」がその1つです。
+
+{{screen:g-aio-overview|画面2 Google で「検索エンジン最適化とは何ですか」と検索した画面。①が AI による概要、②を押すと引用元のサイトが出る(2026年12月3日撮影)}}
 
 Google は、公式のガイド「[Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)」(2026年7月10日更新)の中で、AEO や GEO という言葉にふれたうえで、**「AI 検索への工夫は、検索への工夫であり、つまり SEO だ」** と書いています。SEO(エス・イー・オー)は、検索結果で上のほうに出すための工夫のことです。
 

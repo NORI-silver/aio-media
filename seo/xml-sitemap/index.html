@@ -62,6 +62,8 @@
 &lt;url&gt;&lt;loc&gt;https://aio.shiokonbu.com/aio/ai-overviews/&lt;/loc&gt;&lt;lastmod&gt;2026-11-09&lt;/lastmod&gt;&lt;/url&gt;
 &lt;url&gt;&lt;loc&gt;https://aio.shiokonbu.com/seo/structured-data/&lt;/loc&gt;&lt;lastmod&gt;2026-11-09&lt;/lastmod&gt;&lt;/url&gt;
 &lt;/urlset&gt;</code></pre>
+<p>このサイトの sitemap.xml をブラウザで開くと、次のように見えます。</p>
+<figure class="shot" id="shot-site-sitemap"><a href="/assets/img/screens/site-sitemap.webp"><img src="/assets/img/screens/site-sitemap.webp" alt="画面1 当サイトの sitemap.xml をブラウザで開いたところ。①1ページ分ごとに URL(loc)と更新日(lastmod)を書く(2026年12月3日撮影)" width="784" height="434" loading="lazy" decoding="async"></a><figcaption>画面1 当サイトの sitemap.xml をブラウザで開いたところ。①1ページ分ごとに URL(loc)と更新日(lastmod)を書く(2026年12月3日撮影)</figcaption></figure>
 <ul><li><code>&lt;loc&gt;</code>:ページのURL。<strong>https:// から始まる完全なURL</strong> で書きます。</li><li><code>&lt;lastmod&gt;</code>:ページを最後に大きく更新した日。</li></ul>
 <p>Google が守るよう求めているルールは次のとおりです。</p>
 <div class="table"><table><tr><th>ルール</th><th>内容</th></tr><tr><td>上限</td><td>1ファイルにつき <strong>5万URL または 50MB(圧縮前)</strong> まで。超える場合は分割する</td></tr><tr><td>URL</td><td>絶対URLで書く</td></tr><tr><td>載せるURL</td><td>検索に出したい代表URL(<a href="/seo/canonical-url/">canonical</a> と同じもの)だけ</td></tr><tr><td>形式</td><td>XML のほか、RSS・Atom、URLを1行ずつ並べたテキストファイルも使える</td></tr></table></div>
@@ -69,6 +71,8 @@
 <h2 id="search-consoleへはどう送る">Search Consoleへはどう送る? <span class="lv lv-mid">中級</span></h2>
 <p>サイトマップを Google に知らせる方法は主に2つです。</p>
 <ol><li><strong>Search Console の「サイトマップ」レポートで送信する</strong>:サイトマップのURLを入力して送信します。Google がいつ読み込んだか、エラーがないかも確認できます。</li><li><strong>robots.txt に1行書く</strong>:<code>Sitemap: https://example.com/sitemap.xml</code> と書いておくと、Google が次に robots.txt を読んだときに見つけます。このサイトの <a href="/robots.txt">robots.txt</a> にも入っています。</li></ol>
+<p>Search Console の「サイトマップ」の画面は次のとおりです。</p>
+<figure class="shot" id="shot-gsc-sitemaps"><a href="/assets/img/screens/gsc-sitemaps.webp"><img src="/assets/img/screens/gsc-sitemaps.webp" alt="画面2 Search Console の「サイトマップ」。①サイトマップの URL を入れて送信し、②「成功しました」と出れば読み込まれている(2026年12月3日撮影)" width="1100" height="804" loading="lazy" decoding="async"></a><figcaption>画面2 Search Console の「サイトマップ」。①サイトマップの URL を入れて送信し、②「成功しました」と出れば読み込まれている(2026年12月3日撮影)</figcaption></figure>
 <p>両方やっておくと確実です。Search Console をまだ使っていない場合は「<a href="/seo/search-console-start/">Search Consoleの始め方</a>」を参考にしてください。</p>
 <h2 id="lastmodやpriorityはどう扱われる">lastmodやpriorityはどう扱われる? <span class="lv lv-adv">上級</span></h2>
 <h3 id="priority-と-changefreq-は無視される">priority と changefreq は無視される</h3>

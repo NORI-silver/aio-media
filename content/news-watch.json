@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-02T15:05:38Z",
+ "checked": "2026-12-03T17:16:00Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -49,6 +49,24 @@
   }
  },
  "items": [
+  {
+   "source": "google-blog-search",
+   "source_name": "Google 公式ブログ(検索)",
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "published": "2026-12-02T17:00:00Z",
+   "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+   "first_seen": "2026-12-03T17:16:00Z"
+  },
+  {
+   "source": "google-ads",
+   "source_name": "Google 公式ブログ(広告・コマース)",
+   "title": "6 tips to stay safe online and spot modern advertising scams",
+   "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+   "published": "2026-12-02T16:00:00Z",
+   "summary": "Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.",
+   "first_seen": "2026-12-03T17:16:00Z"
+  },
   {
    "source": "google-blog-search",
    "source_name": "Google 公式ブログ(検索)",

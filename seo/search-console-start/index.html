@@ -51,6 +51,8 @@
 <h2 id="search-consoleで何がわかる">Search Consoleで何がわかる? <span class="lv lv-basic">初級</span></h2>
 <p>最初に覚えておきたい画面は4つです。</p>
 <div class="table"><table><tr><th>画面</th><th>わかること</th></tr><tr><td>検索パフォーマンス</td><td>どの検索語・ページで、何回表示・クリックされたか、平均の掲載順位</td></tr><tr><td>ページ(インデックス作成)</td><td>検索に登録されたページと、登録されていないページとその理由</td></tr><tr><td>URL検査</td><td>1つのURLが登録されているか、最後にいつクロールされたか</td></tr><tr><td>サイトマップ</td><td>送ったサイトマップを Google が読めたか</td></tr></table></div>
+<p>いちばんよく見る「検索パフォーマンス」の画面は次のとおりです。</p>
+<figure class="shot" id="shot-gsc-performance"><a href="/assets/img/screens/gsc-performance.webp"><img src="/assets/img/screens/gsc-performance.webp" alt="画面1 Search Console の「検索パフォーマンス」。①クリック数・表示回数・CTR・平均掲載順位の4つの数字、②当サイトだけに絞りこむフィルタ、③生成 AI 機能のレポートへの入口(当サイト、過去3か月。2026年12月3日撮影)" width="1100" height="794" loading="lazy" decoding="async"></a><figcaption>画面1 Search Console の「検索パフォーマンス」。①クリック数・表示回数・CTR・平均掲載順位の4つの数字、②当サイトだけに絞りこむフィルタ、③生成 AI 機能のレポートへの入口(当サイト、過去3か月。2026年12月3日撮影)</figcaption></figure>
 <p>Google アナリティクス(GA4)が「サイトに来た後」の行動を測るのに対して、Search Console は <strong>「検索結果で見られてからクリックされるまで」</strong> を測る道具です。</p>
 <h2 id="登録するときは-ドメイン-と-urlプレフィックス-のどちらを選ぶ">登録するときは「ドメイン」と「URLプレフィックス」のどちらを選ぶ? <span class="lv lv-basic">初級</span></h2>
 <p>サイトを登録するとき、2種類の「プロパティ」(Search Console に登録するサイトの単位)から選びます(<a href="https://support.google.com/webmasters/answer/34592" target="_blank" rel="noopener">Google のヘルプ</a>)。</p>
@@ -63,9 +65,13 @@
 <p>どの方法でも、<strong>確認が済んだ後もタグやレコードを消してはいけません</strong>。Search Console は定期的に確認し続けていて、消すと所有権が外れます。担当者が変わるときに備えて、複数の人・複数の方法で確認しておくこともできます。</p>
 <h2 id="登録したら最初に何をする">登録したら最初に何をする? <span class="lv lv-mid">中級</span></h2>
 <ol><li><strong>サイトマップを送信する</strong>:「サイトマップ」画面で <code>sitemap.xml</code> のURLを送ります。作り方は「<a href="/seo/xml-sitemap/">XMLサイトマップとは?</a>」で解説しています。</li><li><strong>トップページを URL検査にかける</strong>:検査バーにURLを入れ、「URL は Google に登録されています」と出るか確かめます。</li><li><strong>新しいページは登録をリクエストする</strong>:URL検査で未登録のときは「インデックス登録をリクエスト」を押せます。1日の上限があり、押しても登録が保証されるわけではありません。ページが多い場合は、サイトマップの更新日(lastmod)を正しく保つほうが効率的です。</li><li><strong>数日〜数週間たったら「検索パフォーマンス」を見る</strong>:データがたまるまで少し時間がかかります。効果が出るまでの期間の目安は「<a href="/seo/how-long-seo-takes/">SEOは時間がかかるって本当?</a>」で説明しています。</li></ol>
+<p>サイトマップは、左のメニューの「サイトマップ」から送ります。</p>
+<figure class="shot" id="shot-gsc-sitemaps"><a href="/assets/img/screens/gsc-sitemaps.webp"><img src="/assets/img/screens/gsc-sitemaps.webp" alt="画面2 Search Console の「サイトマップ」。①サイトマップの URL を入れて送信し、②「成功しました」と出れば読み込まれている(2026年12月3日撮影)" width="1100" height="804" loading="lazy" decoding="async"></a><figcaption>画面2 Search Console の「サイトマップ」。①サイトマップの URL を入れて送信し、②「成功しました」と出れば読み込まれている(2026年12月3日撮影)</figcaption></figure>
 <h2 id="url検査の結果はどう読む">URL検査の結果はどう読む? <span class="lv lv-adv">上級</span></h2>
 <p>URL検査は、Google が最後に登録したときのページの状態を表示します(「公開 URL をテスト」を押すと、今のページをその場で確かめられます)。このサイトで2026年11月9日に確かめた実際の結果です。</p>
 <div class="table"><table><tr><th>項目</th><th>トップページ</th><th>公開直後の記事</th></tr><tr><td>登録状況</td><td>送信して登録されました</td><td>検出 - インデックス未登録</td></tr><tr><td>robots.txt</td><td>許可</td><td>—</td></tr><tr><td>最終クロール</td><td>2026年11月9日</td><td>まだ</td></tr><tr><td>ユーザーが指定した正規URL</td><td><code>https://aio.shiokonbu.com/</code></td><td>—</td></tr><tr><td>Google が選択した正規URL</td><td><code>https://aio.shiokonbu.com/</code></td><td>—</td></tr></table></div>
+<p>URL 検査の画面は次のとおりです。</p>
+<figure class="shot" id="shot-gsc-inspect"><a href="/assets/img/screens/gsc-inspect.webp"><img src="/assets/img/screens/gsc-inspect.webp" alt="画面3 Search Console の「URL 検査」。①調べた URL、②Google に登録されているか、③登録をリクエストするボタン(2026年12月3日撮影)" width="1100" height="749" loading="lazy" decoding="async"></a><figcaption>画面3 Search Console の「URL 検査」。①調べた URL、②Google に登録されているか、③登録をリクエストするボタン(2026年12月3日撮影)</figcaption></figure>
 <p>読むときのポイントは次のとおりです。</p>
 <ul><li><strong>「送信して登録されました」</strong>:サイトマップで送ったURLが、検索に登録された状態です。</li><li><strong>「検出 - インデックス未登録」</strong>:Google がURLの存在は知っているが、まだクロールしていない状態です。公開直後のサイトではよくあることで、時間とともに進むのを待ちます。長く続く場合は、内部リンクを増やす、ページの中身を充実させるといった対策を考えます。</li><li><strong>「クロール済み - インデックス未登録」</strong>:Google がページを読みに来たうえで、登録しなかった状態です。Google のヘルプは2026年11月に「多くのサイトでよく見られる。必ずしも問題ではない」と説明を書き換えました。大事なページのときだけ原因を確かめます(「<a href="/news/crawled-currently-not-indexed-help-update/">「クロール済み - インデックス未登録」の説明が変更</a>」)。</li><li><strong>2つの正規URLが一致しているか</strong>:一致していれば、サイト側の指定どおりに扱われています。違う場合の考え方は「<a href="/seo/canonical-url/">canonical(正規URL)とは?</a>」で解説しています。</li><li><strong>「登録されています」は「表示される」の保証ではない</strong>:Google は、URL検査はすべての表示条件を確かめるものではないとしています。</li></ul>
 <h3 id="ai-overviewsでの表示はどこで見る">AI Overviewsでの表示はどこで見る?</h3>
