@@ -522,6 +522,12 @@ td.ok{color:var(--ok)}td.ng{color:var(--ng);font-weight:700}td.warn{color:var(--
 .shot a{display:block;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .shot img{display:block;width:100%;height:auto}
 .shot figcaption{margin-top:8px;font-size:.84rem;line-height:1.6;color:var(--muted);text-align:center}
+<<<<<<< HEAD
+/* 記事のチェックリスト(本文の「- [ ] 〜」) */
+.checklist{list-style:none;padding-left:0}
+.checklist li{position:relative;padding-left:1.9em;margin:.45em 0}
+.checklist .ck{position:absolute;left:.15em;top:.3em;width:1.05em;height:1.05em;border:2px solid var(--brand);border-radius:4px;background:#fff}
+=======
 
 /* ---------- ニュースのプッシュ通知(assets/push.js) ---------- */
 .push-box{border:1px solid #cbd9fb;background:linear-gradient(135deg,#f2f6ff,#f8f4ff);border-radius:var(--r);padding:16px 20px;margin:28px 0}
@@ -539,3 +545,4 @@ td.ok{color:var(--ok)}td.ng{color:var(--ng);font-weight:700}td.warn{color:var(--
 .push-steps{margin:.4em 0;padding-left:1.4em;font-size:.94rem}
 .push-steps li{margin:4px 0}
 .push-note{margin:.6em 0 0;font-size:.88rem;color:var(--ink2);background:#fff;border-radius:var(--r-sm);padding:8px 12px}
+>>>>>>> origin/main

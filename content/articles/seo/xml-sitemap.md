@@ -72,6 +72,20 @@ Search Console の「サイトマップ」の画面は次のとおりです。
 
 両方やっておくと確実です。Search Console をまだ使っていない場合は「[Search Consoleの始め方](/seo/search-console-start/)」を参考にしてください。
 
+### 今日やることのチェックリスト
+
+- [ ] ブラウザで `https://あなたのサイト/sitemap.xml` を開き、サイトマップがあるか確かめた(WordPress なら `/wp-sitemap.xml` のこともあります)
+- [ ] Search Console の「サイトマップ」に送信し、ステータスが「成功しました」になっている
+- [ ] robots.txt に `Sitemap:` の1行がある
+- [ ] サイトマップに、noindex のページ・転送(リダイレクト)されるページ・消したページが入っていない
+- [ ] 記事を大きく直したときに、`lastmod` の日付が変わる設定になっている
+
+### やってはいけないこと
+
+- **中身を変えていないのに `lastmod` の日付だけ新しくする**:Google は、正確でない `lastmod` を使わなくなります
+- **priority や changefreq の調整に時間をかける**:Google は使っていません
+- **サイトマップを送れば必ず登録されると考える**:サイトマップは「ページがあること」を伝えるだけです。登録されるかは、ページの中身で決まります
+
 ## lastmodやpriorityはどう扱われる? [上級]
 
 ### priority と changefreq は無視される
