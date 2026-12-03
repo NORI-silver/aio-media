@@ -18,3 +18,16 @@ simple = { limit = 10, period = 60 }
 name = "HOST_LIMITER"
 namespace_id = "1002"
 simple = { limit = 20, period = 60 }
+
+# ニュースのプッシュ通知:宛先と鍵を保存する Durable Object(SQLite。無料プランで使える)
+[[durable_objects.bindings]]
+name = "PUSH_HUB"
+class_name = "PushHub"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["PushHub"]
+
+# 5分ごとに /news/feed.xml を見て、新しいニュース記事があれば通知を送る
+[triggers]
+crons = ["*/5 * * * *"]

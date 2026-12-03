@@ -8,6 +8,11 @@
 // - http/https・80/443番ポートだけ。IPアドレス直書き・localhost・社内向けの名前・プライベートIPに解決される名前は拒否
 // - リダイレクトは1回ずつ同じ確認をしてから追う(最大5回)。読み込みはサイズ上限とタイムアウトつき
 // - 他のサイトからのブラウザ呼び出しは CORS で断る(ALLOWED_ORIGINS)
+//
+// ニュースのプッシュ通知(/api/push/*)と5分ごとの新着確認は worker/src/push.js
+
+import { handlePush } from "./push.js";
+export { PushHub } from "./push.js";
 
 const UA = "AIOCheckerBot/1.0 (+https://aio.shiokonbu.com/aio-checker/)";
 const TIMEOUT_MS = 8000;
@@ -59,8 +64,9 @@ export default {
       : {};
     if (origin && !allowed.includes(origin)) return json({ error: "このAPIは AIO対策ナビ の診断ページから使ってください。" }, 403);
     if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: { ...cors, "Access-Control-Allow-Methods": "GET", "Access-Control-Max-Age": "86400" } });
+      return new Response(null, { status: 204, headers: { ...cors, "Access-Control-Allow-Methods": "GET, POST", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400" } });
     }
+    if (url.pathname.startsWith("/api/push/")) return handlePush(request, env, url, json, cors);
     if (url.pathname === "/" || url.pathname === "/health") return json({ ok: true, page: SITE + "/aio-checker/" }, 200, cors);
     if (url.pathname !== "/api/check" || request.method !== "GET") return json({ error: "見つかりません" }, 404, cors);
 
@@ -104,6 +110,13 @@ export default {
       })));
     }
     return new Response(body, { headers: { "Content-Type": "application/json; charset=utf-8", "X-Cache": "MISS", ...cors } });
+  },
+
+  // 5分ごと:新しいニュース記事があれば通知を送る(worker/src/push.js)
+  async scheduled(event, env, ctx) {
+    if (!env.PUSH_HUB) return;
+    const hub = env.PUSH_HUB.get(env.PUSH_HUB.idFromName("news"));
+    ctx.waitUntil(hub.checkFeed());
   },
 };
 
