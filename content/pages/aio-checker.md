@@ -3,7 +3,7 @@ title: AIO診断ツール
 seo_title: AIOチェックツール(無料)|URLだけでAI検索対策を診断
 description: URLを入れるだけで、AIO対策(AI検索対策)ができているかを無料でチェックする診断ツールです。AIクローラーへの公開設定・構造化データ・見出しなど最大38項目を点数と直し方で示します。登録不要。
 template: checker
-updated: 2026-11-30
+updated: 2026-12-03
 ---
 ## AIOチェックツールでは何を診断する?
 
@@ -96,7 +96,7 @@ AIの学習用クローラー(GPTBot・ClaudeBot・Google-Extended など)をブ
 
 ### AIO対策のツールにはどんな種類がある?
 
-大きく3種類あります。①このページのような **診断ツール**(AIに読まれる土台ができているかを見る)、②**引用を記録する道具**(AIの答えに自社が出たかを、質問ごとに記録する。スプレッドシートでも始められる)、③**公式のレポート**(Google Search Console の生成AIのレポート、Bing Webmaster Tools の AI Performance)です。順位やAIのしくみの中の数字を直接見られる外部ツールはない、と Google は説明しています。②と③の使い方は「[AIに引用されているか確認する方法](/aio/ai-citation-tracking/)」で解説しています。
+大きく3種類あります。①このページのような **診断ツール**(AIに読まれる土台ができているかを見る)、②**引用を記録する道具**(AIの答えに自社が出たかを、質問ごとに記録する。スプレッドシートでも始められる)、③**公式のレポート**(Google Search Console の生成AIのレポート、Bing Webmaster Tools の AI Performance)です。順位やAIのしくみの中の数字を直接見られる外部ツールはない、と Google は説明しています。②と③の使い方は「[AIに引用されているか確認する方法](/aio/ai-citation-tracking/)」で、有料の計測ツールの料金と選び方は「[AIOツールの選び方](/aio/ai-visibility-tools/)」で解説しています。
 
 ### AIO対策の検索順位はチェックできる?
 
