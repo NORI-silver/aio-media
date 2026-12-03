@@ -75,6 +75,10 @@
 <p>Google の「リッチリザルト テスト」に URL を入れ、「テスト済みのページを表示」を押すと、Google が受け取った HTML が見られます。ここに本文が入っていれば、Google には読まれています。</p>
 <figure class="shot" id="shot-richresults-html"><a href="/assets/img/screens/richresults-html.webp"><img src="/assets/img/screens/richresults-html.webp" alt="画面1 リッチリザルト テストの「テスト済みのページ」。①Google が受け取った HTML(JavaScript を動かしたあと)を見られる(2026年12月3日撮影)" width="448" height="686" loading="lazy" decoding="async"></a><figcaption>画面1 リッチリザルト テストの「テスト済みのページ」。①Google が受け取った HTML(JavaScript を動かしたあと)を見られる(2026年12月3日撮影)</figcaption></figure>
 <p>ソースに本文がなく、<code>&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;</code> や <code>&lt;div id=&quot;app&quot;&gt;&lt;/div&gt;</code> のような空の箱しかない場合は CSR です。</p>
+<h3 id="確かめたあとのチェックリスト">確かめたあとのチェックリスト</h3>
+<p>大事なページ(トップ・サービス紹介・料金・よく読まれる記事)を5つ選び、上の方法で1つずつ確かめます。</p>
+<ul class="checklist"><li><span class="ck" aria-hidden="true"></span>「ページのソースを表示」で、本文の文章・見出し・料金がそのまま見つかる</li><li><span class="ck" aria-hidden="true"></span>ページの題名(title)と説明文(meta description)も、ソースの中にある</li><li><span class="ck" aria-hidden="true"></span>ほかのページへのリンクが、<code>&lt;a href=&quot;...&quot;&gt;</code> の形でソースの中にある(ボタンを押すと JavaScript で移動するだけになっていない)</li><li><span class="ck" aria-hidden="true"></span>空の箱(<code>&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;</code> など)しかないページがあれば、制作会社や使っているサービスに「サーバー側で HTML を作れるか」を聞いた</li></ul>
+<p>ソースに本文がないページを見つけたら、下の「CSRのサイトはどう直す?」の3つの選択肢から、直し方を制作会社と相談します。</p>
 <h2 id="csrのサイトはどう直す">CSRのサイトはどう直す? <span class="lv lv-adv">上級</span></h2>
 <h3 id="選択肢は3つ">選択肢は3つ</h3>
 <div class="table"><table><tr><th>方法</th><th>内容</th><th>向いている場面</th></tr><tr><td><strong>静的生成(SSG)</strong></td><td>公開前に全ページのHTMLを作っておく</td><td>ブログ、メディア、会社サイトなど、内容が頻繁に変わらないページ</td></tr><tr><td><strong>サーバーサイドレンダリング(SSR)</strong></td><td>アクセスのたびにサーバーで本文入りのHTMLを作る</td><td>在庫や価格が変わる商品ページなど</td></tr><tr><td><strong>ハイブリッド</strong></td><td>本文は HTML に入れ、検索フォームやグラフなどの動く部分だけ JavaScript で表示する</td><td>多くのサイトの現実的な落としどころ</td></tr></table></div>

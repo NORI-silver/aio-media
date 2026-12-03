@@ -70,6 +70,11 @@
 <h3 id="拡張コンバージョンとコンバージョンapiは何がいいの">拡張コンバージョンとコンバージョンAPIは何がいいの?</h3>
 <p>ブラウザのタグだけだと、Cookie の制限や広告ブロック、ページを閉じるタイミングなどで、成果の一部が広告媒体に届きません。</p>
 <ul><li><strong>拡張コンバージョン(Google)</strong>:Google 広告ヘルプ「<a href="https://support.google.com/google-ads/answer/9888656?hl=ja" target="_blank" rel="noopener">拡張コンバージョンについて</a>」(2026年11月確認)では、「より正確なコンバージョン測定と高度な入札単価設定を可能にする機能」と説明されています。フォームに入力されたメールアドレスや電話番号などを、<strong>送る前に SHA256 でハッシュ化(元に戻せない形に変換)</strong> して送り、ログイン中の Google アカウントと照合します。</li><li><strong>コンバージョン API(Meta)</strong>:Meta の開発者向けドキュメント(<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events" target="_blank" rel="noopener">Handling Duplicate Pixel and Conversions API Events</a>)では、<strong>広告の成果を最大化するために、ピクセルとあわせてコンバージョン API を使うこと</strong> が推奨されています。</li></ul>
+<h3 id="設定したら-必ずテストする">設定したら、必ずテストする</h3>
+<p>設定しただけで「数えられている」と思いこむのが、いちばん多い失敗です。次のチェックリストで、本当に1件が1件として数えられているかを確かめます。</p>
+<ul class="checklist"><li><span class="ck" aria-hidden="true"></span>自分で問い合わせフォームを送り(テストと分かる名前で)、Google 広告の「目標」→「コンバージョン」の状態が「記録あり」になった</li><li><span class="ck" aria-hidden="true"></span>Meta はイベントマネージャの「テストイベント」で、送ったイベントが届くのを確かめた</li><li><span class="ck" aria-hidden="true"></span>1回送っただけで、2件と数えられていない(ページを再読み込みしても数が増えない)</li><li><span class="ck" aria-hidden="true"></span>送信ボタンを押しただけでなく、「送信完了」のときだけ数えている</li><li><span class="ck" aria-hidden="true"></span>電話の問い合わせが多い会社は、電話も成果として数える設定にした</li><li><span class="ck" aria-hidden="true"></span>サイトを作り直したり、フォームを変えたりしたときに、もう一度このテストをする担当を決めた</li></ul>
+<h3 id="やってはいけないこと">やってはいけないこと</h3>
+<ul><li><strong>ページを見ただけ・ボタンを押しただけを、メインの成果にする</strong>:AI の自動入札が、問い合わせしない人を集めるようになります</li><li><strong>ピクセルとコンバージョン API の両方から送るのに、重複を防ぐ設定をしない</strong>:1件が2件に数えられます(下の「ピクセルとコンバージョンAPIの重複を防ぐ」)</li><li><strong>外部送信規律の公表をせずに計測タグを入れる</strong>:日本の法律で、利用者に知らせる必要がある場合があります(下の「日本の法律:外部送信規律」)</li></ul>
 <h2 id="重複や法律で気をつけることは">重複や法律で気をつけることは? <span class="lv lv-adv">上級</span></h2>
 <h3 id="ピクセルとコンバージョンapiの重複を防ぐ">ピクセルとコンバージョンAPIの重複を防ぐ</h3>
 <p>ブラウザとサーバーの両方から同じ成果を送ると、そのままでは2件と数えられてしまいます。Meta のドキュメントによると、<strong>イベント名(<code>event_name</code>)とイベントID(<code>event_id</code>)が同じなら、同じ成果として1件にまとめられます</strong>。ピクセルの <code>eventID</code> とコンバージョン API の <code>event_id</code> に、注文番号などの同じ値を入れるのが定番です。</p>
