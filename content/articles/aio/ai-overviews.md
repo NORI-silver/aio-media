@@ -137,7 +137,7 @@ Search Console の「設定」→「検索の生成 AI」で「除外」を選�
 
 Google の説明では、AI Overviews や AIモードで表示された回数やクリックは、**Search Console(Google の無料の分析ツール)の「検索パフォーマンス」レポートの「ウェブ」に合わせて数えられます**。Search Console の始め方は「[Search Consoleの始め方](/seo/search-console-start/)」で説明しています。
 
-さらに Google は2026年6月、Search Console に生成AI機能向けのレポートを追加したと[発表](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports)し、2026年8月31日に全世界のサイトで使えるようにしました。AI Overviews と AIモードをあわせた表示回数が見られます(クリック数は出ません)。一方で Google は「Google の中のしくみにアクセスできる外部ツールはない」とも書いています。市販の「AI Overviews 順位チェックツール」の数字は、参考ていどに見るのが安全です。
+さらに Google は2026年6月、Search Console に生成AI機能向けのレポートを追加したと[発表](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports)し、2026年8月31日に全世界のサイトで使えるようにしました。AI Overviews と AIモードをあわせたクリック数・表示回数・クリック率が見られます(2026年12月3日にヘルプで確認。以前は表示回数だけでした)。AI Overviews でクリックがどれくらい減るかのアメリカの調査は[AI Overviewsでクリックは減る?](/aio/ai-overviews-clicks/)にまとめています。一方で Google は「Google の中のしくみにアクセスできる外部ツールはない」とも書いています。市販の「AI Overviews 順位チェックツール」の数字は、参考ていどに見るのが安全です。
 
 なお Google は、AI Overviews からのクリックは質が高く、サイトに長くとどまる傾向があるとしています。
 
