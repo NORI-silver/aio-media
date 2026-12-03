@@ -3,7 +3,7 @@ title: AI検索のシェアは?ChatGPT・Gemini・Perplexityの利用者数と�
 seo_title: AI検索のシェア2026|ChatGPT・Gemini・Perplexity
 description: AI検索のシェアを、ChatGPT・Gemini・Perplexity・Claudeの利用者数と、AIからサイトへの訪問の割合で比べます。アメリカと世界の調査、日本語サイト6つの実測から、どのAIに力を入れるべきかを解説します。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 summary: AI検索の中では ChatGPT がいちばん大きく、週9億人が使い(2026年2月)、AIからサイトへの訪問の約78%を占めます(2026年3月、世界)。ただし Gemini が急に伸びていて、アメリカの質問の量では30%(2026年6月)に。日本語のサイトでは、AIからの訪問の約97%が ChatGPT でした(当サイト運営の6サイト)。まずは ChatGPT と Google(AI Overviews・AIモード)の両方に見つけてもらうのが近道です。
 ---
 AI検索の中で、いちばん多く使われているのは **ChatGPT** です。OpenAI の発表では **週9億人**(2026年2月)が使い、ウェブ解析サービス Statcounter の調べでは、**AI のチャットからサイトへ紹介された訪問の78.16%** が ChatGPT からでした(2026年3月、世界)。
