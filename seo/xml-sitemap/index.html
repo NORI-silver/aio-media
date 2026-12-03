@@ -77,6 +77,10 @@
 <p>Search Console の「サイトマップ」の画面は次のとおりです。</p>
 <figure class="shot" id="shot-gsc-sitemaps"><a href="/assets/img/screens/gsc-sitemaps.webp"><img src="/assets/img/screens/gsc-sitemaps.webp" alt="画面2 Search Console の「サイトマップ」。①サイトマップの URL を入れて送信し、②「成功しました」と出れば読み込まれている(2026年12月3日撮影)" width="1100" height="804" loading="lazy" decoding="async"></a><figcaption>画面2 Search Console の「サイトマップ」。①サイトマップの URL を入れて送信し、②「成功しました」と出れば読み込まれている(2026年12月3日撮影)</figcaption></figure>
 <p>両方やっておくと確実です。Search Console をまだ使っていない場合は「<a href="/seo/search-console-start/">Search Consoleの始め方</a>」を参考にしてください。</p>
+<h3 id="今日やることのチェックリスト">今日やることのチェックリスト</h3>
+<ul class="checklist"><li><span class="ck" aria-hidden="true"></span>ブラウザで <code>https://あなたのサイト/sitemap.xml</code> を開き、サイトマップがあるか確かめた(WordPress なら <code>/wp-sitemap.xml</code> のこともあります)</li><li><span class="ck" aria-hidden="true"></span>Search Console の「サイトマップ」に送信し、ステータスが「成功しました」になっている</li><li><span class="ck" aria-hidden="true"></span>robots.txt に <code>Sitemap:</code> の1行がある</li><li><span class="ck" aria-hidden="true"></span>サイトマップに、noindex のページ・転送(リダイレクト)されるページ・消したページが入っていない</li><li><span class="ck" aria-hidden="true"></span>記事を大きく直したときに、<code>lastmod</code> の日付が変わる設定になっている</li></ul>
+<h3 id="やってはいけないこと">やってはいけないこと</h3>
+<ul><li><strong>中身を変えていないのに <code>lastmod</code> の日付だけ新しくする</strong>:Google は、正確でない <code>lastmod</code> を使わなくなります</li><li><strong>priority や changefreq の調整に時間をかける</strong>:Google は使っていません</li><li><strong>サイトマップを送れば必ず登録されると考える</strong>:サイトマップは「ページがあること」を伝えるだけです。登録されるかは、ページの中身で決まります</li></ul>
 <h2 id="lastmodやpriorityはどう扱われる">lastmodやpriorityはどう扱われる? <span class="lv lv-adv">上級</span></h2>
 <h3 id="priority-と-changefreq-は無視される">priority と changefreq は無視される</h3>
 <p>サイトマップの仕様には、ページの重要度を表す <code>&lt;priority&gt;</code> と、更新頻度を表す <code>&lt;changefreq&gt;</code> もあります。しかし Google は <strong>この2つを無視する</strong> と明記しています。わざわざ設定する必要はありません。</p>

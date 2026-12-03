@@ -184,6 +184,21 @@ robots.txt で「どうぞ」にしていても、CDN(サイトを速く配る�
 
 Perplexity は、Cloudflare なら「ボットの User-Agent と、公開している IP アドレスの両方に合うものは通す」ルールを、ブロックのルールより上に置く方法を案内しています。ただし Cloudflare の「Bot Fight Mode」は、このルールでも外せず、ボットを止めてしまうことがあるとも書いています([Perplexity Crawlers](https://docs.perplexity.ai/docs/resources/perplexity-crawlers.md)、2026年11月11日に確認)。
 
+### 今日やることのチェックリスト
+
+- [ ] ブラウザで `https://あなたのサイト/robots.txt` を開き、今の中身をメモ(またはスクリーンショット)した
+- [ ] 検索用のボット(OAI-SearchBot・Claude-SearchBot・PerplexityBot)と Googlebot に `Disallow: /` が付いていない
+- [ ] `User-agent: *` に `Disallow: /` が付いていない(付いていると、名前を書いていないボットは全部止まります)
+- [ ] 学習用のボット(GPTBot・ClaudeBot・Google-Extended)を入れるか止めるかを、社内で決めて書いた
+- [ ] WordPress のプラグイン、レンタルサーバー、Cloudflare などで「AI のボットをブロック」する設定がオンになっていないか見た
+- [ ] 直したら、もう一度 robots.txt を開いて、書いたとおりになっているか確かめた
+
+### やってはいけないこと
+
+- **検索用と学習用を区別せず、AI のボットをまとめて止める**:ChatGPT・Claude・Perplexity の検索で紹介される入口もなくなります
+- **見せたくないページを robots.txt だけで隠す**:題名と URL だけが出ることがあります。本当に出したくないページは noindex やパスワードで守ります
+- **Google-Extended を止めれば AI Overviews から消えると考える**:AI Overviews は Googlebot で読んだページから作られます
+
 ## ルールの優先順位と本物の見分け方は? [上級]
 
 ### 同じグループの中では「長いパス」が勝つ

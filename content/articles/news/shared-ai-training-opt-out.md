@@ -151,6 +151,17 @@ Microsoft は同じ日に、学習(AI Training)とは別に **AI Grounding(Copil
 
 自分のサイトの robots.txt が今どうなっているかは、[AIO診断ツール](/aio-checker/) で URL を入れるだけで確認できます。
 
+### 自分のサイトで決めることのチェックリスト
+
+- [ ] `https://あなたのサイト/robots.txt` を開き、今 GPTBot・Google-Extended・ClaudeBot などをどう書いているかメモした
+- [ ] 「AI 検索で紹介されたいか」「学習に使われたくないか」を、上の表のどれに当たるか社内で決めた
+- [ ] 学習だけ断るなら、`__usage_ai-training` のグループを足し、検索用のボット(OAI-SearchBot など)は許可のまま残した
+- [ ] 今ある個別の指定(GPTBot・Google-Extended など)は、各社が対応するまで消さずに残した
+- [ ] 書きかえたあと、もう一度 robots.txt を開いて、書いたとおりになっているか確かめた
+- [ ] Bing を使うなら、Bing Webmaster Tools の AI の設定も確かめる日を決めた
+
+やってはいけないのは、**学習を断るつもりで、検索用のボットまで止めてしまうこと** です。AI 検索で紹介される入口もなくなります。
+
 ## よくある質問
 
 ### __usage_ai-trainingを書けば、今日からAIの学習を止められる?
