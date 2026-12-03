@@ -15,6 +15,10 @@ UCP(ユー・シー・ピー、Universal Commerce Protocol)は、**Google の AI
 
 {{figure:ucp-flow|図1 UCPで買い物が進む流れ}}
 
+今は、商品を探すとショッピング広告や AI による概要が出て、買うのはお店のサイトに移ってからです。UCP は、この先の「AI の中で買う」ところまでを決めるルールです。
+
+{{screen:g-shopping|画面1 「ワイヤレスイヤホン」で検索した画面。①ショッピング広告が、②AI による概要より上に出ている(2026年12月3日撮影)}}
+
 これまで、AI に「軽くて防水のスニーカーを探して」と聞くと、AI はおすすめを答え、買うときはお店のサイトに移動する必要がありました。UCP に対応したお店なら、**AI の画面の中で、カートに入れて支払いまで進められます**。
 
 Google の説明では、UCP でやり取りするのは次のようなことです([Under the Hood: Universal Commerce Protocol](https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/)、2026年1月11日)。

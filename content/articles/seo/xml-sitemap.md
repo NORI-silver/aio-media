@@ -41,6 +41,10 @@ WordPress なら、標準機能や SEO プラグインで自動で作られて�
 </urlset>
 ```
 
+このサイトの sitemap.xml をブラウザで開くと、次のように見えます。
+
+{{screen:site-sitemap|画面1 当サイトの sitemap.xml をブラウザで開いたところ。①1ページ分ごとに URL(loc)と更新日(lastmod)を書く(2026年12月3日撮影)}}
+
 - `<loc>`:ページのURL。**https:// から始まる完全なURL** で書きます。
 - `<lastmod>`:ページを最後に大きく更新した日。
 
@@ -61,6 +65,10 @@ Google が守るよう求めているルールは次のとおりです。
 
 1. **Search Console の「サイトマップ」レポートで送信する**:サイトマップのURLを入力して送信します。Google がいつ読み込んだか、エラーがないかも確認できます。
 2. **robots.txt に1行書く**:`Sitemap: https://example.com/sitemap.xml` と書いておくと、Google が次に robots.txt を読んだときに見つけます。このサイトの [robots.txt](/robots.txt) にも入っています。
+
+Search Console の「サイトマップ」の画面は次のとおりです。
+
+{{screen:gsc-sitemaps|画面2 Search Console の「サイトマップ」。①サイトマップの URL を入れて送信し、②「成功しました」と出れば読み込まれている(2026年12月3日撮影)}}
 
 両方やっておくと確実です。Search Console をまだ使っていない場合は「[Search Consoleの始め方](/seo/search-console-start/)」を参考にしてください。
 

@@ -517,3 +517,8 @@ td.ok{color:var(--ok)}td.ng{color:var(--ng);font-weight:700}td.warn{color:var(--
 .imp-最優先{background:#991b1b}
 .cr-from{font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 8px;background:#fff}
 .cr-rank-note{margin:14px 0 0;font-size:.82rem}
+/* 実際の画面の画像({{screen:名前|キャプション}}) */
+.shot{margin:1.8em auto;max-width:640px}
+.shot a{display:block;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{margin-top:8px;font-size:.84rem;line-height:1.6;color:var(--muted);text-align:center}

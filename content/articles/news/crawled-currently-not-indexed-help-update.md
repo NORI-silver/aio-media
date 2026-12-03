@@ -19,6 +19,10 @@ Search Console の始め方は「[Search Consoleの始め方](/seo/search-consol
 
 {{figure:crawled-not-indexed-analogy|図1 この記事のたとえ。Google を図書館にたとえます}}
 
+Search Console では、「インデックス作成」→「ページ」の下のほうに、この状態のページ数が出ます。
+
+{{screen:gsc-index-reasons|画面1 同じレポートの下にある「ページがインデックスに登録されなかった理由」。①canonical による代替ページ、②検出 - インデックス未登録、③クロール済み - インデックス未登録など、理由ごとの数が出る(shiokonbu.com 全体。2026年12月3日撮影)}}
+
 この記事では「図書館」のたとえを最後まで使います。
 
 - **持ちこまれた本** = あなたのWebページ
@@ -72,6 +76,10 @@ Search Console の始め方は「[Search Consoleの始め方](/seo/search-consol
 - **最終クロール日**:Google が最後に読みに来た日。古いままなら、そのあとに直した中身はまだ読まれていません
 - **ユーザーが指定した正規URL と Google が選択した正規URL**:ちがうURLになっていたら、Google は「別のページと同じ本」とみなしています。考え方は「[canonical(正規URL)とは?](/seo/canonical-url/)」を見てください
 - **「公開 URL をテスト」**:今のページを Google が読めるかを、その場で試せます
+
+URL 検査の画面は次のとおりです。
+
+{{screen:gsc-inspect|画面2 Search Console の「URL 検査」。①調べた URL、②Google に登録されているか、③登録をリクエストするボタン(2026年12月3日撮影)}}
 
 ### 3. Google を入口で止めていないか確かめる
 
