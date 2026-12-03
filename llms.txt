@@ -53,6 +53,9 @@
 - [MCPとは?AIとツールをつなぐ仕組みをSEO・AIOの実例で図解](https://aio.shiokonbu.com/glossary/mcp/): MCPは、AIとほかの道具やデータをつなぐ「みんなで決めた共通のつなぎ方」です。USB-Cのたとえと7枚の図で、しくみ、Search ConsoleをAIから使う実例、安全な使い方をやさしく解説します。
 
 ## 広告運用
+- [AI Maxとは?Google検索広告のAI最大化設定の使い方と実績](https://aio.shiokonbu.com/ads/ai-max/): Google広告のAI Max(検索キャンペーン向けAI最大化設定)の仕組み、3つの機能、米国と日本の実績の数字、動的検索広告からの切り替え時期、失敗しない設定の手順を公式情報つきで解説します。
+- [AI検索の広告とは?AIモード・ChatGPT広告の今と日本の状況](https://aio.shiokonbu.com/ads/ai-search-ads/): GoogleのAIによる概要・AIモードの広告、ChatGPTの広告、Microsoft Copilotの広告の仕組みと、米国で始まった機能、日本で使えるもの・使えないもの、出し方と注意点を公式情報で解説します。
+- [アメリカで始まった広告の新機能と実績まとめ【2026年】](https://aio.shiokonbu.com/ads/us-ad-ai-features/): AI Max、AIモードの広告、ChatGPTの広告、Metaの Advantage+ など、アメリカで先に始まった広告の新機能と発表された実績の数字を、日本で使えるかどうかとあわせて公式情報で整理しました。
 - [広告アカウントの構成とは?Google広告とMeta広告の作り方](https://aio.shiokonbu.com/ads/account-structure/): Google広告とMeta広告のアカウント構成(キャンペーン・広告グループ・広告セット・広告)の違いを図で解説。どこで予算やターゲットを決めるか、分けすぎない設計の考え方、命名ルールの例まで紹介します。
 - [広告運用のよくある失敗10選|Google広告・Meta広告](https://aio.shiokonbu.com/ads/ad-mistakes/): Google広告・Meta広告でよくある失敗10個と、その直し方をまとめました。計測の設定ミス、成果の選び方、構成の分けすぎ、学習中の触りすぎ、指名検索の混在など、成果が出ないときに上から順に確かめられるチェックリストです。
 - [広告とSEO・AIOの関係とは?AI検索時代の正しい使い分け](https://aio.shiokonbu.com/ads/ads-seo-aio/): 検索広告とSEO・AIOの関係を解説。広告はSEOの順位に影響するのか、どう使い分けるか、広告のデータをSEOとAIOに生かす方法、AI Overviews・AIモード・ChatGPTの広告の最新状況まで公式情報でまとめます。
@@ -73,6 +76,7 @@
 - [広告予算の決め方|Google広告・Meta広告の費用と逆算方法](https://aio.shiokonbu.com/cost/ad-budget/): Google広告・Meta広告の予算の決め方を、許容CPAから逆算する方法で解説。課金のしくみ、日予算が多めに使われるルール、学習に必要な件数から見た最低ライン、代理店手数料の考え方まで、計算例つきで紹介します。
 
 ## ニュース・仕様変更
+- [Google 2026年12月コアアップデート予告|11月完了と今やること](https://aio.shiokonbu.com/news/december-2026-core-update/): Googleが2026年12月のコアアップデートを予告しました。11月のコアアップデートは11月24日に完了済み。長く複雑な質問と個人向け結果の改善が中心です。何をすればいいか、順位の確かめ方を解説します。
 - [AIモードでレストラン予約検索が日本で開始|飲食店がやること](https://aio.shiokonbu.com/news/ai-mode-restaurant-booking-japan/): 2026年11月6日、Google検索のAIモードで、空席のあるお店をまとめて探せるレストラン予約検索が日本で始まりました。ぐるなび・一休・ebicaと連携。しくみと飲食店がやることを解説します。
 - [AIモードとAI Overviewsのリンクが増加|Googleの5つの変更](https://aio.shiokonbu.com/news/ai-search-more-links-2026-10/): 2026年10月15日、GoogleがAIモードとAI Overviews(AIによる概要)の答えに出すリンクを増やす5つの変更を発表。何が変わったか、サイト運営者がやること、効果の確かめ方を解説します。
 - [「クロール済み - インデックス未登録」の説明が変更|対処法](https://aio.shiokonbu.com/news/crawled-currently-not-indexed-help-update/): Search Console の「クロール済み - インデックス未登録」のヘルプが2026年11月に書き換わりました。何が変わったか、慌てなくてよい理由、大事なページだけ確かめる手順をやさしく解説します。
