@@ -92,6 +92,11 @@ def main():
             ng.append(f"{tag} h1 が {len(p.h1)} 個")
         if p.imgs_no_alt:
             ng.append(f"{tag} alt のない画像が {p.imgs_no_alt} 個")
+        img = p.meta.get("og:image", "")
+        if not img.startswith(BASE + "/") or not os.path.exists(os.path.join(ROOT, img[len(BASE) + 1:])):
+            ng.append(f"{tag} og:image の画像がない: {img}")
+        elif is_article and img.endswith("/assets/og.png"):
+            warn.append(f"{tag} 記事のサムネイルがサイト共通の画像のまま")
         for raw in p.ld:
             try:
                 json.loads(raw)

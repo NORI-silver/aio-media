@@ -303,7 +303,7 @@ def short(slug):
     return SHORT.get(slug, CATS[slug]["name"].split("(")[0])
 
 
-def head(title, desc, path, extra_ld=(), og_type="website", noindex=False):
+def head(title, desc, path, extra_ld=(), og_type="website", noindex=False, image="/assets/og.png"):
     ga = SITE.get("ga", [])
     ga_tag = ""
     if ga:
@@ -335,8 +335,12 @@ def head(title, desc, path, extra_ld=(), og_type="website", noindex=False):
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="{esc(SITE['name'])}">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:image" content="{BASE}/assets/og.png">
+<meta property="og:image" content="{BASE}{image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(title)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{BASE}{image}">
 <meta name="theme-color" content="#0b1736">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -432,6 +436,31 @@ def clean_generated():
             d = os.path.dirname(d)
 
 
+def og_path(a):
+    """記事のサムネイル(OGP画像)の場所。front matter の image: で手作りの画像に差しかえられる。"""
+    return a.get("image") or f'/assets/og/{a["cat"]}/{a["slug"]}.png'
+
+
+def jp_date(d):
+    y, m, dd = (int(x) for x in d.split("-"))
+    return f"{y}年{m}月{dd}日"
+
+
+def build_og_images(arts):
+    """記事ごと・カテゴリごと・サイト全体のサムネイルを作る(変わったものだけ。中身は tools/ogimage.py)。"""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import ogimage
+    jobs = [(og_path(a).lstrip("/"), a["title"], short(a["cat"]), ogimage.CAT_COLORS.get(a["cat"], "#2457e6"),
+             jp_date(a["date"]) if a["cat"] == "news" else "")
+            for a in arts if not a.get("image")]
+    jobs += [(f'assets/og/cat-{c["slug"]}.png', f'{c["name"]}|記事一覧', short(c["slug"]),
+              ogimage.CAT_COLORS.get(c["slug"], "#2457e6"), "") for c in SITE["categories"]]
+    jobs.append(("assets/og.png", f'{SITE["name"]}|AI検索・SEO・広告の実務を、やさしく', "AIO・SEO・広告", "#2457e6", ""))
+    made = ogimage.ensure(ROOT, jobs)
+    if made:
+        print(f"サムネイル画像を {made} 枚作りました。")
+
+
 def build_article(a, arts):
     cat = CATS[a["cat"]]
     body, toc, faq = markdown(a["body"])
@@ -442,7 +471,8 @@ def build_article(a, arts):
                "mainEntityOfPage": BASE + a["path"], "inLanguage": "ja",
                "author": {"@type": "Person" if author != SITE["publisher"] else "Organization",
                           "name": author, "url": BASE + "/about/"},
-               "publisher": ORG, "image": BASE + "/assets/og.png"}
+               "publisher": ORG,
+               "image": {"@type": "ImageObject", "url": BASE + og_path(a), "width": 1200, "height": 630}}
     lds = [article, bc_ld]
     if faq:
         lds.append({"@type": "FAQPage", "mainEntity": [
@@ -460,7 +490,7 @@ def build_article(a, arts):
     rm_html = article_roadmap(a)
     rel_html = ('<section class="related"><h2 class="sec-h">あわせて読みたい</h2>' + cards(related) + "</section>") if related else ""
     upd = a.get("updated", "")
-    page = head(a.get("seo_title", a["title"]), a.get("description", ""), a["path"], lds, "article") + f"""<div class="wrap narrow">
+    page = head(a.get("seo_title", a["title"]), a.get("description", ""), a["path"], lds, "article", image=og_path(a)) + f"""<div class="wrap narrow">
 {bc_html}
 <article class="post">
 <header class="post-head c-{a['cat']}"><a class="chip" href="/{a['cat']}/">{esc(cat['name'])}</a>
@@ -551,7 +581,8 @@ def build_category(c, arts):
         intro = (f'<section class="cat-intro"><h2>{esc(c.get("intro_h", "まず読む記事"))}</h2>'
                  + "".join(f"<p>{inline(t)}</p>" for t in c["intro"]) + "</section>")
     title = c.get("seo_title") or f'{c["name"]}の記事一覧|{SITE["name"]}'
-    page = head(title, c.get("seo_desc", c["desc"]), path, [coll, bc_ld], noindex=not items) + band(
+    page = head(title, c.get("seo_desc", c["desc"]), path, [coll, bc_ld], noindex=not items,
+                image=f'/assets/og/cat-{c["slug"]}.png') + band(
         f'{bc_html}<h1>{esc(c["name"])}</h1><p class="lead">{esc(c["desc"])}</p>{count}', f"c-{c['slug']}") + f"""<div class="wrap sec">
 {top}
 {intro}
@@ -841,6 +872,7 @@ def main():
             if not a.get(k):
                 sys.exit(f"{a['src']}: 「{k}:」がありません")
         build_article(a, arts)
+    build_og_images(arts)
     for c in SITE["categories"]:
         build_category(c, arts)
     for p in pages:

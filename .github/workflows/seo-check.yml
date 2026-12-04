@@ -17,6 +17,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Install Pillow
+        # 記事のサムネイル(assets/og/)を作り忘れていないか確かめるため。コミット済みなら作り直さない
+        run: pip install pillow
       - name: Build is up to date
         run: |
           python3 tools/build.py .
