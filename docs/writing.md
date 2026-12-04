@@ -62,6 +62,7 @@ draft: (true にすると公開しない)
 | テーマ(記事) | たとえ |
 |---|---|
 | Google検索とAI検索のしくみ(aio/how-search-and-ai-work) | 図書館と司書さん(**この記事専用**) |
+| AIO対策とは・やり方(aio/what-is-aio) | 調べ学習のまとめと参考文献の欄 |
 | SEOに時間がかかる理由(seo/how-long-seo-takes) | 新しく開いたお店が町で評判になるまで |
 | AI Overviews(aio/ai-overviews) | 家電売り場で店員さんが先に答えを言い、カタログを見せる |
 | AI Overviewsとクリック(aio/ai-overviews-clicks) | テレビの天気予報を聞いたら、天気サイトまで見に行かない |

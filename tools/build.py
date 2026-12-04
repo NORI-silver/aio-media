@@ -534,6 +534,9 @@ def roadmap_html():
 
 def build_category(c, arts):
     items = [a for a in arts if a["cat"] == c["slug"]]
+    # site.json の featured に書いた記事を先頭に(検索でカテゴリページに来た人を、いちばん答えになる記事へ)
+    feat = c.get("featured", [])
+    items.sort(key=lambda a: feat.index(a["path"]) if a["path"] in feat else len(feat))
     path = f'/{c["slug"]}/'
     bc_html, bc_ld = crumbs([(c["name"], path)])
     coll = {"@type": "CollectionPage", "name": c["name"], "description": c["desc"], "url": BASE + path,
@@ -542,9 +545,16 @@ def build_category(c, arts):
     top = push_box() if c["slug"] == "news" else ""
     extra = news_watch_html(arts) if c["slug"] == "news" else ""
     count = f'<p class="band-count">{len(items)} 本の記事</p>' if items else ""
-    page = head(f'{c["name"]}の記事一覧|{SITE["name"]}', c["desc"], path, [coll, bc_ld], noindex=not items) + band(
+    # intro:検索でこのページに来た人への「先に答え」(site.json の intro。リンクは [文字](URL))
+    intro = ""
+    if c.get("intro") and items:
+        intro = (f'<section class="cat-intro"><h2>{esc(c.get("intro_h", "まず読む記事"))}</h2>'
+                 + "".join(f"<p>{inline(t)}</p>" for t in c["intro"]) + "</section>")
+    title = c.get("seo_title") or f'{c["name"]}の記事一覧|{SITE["name"]}'
+    page = head(title, c.get("seo_desc", c["desc"]), path, [coll, bc_ld], noindex=not items) + band(
         f'{bc_html}<h1>{esc(c["name"])}</h1><p class="lead">{esc(c["desc"])}</p>{count}', f"c-{c['slug']}") + f"""<div class="wrap sec">
 {top}
+{intro}
 {lst}
 {extra}
 </div>
