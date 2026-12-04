@@ -71,6 +71,7 @@ draft: (true にすると公開しない)
 | Perplexity(aio/perplexity) | 出典の番号つきでまとめてくれる調べ学習のクラスメイト |
 | ChatGPT検索(aio/chatgpt-search) | その場でスマホで調べてくれる物知りの友だち |
 | AI検索のシェア(aio/ai-search-share) | テレビのチャンネルと視聴者数 |
+| Google以外の検索のAI(aio/bing-ai-search) | 問屋と、そこから仕入れるお店 |
 | 引用の確かめ方(aio/ai-citation-tracking) | 柱に子どもの背の高さを毎年きざむ |
 | AI検索の計測ツール(aio/ai-visibility-tools) | 世論調査 |
 | AIOの効果測定レポート(aio/aio-report-template) | 家計簿 |

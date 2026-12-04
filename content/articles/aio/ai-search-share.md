@@ -143,7 +143,7 @@ ChatGPT です。週9億人(2026年2月、OpenAI)が使い、AI からサイト�
 
 ### GeminiとChatGPT、どちらに対策すればいい?
 
-両方です。Gemini は Google の検索の仕組みとつながっているので、ふつうの SEO が土台になります。ChatGPT には、OAI-SearchBot を止めないことと、Bing にも見つけてもらうことが大事です。書き方の基本は同じです。
+両方です。Gemini は Google の検索の仕組みとつながっているので、ふつうの SEO が土台になります。ChatGPT には、OAI-SearchBot を止めないことと、Bing にも見つけてもらうこと([Bing の対策](/aio/bing-ai-search/))が大事です。書き方の基本は同じです。
 
 ### Perplexityは対策しなくていい?
 

@@ -1483,4 +1483,32 @@ steps_fig("what-is-aio-results", "当サイトの開設から約1か月の実測
     ("f-w", "AIの答えでの表示", ["過去3か月で 17回・クリック 0回"]),
 ], numbered=False)
 
+# ---- 「Google以外の検索のAI」(問屋と、そこから仕入れるお店)
+pair_fig("bing-ai-search-analogy", "検索のしくみを問屋とお店にたとえた対応表:問屋は検索の索引を自分で持つ会社(Google・Bing・Brave)、問屋の倉庫の在庫は索引に登録されたページ、仕入れて売るお店は利用者が使う検索サービス(Yahoo!検索・DuckDuckGo・ChatGPTなど)、店員さんのおすすめの説明はAIの答え、商品はあなたのページ、入荷の連絡はサイトマップやIndexNow", "問屋とお店では", "検索では", [
+    ("問屋", "(品物を集めて卸す)", "索引を持つ会社", "Google・Bing・Brave"),
+    ("問屋の倉庫の在庫", "", "索引に登録された", "ページ"),
+    ("仕入れて売るお店", "", "検索サービス", "Yahoo!・DuckDuckGo など"),
+    ("店員さんの", "おすすめの説明", "AIの答え", "(出典リンクつき)"),
+    ("あなたの商品", "", "あなたのページ", ""),
+    ("「入荷しました」", "の連絡", "サイトマップ・", "IndexNow"),
+])
+cards_fig("bing-ai-search-supply", "検索サービスがどこの索引を使っているか(2026年12月時点の公式の説明):Googleの索引はGoogle検索とYahoo!検索(2010年にGoogleの検索エンジンの採用を発表)、Bingの索引はBing・Copilot、DuckDuckGo(リンクの大部分)、ChatGPT検索(外部の検索サービスの例としてBing)、Braveは自前の索引。自前のボットで読みに来るAIもある(OAI-SearchBot・PerplexityBot・DuckAssistBot)", [
+    ("f-b", "Google の索引から", ["Google 検索・AIモード", "Yahoo!検索(ウェブ検索の結果)"]),
+    ("f-o", "Bing の索引から", ["Bing・Copilot(AIモード)", "DuckDuckGo(リンクの大部分)", "ChatGPT 検索(検索の提供元の例が Bing)"]),
+    ("f-p", "自前の索引", ["Brave Search・Ask Brave"]),
+    ("f-w", "自前のボットでも読みに来る", ["OAI-SearchBot(ChatGPT)・PerplexityBot", "DuckAssistBot(DuckDuckGo の AI の答え)"]),
+], numbered=False, gap=8)
+steps_fig("bing-ai-search-steps", "Google以外の検索とAIに見つけてもらう手順:1 Bing Webmaster ToolsにSearch Consoleから取り込んで登録、2 サイトマップを送る、3 IndexNowで更新を知らせる、4 robots.txtでBingbot・OAI-SearchBot・DuckAssistBot・PerplexityBotを止めていないか確かめる、5 AI PerformanceとGA4で月1回数える", [
+    ("f-o", "Bing Webmaster Tools に登録", ["Search Console から取り込むと確認が自動"]),
+    ("f-b", "サイトマップを送る", ["Search Console のものも自動で取り込まれる"]),
+    ("f-b", "IndexNow で更新を知らせる", ["Bing・Yandex など参加先すべてに届く"]),
+    ("f-p", "ボットを止めていないか確かめる", ["Bingbot・OAI-SearchBot・DuckAssistBot", "PerplexityBot"]),
+    ("f-g", "月1回、数える", ["AI Performance の引用回数と GA4 の参照元"]),
+])
+cards_fig("bing-ai-search-traffic", "当サイト運営の6サイトに検索から来た訪問の内訳(2026年9月5日〜12月3日、GA4):全体はGoogle 62%、Yahoo! 32%、Bing 6%、その他0.4%。パソコンではBingが23%、スマホでは1%未満", [
+    ("f-b", "全体 3,873回", ["Google 2,413(62%)・Yahoo! 1,228(32%)", "Bing 215(6%)・その他 17"]),
+    ("f-o", "パソコン 849回", ["Google 441・Yahoo! 210", "Bing 195(23%)"]),
+    ("f-p", "スマホ 2,963回", ["Google 1,932・Yahoo! 997", "Bing 20(1%未満)"]),
+], numbered=False, gap=8)
+
 print(sorted(os.listdir(OUT)))
