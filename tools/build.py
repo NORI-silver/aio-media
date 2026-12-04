@@ -454,7 +454,7 @@ def build_article(a, arts):
             f'<li><a href="#{hid}">{esc(t)}</a>' + (f' <span class="lv lv-{LEVELS[l][0]}">{l}</span>' if l else "") + "</li>"
             for hid, t, l in h2s) + "</ol></nav>"
     toc_html = level_guide(toc) + toc_html
-    summary = (f'<div class="summary-box"><p class="summary-h">この記事の結論</p>'
+    summary = (f'<div class="summary-box"><div class="summary-h">この記事の結論</div>'
                f'<p class="summary">{inline(a["summary"])}</p></div>') if a.get("summary") else ""
     related = [x for x in arts if x["cat"] == a["cat"] and x is not a][:6]
     rm_html = article_roadmap(a)
@@ -465,7 +465,7 @@ def build_article(a, arts):
 <article class="post">
 <header class="post-head c-{a['cat']}"><a class="chip" href="/{a['cat']}/">{esc(cat['name'])}</a>
 <h1>{esc(a['title'])}</h1>
-<p class="meta"><span>公開 <time datetime="{a.get('date', '')}">{a.get('date', '').replace("-", ".")}</time></span><span>更新 <time datetime="{upd}">{upd.replace("-", ".")}</time></span><span><a href="/about/">{esc(author)}</a></span></p>
+<div class="meta"><span>公開 <time datetime="{a.get('date', '')}">{a.get('date', '').replace("-", ".")}</time></span><span>更新 <time datetime="{upd}">{upd.replace("-", ".")}</time></span><span class="byline">執筆:<a href="/about/" rel="author">{esc(author)}</a></span></div>
 </header>
 {summary}
 {toc_html}
