@@ -11,6 +11,7 @@
 - [編集方針](https://aio.shiokonbu.com/editorial-policy/): 情報源・検証・更新のルール
 
 ## AIO・LLMO・GEO対策
+- [AIO対策とは?やり方6ステップと開設1か月の実測データ](https://aio.shiokonbu.com/aio/what-is-aio/): AIO対策とは、ChatGPTやGoogleのAIの答えで自社のページが紹介されるための工夫です。今日からできるやり方6ステップと、当サイトを開設して1か月で測った表示回数・順位・クリックの実測を図解します。
 - [AIエージェントに選ばれるには?Instinct・Museなど米国の新サービス](https://aio.shiokonbu.com/aio/ai-agents-choose/): アメリカでは、人の代わりに予約や買い物までするAIエージェント(Instinct・MetaのMuse・GoogleのAIモード)が広がっています。しくみと日本での状況、お店やサイトが選ばれるために今やる5つを解説します。
 - [AI Overviewsでクリックは減る?アメリカの調査4つと対策](https://aio.shiokonbu.com/aio/ai-overviews-clicks/): AI Overviews(AIによる概要)が出るとクリックはどれくらい減るのか。アメリカのPew・Ahrefs・Seerの調査とGoogleの説明を、数字と調べ方つきで比べ、減る時代にサイトがやることをまとめます。
 - [AI検索のシェアは?ChatGPT・Gemini・Perplexityの利用者数と流入](https://aio.shiokonbu.com/aio/ai-search-share/): AI検索のシェアを、ChatGPT・Gemini・Perplexity・Claudeの利用者数と、AIからサイトへの訪問の割合で比べます。アメリカと世界の調査、日本語サイト6つの実測から、どのAIに力を入れるべきかを解説します。
