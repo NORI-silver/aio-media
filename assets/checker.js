@@ -222,6 +222,7 @@
     top.appendChild(info);
     box.appendChild(top);
     box.appendChild(breakdown(r, groups));
+    box.appendChild(shareBox(r));
     out.appendChild(box);
 
     // 2. まずやること(影響の大きい順に3つ)
@@ -444,6 +445,36 @@
       sec.appendChild(ul);
     }
     return sec;
+  }
+
+  // 結果の共有:同じURLの診断を開くリンク、X への投稿、サイトに貼れる結果リンク(B以上)
+  function shareBox(r) {
+    var page = "https://aio.shiokonbu.com/aio-checker/?url=" + encodeURIComponent(r.finalUrl);
+    var host = "";
+    try { host = new URL(r.finalUrl).hostname; } catch (e) {}
+    var d = el("div", "cr-share");
+    d.appendChild(el("p", "cr-share-t", "この結果を共有する"));
+    var row = el("div", "cr-share-row");
+    var x = el("a", "cr-share-btn", "Xでシェア");
+    x.href = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(host + " のAIO診断は " + r.score + "点(判定" + r.grade + ")でした") + "&url=" + encodeURIComponent(page);
+    x.target = "_blank";
+    x.rel = "noopener";
+    var c = el("button", "cr-share-btn", "結果のリンクをコピー");
+    c.type = "button";
+    c.addEventListener("click", function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(page).then(function () { c.textContent = "コピーしました"; });
+    });
+    [x, c].forEach(function (n) {
+      n.addEventListener("click", function () { if (window.gtag) window.gtag("event", "checker_share", { method: n === x ? "x" : "copy" }); });
+      row.appendChild(n);
+    });
+    d.appendChild(row);
+    if (r.grade === "A" || r.grade === "B") {
+      d.appendChild(el("p", "cr-share-note", "自社サイトの「AI検索への対応」の紹介に、次の結果リンクを貼れます(点数は診断した日のものです)。"));
+      var html = '<a href="' + page.replace(/&/g, "&amp;").replace(/"/g, "&quot;") + '">AIO診断 ' + r.score + '点(判定' + r.grade + ')|AIO対策ナビ</a>';
+      d.appendChild(codeBlock(html));
+    }
+    return d;
   }
 
   function codeBlock(text) {

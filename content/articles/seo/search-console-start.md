@@ -1,5 +1,6 @@
 ---
 title: Search Consoleの始め方|登録から最初に見るべき画面まで
+seo_title: Search Consoleの使い方|登録方法と最初に見る画面(初心者向け)
 description: Google Search Consoleの始め方を、ドメインとURLプレフィックスの選び方、所有権の確認方法、サイトマップ送信、URL検査の見方まで実例つきで解説します。AI Overviewsの成果の確認方法も紹介します。
 date: 2026-11-09
 updated: 2026-11-10
