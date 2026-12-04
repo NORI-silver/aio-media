@@ -15,7 +15,7 @@
    - **既存記事に追記**(`merged:<記事のパス>`):既存記事の内容が古くなる変更は、その記事を直して `updated:` を今日にする。
    - **見送り**(`skipped:<短い理由>`):イベント告知、海外だけの機能、製品の宣伝、実務に影響しないもの。
 5. 記事は `content/articles/news/<英語スラッグ>.md`。1日の上限は3本。大きな話を1本しっかり書くほうを優先する。
-6. `python3 tools/build.py . && python3 tools/seo_check.py .` で NG 0。ブランチを切って PR を出し、SEO check が緑ならマージする(AGENTS.md の standing approval)。
+6. `python3 tools/build.py . && python3 tools/seo_check.py .` で NG 0(サムネイル `assets/og/news/<スラッグ>.png` も自動でできるので一緒にコミット)。ブランチを切って PR を出し、SEO check が緑ならマージする(AGENTS.md の standing approval)。
 
 ## ニュース記事の書き方
 

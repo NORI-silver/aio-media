@@ -29,7 +29,8 @@
 | `content/news-triage.json` `docs/news.md` | 新着をどう扱ったか(記事にした・見送った)の記録と、毎日ニュース記事を書く手順 |
 | `docs/ads-updates.md` | 広告運用の記事の定期更新(10日に1回:毎月1日・11日・21日)の手順と記録 |
 | `docs/guides.md` | ガイド記事の手順とテーマの順番。2026-11-14 から新記事は週1〜2本、自分たちで測った・試した結果がある記事だけ(冒頭の★) |
-| `assets/` | CSS・OGP画像・ロゴ・診断ツールの画面(`checker.js`) |
+| `assets/` | CSS・ロゴ・診断ツールの画面(`checker.js`) |
+| `assets/og/` `tools/ogimage.py` `tools/fonts/` | 記事ごとのサムネイル(OGP画像 1200×630)。build.py がタイトルとカテゴリから自動で作る(変わったものだけ。指紋は `assets/og/manifest.json`)。og:image・twitter:image・Article の image に入る。`assets/og.png` はサイト全体用で、これも自動。フォントは BIZ UDPゴシック(SIL OFL) |
 | `assets/push.js` `worker/src/push.js` | ニュースのプッシュ通知。読者が「通知を受け取る」を押すと宛先を Worker に保存し、Worker が5分ごとに `/news/feed.xml` を見て新しいニュース記事を自動で送る(手で送る操作はいらない)。`/sw.js` `/manifest.webmanifest` `/news/feed.xml` は build.py が作る |
 | `assets/img/screens/` `tools/screens.py` | 記事に入れる実際の画面の画像(赤枠つき)と、それを作る道具。本文には `{{screen:名前|キャプション}}` で入れる(`docs/writing.md`) |
 | ルートの `*.html` `*/index.html` `sitemap.xml` `feed.xml` `robots.txt` `llms*.txt` | **生成物。直接直さない**(build.py が上書きする) |

@@ -16,8 +16,12 @@
 <meta property="og:url" content="https://aio.shiokonbu.com/aio/ai-vs-human-access/">
 <meta property="og:site_name" content="AIO対策ナビ">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:image" content="https://aio.shiokonbu.com/assets/og.png">
+<meta property="og:image" content="https://aio.shiokonbu.com/assets/og/aio/ai-vs-human-access.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AIのアクセスと人のアクセスの違いを図解|ログとGA4での見え方">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aio.shiokonbu.com/assets/og/aio/ai-vs-human-access.png">
 <meta name="theme-color" content="#0b1736">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -25,7 +29,7 @@
 <link rel="alternate" type="application/rss+xml" title="AIO対策ナビ" href="/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="AIO対策ナビ ニュース" href="/news/feed.xml">
 <link rel="stylesheet" href="/assets/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AIのアクセスと人のアクセスの違いを図解|ログとGA4での見え方","description":"サイトへのアクセスは、人の閲覧・AIクローラー・AIがその場で読みに来るアクセス・AIの答えから来た人の4種類。お店のたとえと図で、読み方のちがいとログ・GA4での見え方をやさしく解説します。","datePublished":"2026-11-09","dateModified":"2026-11-09","mainEntityOfPage":"https://aio.shiokonbu.com/aio/ai-vs-human-access/","inLanguage":"ja","author":{"@type":"Organization","name":"AIO対策ナビ編集部","url":"https://aio.shiokonbu.com/about/"},"publisher":{"@type":"Organization","@id":"https://aio.shiokonbu.com/#org","name":"AIO対策ナビ編集部","url":"https://aio.shiokonbu.com/","logo":{"@type":"ImageObject","url":"https://aio.shiokonbu.com/assets/logo.png"}},"image":"https://aio.shiokonbu.com/assets/og.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AIのアクセスと人のアクセスの違いを図解|ログとGA4での見え方","description":"サイトへのアクセスは、人の閲覧・AIクローラー・AIがその場で読みに来るアクセス・AIの答えから来た人の4種類。お店のたとえと図で、読み方のちがいとログ・GA4での見え方をやさしく解説します。","datePublished":"2026-11-09","dateModified":"2026-11-09","mainEntityOfPage":"https://aio.shiokonbu.com/aio/ai-vs-human-access/","inLanguage":"ja","author":{"@type":"Organization","name":"AIO対策ナビ編集部","url":"https://aio.shiokonbu.com/about/"},"publisher":{"@type":"Organization","@id":"https://aio.shiokonbu.com/#org","name":"AIO対策ナビ編集部","url":"https://aio.shiokonbu.com/","logo":{"@type":"ImageObject","url":"https://aio.shiokonbu.com/assets/logo.png"}},"image":{"@type":"ImageObject","url":"https://aio.shiokonbu.com/assets/og/aio/ai-vs-human-access.png","width":1200,"height":630}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://aio.shiokonbu.com/"},{"@type":"ListItem","position":2,"name":"AIO・LLMO・GEO対策","item":"https://aio.shiokonbu.com/aio/"},{"@type":"ListItem","position":3,"name":"AIのアクセスと人のアクセスの違いを図解|ログとGA4での見え方","item":"https://aio.shiokonbu.com/aio/ai-vs-human-access/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"GA4でAIクローラーのアクセスは見られる?","acceptedAnswer":{"@type":"Answer","text":"ふつうは見られません。AIクローラーの多くは JavaScript を実行しないため GA4 の計測タグが動かず、既知のボットは GA4 が自動で除外もしています。AIクローラーの数を知りたいときは、サーバーのアクセスログや CDN のボット分析を使います。"}},{"@type":"Question","name":"AIの回答から来た人は、GA4でどう見える?","acceptedAnswer":{"@type":"Answer","text":"ふつうの人の閲覧として記録され、参照元(セッションの参照元)が chatgpt.com、perplexity.ai、gemini.google.com などになります。ChatGPT からのリンクには utm_source=chatgpt.com が付くことがあります。"}},{"@type":"Question","name":"AIクローラーをブロックすると、人のアクセスにも影響する?","acceptedAnswer":{"@type":"Answer","text":"人の閲覧には直接は影響しません。ただし、検索用のクローラー(OAI-SearchBot、PerplexityBot、Claude-SearchBot など)を止めると、その AI 検索の回答に出にくくなり、AI 経由で来る人は減ります。学習用(GPTBot、ClaudeBot など)だけを止めることもできます。"}},{"@type":"Question","name":"AIのアクセスが増えるとサーバーの負担は増える?","acceptedAnswer":{"@type":"Answer","text":"巡回が増えれば、そのぶんサーバーへのリクエストも増えます。負担が気になるときは、まずアクセスログでどのクローラーがどれだけ来ているかを確かめ、、CDN のボット対策や、robots.txt で学習用だけを止める方法を検討してください。仕組みの全体像は「SEOとAIOの仕組みを図解」をご覧ください。"}}]}</script>
 </head>
