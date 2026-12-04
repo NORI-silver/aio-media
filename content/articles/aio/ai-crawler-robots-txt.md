@@ -252,7 +252,7 @@ OpenAI(OAI-SearchBot)と Perplexity は、反映まで約24時間かかるとし
 
 ### Bingのボットをおことわりしても大丈夫?
 
-おすすめしません。Microsoft の Copilot など、Bing の検索結果を土台にしている AI サービスがあるためです。このサイトでは Bing のボットも「どうぞ」にし、IndexNow というしくみで更新を Bing に知らせています。
+おすすめしません。Microsoft の Copilot など、Bing の検索結果を土台にしている AI サービスがあるためです。このサイトでは Bing のボットも「どうぞ」にし、IndexNow というしくみで更新を Bing に知らせています。Bing の索引を使うサービスと登録の手順は「[Bing・Yahoo!のAI検索とは?](/aio/bing-ai-search/)」にまとめています。
 
 ### robots.txtで止めたのに、検索やAIにページの題名が出るのはなぜ?
 
