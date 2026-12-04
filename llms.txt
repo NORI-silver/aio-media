@@ -13,7 +13,7 @@
 ## AIO・LLMO・GEO対策
 - [AIO対策とは?やり方6ステップと開設1か月の実測データ](https://aio.shiokonbu.com/aio/what-is-aio/): AIO対策とは、ChatGPTやGoogleのAIの答えで自社のページが紹介されるための工夫です。今日からできるやり方6ステップと、当サイトを開設して1か月で測った表示回数・順位・クリックの実測を図解します。
 - [AIエージェントに選ばれるには?Instinct・Museなど米国の新サービス](https://aio.shiokonbu.com/aio/ai-agents-choose/): アメリカでは、人の代わりに予約や買い物までするAIエージェント(Instinct・MetaのMuse・GoogleのAIモード)が広がっています。しくみと日本での状況、お店やサイトが選ばれるために今やる5つを解説します。
-- [AI Overviewsでクリックは減る?アメリカの調査4つと対策](https://aio.shiokonbu.com/aio/ai-overviews-clicks/): AI Overviews(AIによる概要)が出るとクリックはどれくらい減るのか。アメリカのPew・Ahrefs・Seerの調査とGoogleの説明を、数字と調べ方つきで比べ、減る時代にサイトがやることをまとめます。
+- [AI Overviewsでクリックは減る?アメリカの調査4つと対策](https://aio.shiokonbu.com/aio/ai-overviews-clicks/): ゼロクリック検索とは、検索結果だけで用がすみ、サイトがクリックされない検索のこと。AI Overviewsでクリックはどれだけ減るかをPew・Ahrefs・Seerの調査で比べ、サイトがやることをまとめます。
 - [AI検索のシェアは?ChatGPT・Gemini・Perplexityの利用者数と流入](https://aio.shiokonbu.com/aio/ai-search-share/): AI検索のシェアを、ChatGPT・Gemini・Perplexity・Claudeの利用者数と、AIからサイトへの訪問の割合で比べます。アメリカと世界の調査、日本語サイト6つの実測から、どのAIに力を入れるべきかを解説します。
 - [Perplexityとは?AI検索で引用されるための対策と設定](https://aio.shiokonbu.com/aio/perplexity/): Perplexity(パープレキシティ)は出典つきで答えるアメリカ発のAI検索です。しくみ、2つのボット(PerplexityBot・Perplexity-User)の設定、引用されるための書き方、訪問の数え方を公式情報で解説します。
 - [アメリカのAI検索の最新動向2026|日本に来る前に知っておくこと](https://aio.shiokonbu.com/aio/us-ai-search-trends/): 2026年にアメリカで始まったAI検索の新しい動き(GoogleのAIモードでの予約・買い物、ChatGPTの広告、MetaのMuse、Perplexityなど)を、日本で使えるかの一覧つきで時系列にまとめます。

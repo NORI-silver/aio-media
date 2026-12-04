@@ -9,7 +9,7 @@ summary: 人手も知識もない中小企業は、みんなが調べる大き�
 
 Google 自身も「小さな地域のビジネスなら、作業の多くはおそらく自分でできる」と書いています(原文:If you run a small local business, you can probably do much of the work yourself.、[Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)、2026年6月5日更新、2026年11月10日に確認)。
 
-この記事では、検索を **町の案内所** にたとえて、人手がなくても続けられる手順を、最初の1か月と毎月のやることに分けて説明します。
+この記事では、検索を **町の案内所** にたとえて、人手がなくても続けられる手順を、最初の1か月と毎月のやることに分けて説明します。AIO対策の全体の進め方は「[AIO対策とは?やり方6ステップ](/aio/what-is-aio/)」にまとめています。
 
 ## 中小企業のSEOは何をすること?町の案内所でたとえると [初級]
 
