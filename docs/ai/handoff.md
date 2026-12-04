@@ -19,6 +19,7 @@
 - 2026-11-30 / Claude / seo/sns-vs-search に決算の章(Alphabet・Meta・Reddit・Pinterest・Snap・LINEヤフー・OpenAI、IAB・電通の広告費)を追加 / 下のPR / 次の決算(2027年1〜2月)で数字を更新
 - 2026-11-30 / Claude / 新記事 seo/sns-vs-search(SNSと検索どっちが大事?海外・日本の調査+6サイトのGA4チャネル実測)/ 下のPR / 調査の数字は2026年11月30日確認。Pew・総務省の次の年の調査が出たら更新
 - 2026-11-30 / Claude / Nori「MCPやUCPなども記事化」→ 新記事 glossary/ucp と aio/ai-agent-protocols(MCP・A2A・UCP・ACP・AP2の比較) / PR #56 / UCP・ACP の日本対応が発表されたら両記事を更新
+- 2026-12-04 / Claude / SEO 第2弾:キーワードプランナーで専用ページのない語を受け皿に(「ゼロクリック検索」月720→ai-overviews-clicks に章と seo_title、「クロール済み/検出 インデックス未登録」月390+210→ニュース記事の seo_title、「サーチコンソール 使い方」計1,000超→search-console-start の seo_title、「AIによる概要 消す」月320→ai-overviews の FAQ)。診断結果に共有ボタンと貼れる結果リンク(B以上、被リンク用、GA イベント checker_share)。柱記事へのリンクをトップと4記事から / このPR / 12/18ごろ checker_share の数と上記語の順位を見る
 - 2026-12-04 / Claude / 検索流入の強化:柱記事 aio/what-is-aio(「aio とは」月6,600・「aio 対策」月5,400 に専用記事がなかった。開設1か月の Search Console 実測つき)、カテゴリページに seo_title・intro・featured(site.json)を追加し /cost/ と /aio/ を検索語に合わせた、診断ページに「LLMO」、違いの記事を「LLMOとは」(月5,400)向けに / このPR / 12/18ごろ gsc_query site=aio で「aio対策 費用」「llmo診断ツール 無料」「aio 対策 とは」の順位を見る
 - 2026-11-30 / Claude / 新記事3本(aio-report-template・aio-strategy-template・aio-learning-resources)。guides.md に Nori の新方針(1日複数本・読者の困りごと優先)を追記 / PR #55 / —
 - 2026-11-30 / Claude / 新記事 cost/aio-cost(AIO対策の費用相場。公開料金の集計3つ+当サイトの実費)を公開、ヘッダーの診断ボタンを「無料AIOチェック」に / PR #54 / 公開料金の集計は各社の記事なので、更新されたら数字を見直す

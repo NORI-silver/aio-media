@@ -94,6 +94,7 @@ a.chip:hover{filter:brightness(.97);color:var(--c,var(--brand))}
 .hero h1 .grad{background:linear-gradient(90deg,#67e8f9,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
 .h1-sub{display:block;font-size:.42em;font-weight:700;color:#c7d2fe;letter-spacing:.06em;margin-top:.6em}
 .hero-lead{color:#d6def5;font-size:1rem;max-width:620px;margin:0 0 22px}
+.hero-lead a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .hero-form{display:flex;gap:8px;flex-wrap:wrap;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:8px;border-radius:16px;max-width:600px;backdrop-filter:blur(6px)}
 .hero-form input{flex:1 1 220px;min-width:0;font:inherit;font-size:1rem;padding:12px 14px;border:0;border-radius:10px;background:#fff;color:var(--fg)}
 .hero-form button{font:inherit;font-weight:800;padding:12px 22px;border:0;border-radius:10px;background:linear-gradient(135deg,#22d3ee,#6366f1);color:#fff;cursor:pointer;white-space:nowrap;flex:1 0 auto}
@@ -469,6 +470,7 @@ a.cr-bname:hover{color:var(--brand);text-decoration:underline}
 .cr-code pre{margin:0;white-space:pre-wrap;word-break:break-all;font-size:.8rem}
 .cr-copy{font:inherit;font-size:.8rem;font-weight:700;margin-top:8px;padding:5px 12px;border:1px solid var(--line2);border-radius:8px;background:#fff;cursor:pointer;color:var(--fg)}
 .cr-copy:hover{border-color:var(--brand);color:var(--brand)}
+.cr-share{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}.cr-share-t{font-weight:700;font-size:.9rem;margin:0 0 8px}.cr-share-row{display:flex;flex-wrap:wrap;gap:8px}.cr-share-btn{font:inherit;font-size:.85rem;font-weight:700;padding:7px 14px;border:1px solid var(--line2);border-radius:999px;background:#fff;color:var(--fg);cursor:pointer;text-decoration:none}.cr-share-btn:hover{border-color:var(--brand);color:var(--brand)}.cr-share-note{font-size:.82rem;color:var(--muted);margin:12px 0 0}
 /* AIクローラー */
 .cr-bots{margin:12px 0 0}
 .cr-bots-h{font-size:.82rem;font-weight:800;color:var(--muted);margin:12px 0 6px}

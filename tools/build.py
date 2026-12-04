@@ -615,7 +615,7 @@ def build_home(arts):
     hero = f"""<section class="hero"><div class="wrap hero-in">
 <div class="hero-copy"><p class="eyebrow">{esc(SITE['name'])}</p>
 <h1>AI検索で<span class="grad">選ばれる</span><br>サイトへ。<span class="h1-sub">AIO・SEO・広告の実務メディア</span></h1>
-<p class="hero-lead">ChatGPT・Perplexity・Google の AI Overviews に引用されるための対策(AIO)と、その土台になるSEO・広告運用を、中小企業のマーケ担当者向けに一次情報と公式資料で解説します。</p>
+<p class="hero-lead">ChatGPT・Perplexity・Google の AI Overviews に引用されるための対策(AIO)と、その土台になるSEO・広告運用を、中小企業のマーケ担当者向けに一次情報と公式資料で解説します。はじめての方は「<a href="/aio/what-is-aio/">AIO対策とは?やり方6ステップ</a>」から。</p>
 {form}</div>
 {HERO_VISUAL if checker_ready() else ''}
 </div></section>
