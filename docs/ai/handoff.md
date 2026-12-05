@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-05 / Claude / ニュース news/search-console-ai-clicks-query-groups(12/1 Search Console の生成AIレポートにクリック数・CTR、クエリグループ・表示シェア・プロパティグループ。当サイトの数字、今日・今週・毎月・3か月後の手順つき)。ai-search-more-links-2026-10 の古い一文を直した / 下のPR / Google のブログ本文はこの環境から開けずヘルプ・ガイド・報道で確認。インサイトのクエリグループは当サイトにまだ出ていないので未撮影。出たら撮って足し、日本語の欄の名前を追記
 - 2026-12-04 / Claude / 新記事 aio/bing-ai-search(Bing・Yahoo!・DuckDuckGo・Brave の AI 化と、Bing Webmaster Tools・IndexNow・ボットの手順。画面7枚・当サイトの GA4 とYahoo!/Bing の結果比較つき) / 下のPR / Bing Webmaster Tools の AI Performance の画面はログインが要るため未撮影。登録していればあとで差し替え
 - 2026-12-04 / Claude / 記事ごとのサムネイル(OGP画像)を自動で作るようにした(tools/ogimage.py、assets/og/)。og:image・twitter:image・Article の image が記事ごとに。サイト共通の og.png(青一色だった)とカテゴリ用も作り直し / 下のPR / 新記事は build.py で自動。デザインを変えるときは DESIGN の番号を上げる
 - 2026-12-04 / Claude / AIに読まれやすいかの点検。診断ツールで記事の「最初の段落」が日付行になっていたのを直し、執筆者表示を明示(build.py) / PR #76 / 残り:sameAs(公式SNSなど)がない・お問い合わせ窓口が準備中・OGP画像が全記事共通
