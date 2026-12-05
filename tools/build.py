@@ -364,7 +364,7 @@ def head(title, desc, path, extra_ld=(), og_type="website", noindex=False, image
 def foot():
     cats = "".join(f'<li><a href="/{c["slug"]}/">{esc(c["name"])}</a></li>' for c in SITE["categories"])
     tools = (['<li><a href="/aio-checker/">AIO診断ツール(無料)</a></li>'] if checker_ready() else []) + \
-            (['<li><a href="/roadmap/">AIO・SEO強化ロードマップ</a></li>'] if STEPS else []) + ['<li><a href="/news/">最新ニュース</a></li>']
+            (['<li><a href="/roadmap/">AIO・SEO強化ロードマップ</a></li>'] if STEPS else []) + ['<li><a href="/news/">最新ニュース</a></li>', f'<li><a href="https://www.google.com/preferences/favorites?q={esc(SITE["url"].split("//")[-1].strip("/"))}" rel="noopener">Google 検索のお気に入りに追加</a></li>']
     year = dt.date.today().year
     return f"""</main>
 <footer class="site"><div class="wrap ft">

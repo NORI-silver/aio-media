@@ -313,7 +313,8 @@
           "articles": [
             "/seo/first-party-information/",
             "/seo/small-business-seo/",
-            "/aio/ai-overviews-clicks/"
+            "/aio/ai-overviews-clicks/",
+            "/news/google-ai-search-conversation/"
           ],
           "links": [
             [
@@ -342,7 +343,8 @@
             "/aio/ai-visibility-tools/",
             "/aio/ai-overviews-clicks/",
             "/aio/ai-search-share/",
-            "/news/search-console-ai-clicks-query-groups/"
+            "/news/search-console-ai-clicks-query-groups/",
+            "/news/google-ai-search-conversation/"
           ],
           "links": []
         },
