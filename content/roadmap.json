@@ -63,7 +63,8 @@
           "articles": [
             "/seo/search-console-start/",
             "/seo/xml-sitemap/",
-            "/news/crawled-currently-not-indexed-help-update/", "/aio/bing-ai-search/"
+            "/news/crawled-currently-not-indexed-help-update/",
+            "/aio/bing-ai-search/"
           ],
           "links": [
             [
@@ -311,7 +312,8 @@
           "articles": [
             "/seo/first-party-information/",
             "/seo/small-business-seo/",
-            "/aio/ai-overviews-clicks/"
+            "/aio/ai-overviews-clicks/",
+            "/news/google-ai-search-conversation/"
           ],
           "links": [
             [
@@ -339,7 +341,8 @@
             "/aio/aio-report-template/",
             "/aio/ai-visibility-tools/",
             "/aio/ai-overviews-clicks/",
-            "/aio/ai-search-share/"
+            "/aio/ai-search-share/",
+            "/news/google-ai-search-conversation/"
           ],
           "links": []
         },
