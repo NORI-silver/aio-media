@@ -288,7 +288,8 @@
             "/glossary/mcp/",
             "/analytics/conversion-tracking/",
             "/seo/small-business-seo/",
-            "/news/december-2026-core-update/"
+            "/news/december-2026-core-update/",
+            "/news/search-console-ai-clicks-query-groups/"
           ],
           "links": [
             [
@@ -342,6 +343,7 @@
             "/aio/ai-visibility-tools/",
             "/aio/ai-overviews-clicks/",
             "/aio/ai-search-share/",
+            "/news/search-console-ai-clicks-query-groups/",
             "/news/google-ai-search-conversation/"
           ],
           "links": []

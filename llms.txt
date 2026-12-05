@@ -79,6 +79,7 @@
 
 ## ニュース・仕様変更
 - [GoogleがAI検索で選ばれる5つの方法を公表|運営者がやること](https://aio.shiokonbu.com/news/google-ai-search-conversation/): 2026年12月1日、GoogleがAI検索の「会話」の中で紹介されるための5つの方法と、Search Consoleの新しい数字を発表。お気に入りボタンの置き方、当サイトの実測、時期ごとの手順を解説します。
+- [Search ConsoleでAIのクリック数が見える|12月の新機能と使い方](https://aio.shiokonbu.com/news/search-console-ai-clicks-query-groups/): 2026年12月1日、Search Console の生成AIレポートにクリック数とCTRが入り、質問のテーマ別の表示シェアも順に出始めました。何が見えるか、当サイトの数字、順位と集客を上げるために今日からやる手順を解説します。
 - [Google 2026年12月コアアップデート予告|11月完了と今やること](https://aio.shiokonbu.com/news/december-2026-core-update/): Googleが2026年12月のコアアップデートを予告しました。長い質問と個人向け結果の改善が中心です。順位を守り上げるために始まる前・最中・完了後にやること、点検の10の質問を解説します。
 - [AIモードでレストラン予約検索が日本で開始|飲食店がやること](https://aio.shiokonbu.com/news/ai-mode-restaurant-booking-japan/): 2026年11月6日、Google検索のAIモードで、空席のあるお店をまとめて探せるレストラン予約検索が日本で始まりました。ぐるなび・一休・ebicaと連携。しくみと飲食店がやることを解説します。
 - [AIモードとAI Overviewsのリンクが増加|Googleの5つの変更](https://aio.shiokonbu.com/news/ai-search-more-links-2026-10/): 2026年10月15日、GoogleがAIモードとAI Overviews(AIによる概要)の答えに出すリンクを増やす5つの変更を発表。何が変わったか、サイト運営者がやること、効果の確かめ方を解説します。
