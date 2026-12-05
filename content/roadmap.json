@@ -63,7 +63,8 @@
           "articles": [
             "/seo/search-console-start/",
             "/seo/xml-sitemap/",
-            "/news/crawled-currently-not-indexed-help-update/", "/aio/bing-ai-search/"
+            "/news/crawled-currently-not-indexed-help-update/",
+            "/aio/bing-ai-search/"
           ],
           "links": [
             [
@@ -287,7 +288,8 @@
             "/glossary/mcp/",
             "/analytics/conversion-tracking/",
             "/seo/small-business-seo/",
-            "/news/december-2026-core-update/"
+            "/news/december-2026-core-update/",
+            "/news/search-console-ai-clicks-query-groups/"
           ],
           "links": [
             [
@@ -339,7 +341,8 @@
             "/aio/aio-report-template/",
             "/aio/ai-visibility-tools/",
             "/aio/ai-overviews-clicks/",
-            "/aio/ai-search-share/"
+            "/aio/ai-search-share/",
+            "/news/search-console-ai-clicks-query-groups/"
           ],
           "links": []
         },

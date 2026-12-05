@@ -117,6 +117,7 @@ draft: (true にすると公開しない)
 | AIの答えのリンクが増える(news/ai-search-more-links-2026-10) | テレビの情報番組の「出典:○○」の字幕 |
 | AIモードのレストラン予約(news/ai-mode-restaurant-booking-japan) | 飲み会のお店探しを手伝ってくれる友だち |
 | 情報漏えい×AI(news/data-breach-ai-2026) | お店の金庫にしまった客の名簿 |
+| Search Console の生成AIレポート(news/search-console-ai-clicks-query-groups) | 地元ラジオの「おすすめのお店」コーナー |
 
 左右の図で「同じもの」を対応させるときは `=`、「くらべる」ときは `vs` を使う(`pair_fig` の `sep`)。
 
