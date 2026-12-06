@@ -119,6 +119,7 @@ draft: (true にすると公開しない)
 | 情報漏えい×AI(news/data-breach-ai-2026) | お店の金庫にしまった客の名簿 |
 | Search Console の生成AIレポート(news/search-console-ai-clicks-query-groups) | 地元ラジオの「おすすめのお店」コーナー |
 | AI検索の会話で選ばれる方法(news/google-ai-search-conversation) | ご近所の物知りさんに、いい歯医者さんを聞く |
+| robots.txt が読めないとき(news/robots-txt-error-handling-2026-12) | お店の入口の張り紙(robots.txt と同じたとえ)が混んで読めない・道がふさがっている |
 
 左右の図で「同じもの」を対応させるときは `=`、「くらべる」ときは `vs` を使う(`pair_fig` の `sep`)。
 
