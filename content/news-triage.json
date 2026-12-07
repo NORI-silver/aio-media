@@ -108,11 +108,14 @@
   "https://openai.com/ads/customers/vistaprint": "skipped:事例紹介・企業の話で実務の変更なし",
   "https://developers.google.com/crawling/docs/changelog#corrected-error-handling-details-in-googles-interpretation-of-the-robots.txt-specification": "written:robots-txt-error-handling-2026-12",
   "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html": "skipped:完全一致・フレーズ一致もAIによる概要・AIモードの広告の対象(商用の意図がはっきりした検索のみ)。ads/ai-search-ads に記載済みで、日本では未提供のため追記なし",
-  "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html": "skipped:AIモードのナビゲーション(サイト名検索)表示の観察。公式発表なし、日本での表示も未確認",
+  "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html": "written:ai-mode-site-card-brand-search(12/6は日本で未確認として見送り→12/7に日本語のAIモードで表示を確認して記事化)",
   "https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html": "skipped:お気に入りボタンのドキュメント更新。news/google-ai-search-conversation で扱い済み、実務の追加作業なし",
   "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html": "skipped:Merchant Center の配送ポリシーをAIで作る機能。EC向けの小さな機能追加",
   "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html": "skipped:アグリゲーター・サプライヤー表示がAIモードにも。旅行など一部業種・海外中心",
   "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html": "skipped:EUのCSS(比較ショッピング)向けの変更。日本は対象外",
   "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html": "skipped:AIモードの有料会員向けモデル更新。サイト運営者の作業なし",
-  "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html": "skipped:Bing AIモード広告のターゲティング不具合の修正予定。日本の運用への影響が確認できない"
+  "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html": "skipped:Bing AIモード広告のターゲティング不具合の修正予定。日本の運用への影響が確認できない",
+  "https://www.seroundtable.com/google-search-interview-2027-42695.html": "skipped:Google担当者のインタビュー要約。新しい仕様・機能の発表なし",
+  "https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html": "skipped:AIモードの小さな表示テスト",
+  "https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html": "skipped:Bing の地図表示のテスト"
 }
