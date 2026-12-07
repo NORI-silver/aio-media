@@ -343,6 +343,7 @@ def head(title, desc, path, extra_ld=(), og_type="website", noindex=False, image
 <meta name="twitter:image" content="{BASE}{image}">
 <meta name="theme-color" content="#0b1736">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE['name'])}" href="/feed.xml">
@@ -634,7 +635,7 @@ HERO_VISUAL = """<div class="hero-visual" aria-hidden="true"><div class="mock">
 
 
 def build_home(arts):
-    website = {"@type": "WebSite", "@id": BASE + "/#website", "name": SITE["name"], "url": BASE + "/",
+    website = {"@type": "WebSite", "@id": BASE + "/#website", "name": SITE["name"], "alternateName": ["aio.shiokonbu.com"], "url": BASE + "/",
                "description": SITE["tagline"], "inLanguage": "ja", "publisher": ORG}
     form = ""
     if checker_ready():
