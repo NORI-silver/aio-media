@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-04T09:38:52Z",
+ "checked": "2026-12-08T18:15:49Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -49,6 +49,33 @@
   }
  },
  "items": [
+  {
+   "source": "google-blog-search",
+   "source_name": "Google 公式ブログ(検索)",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "published": "2026-12-08T17:00:00Z",
+   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "first_seen": "2026-12-08T18:15:49Z"
+  },
+  {
+   "source": "google-ads",
+   "source_name": "Google 公式ブログ(広告・コマース)",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "published": "2026-12-08T17:00:00Z",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "first_seen": "2026-12-08T18:15:49Z"
+  },
+  {
+   "source": "google-search-status",
+   "source_name": "Google 検索ステータス ダッシュボード",
+   "title": "UPDATE: December 2026 spam update",
+   "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z",
+   "published": "2026-12-08T08:29:34Z",
+   "summary": "Incident began at 2026-12-08 00:29 (all times are US/Pacific ). Released the December 2026 spam update , which applies globally and to all languages. The rollout may take up to a week to complete. Affected products: Ranking",
+   "first_seen": "2026-12-08T18:15:49Z"
+  },
   {
    "source": "google-ads",
    "source_name": "Google 公式ブログ(広告・コマース)",
