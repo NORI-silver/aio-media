@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-08T18:15:49Z",
+ "checked": "2026-12-09T20:49:55Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -10,7 +10,7 @@
   "google-search-status": {
    "ok": true,
    "feed": "https://status.search.google.com/en/feed.atom",
-   "items": 1
+   "items": 2
   },
   "google-blog-search": {
    "ok": true,
@@ -25,7 +25,7 @@
   "google-japan-blog": {
    "ok": true,
    "feed": "https://blog.google/intl/ja-jp/rss/",
-   "items": 2
+   "items": 4
   },
   "bing-search": {
    "ok": true,
@@ -49,6 +49,60 @@
   }
  },
  "items": [
+  {
+   "source": "google-blog-search",
+   "source_name": "Google 公式ブログ(検索)",
+   "title": "Discover 2026’s top movies and shows on Google TV",
+   "url": "https://blog.google/products-and-platforms/platforms/google-tv/google-tv-annual-recap-2026/",
+   "published": "2026-12-09T17:00:00Z",
+   "summary": "Google TV’s annual recap is here, bringing together the most popular movies, shows, and music from 2026 in one place.",
+   "first_seen": "2026-12-09T20:49:55Z"
+  },
+  {
+   "source": "google-japan-blog",
+   "source_name": "Google Japan Blog",
+   "title": "2026 年 47 都道府県別 Google 検索ランキングを発表",
+   "url": "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026-47prefectures/",
+   "published": "2026-12-09T17:00:00Z",
+   "summary": "本日、2026 年の Google 検索ランキングにあわせ、47 都道府県名と一緒に検索された急上昇キーワード ランキングを発表します。都道府県名と組み合わせて検索され、前年と比べて検索数が急上昇した上位 5 つのキーワードを集計しました。（調査対象期間は 2026 年 1 月 1 日〜11 月 20 日）皆さんの地元やゆかりのある土地…",
+   "first_seen": "2026-12-09T20:49:55Z"
+  },
+  {
+   "source": "google-japan-blog",
+   "source_name": "Google Japan Blog",
+   "title": "2026 年 Google 検索ランキングを発表",
+   "url": "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026/",
+   "published": "2026-12-09T17:00:00Z",
+   "summary": "本日、2026 年の Google 検索ランキングを発表します。各ランキングは、2026 年中に前年と比較して検索数が急上昇したキーワードを集計したもので、今年の話題や流行を映し出しています。（調査対象期間は 2026 年 1 月 1 日〜11 月 20 日）2026 年はスポーツの世界大会が相次ぎ、多くの名場面が生まれました。SNS …",
+   "first_seen": "2026-12-09T20:49:55Z"
+  },
+  {
+   "source": "google-blog-search",
+   "source_name": "Google 公式ブログ(検索)",
+   "title": "How people searched in new ways in 2026",
+   "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+   "published": "2026-12-09T08:01:00Z",
+   "summary": "From longer follow-ups to visual searches and help getting things done, see how people used Google Search in 2026.",
+   "first_seen": "2026-12-09T20:49:55Z"
+  },
+  {
+   "source": "google-blog-search",
+   "source_name": "Google 公式ブログ(検索)",
+   "title": "Year in Search 2026: Explore this year’s top trending searches.",
+   "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+   "published": "2026-12-09T08:01:00Z",
+   "summary": "Google's 2026 Year in Search reveals the top trending queries, from global sports moments to viral questions.",
+   "first_seen": "2026-12-09T20:49:55Z"
+  },
+  {
+   "source": "google-search-central",
+   "source_name": "Google 検索セントラル ブログ",
+   "title": "Generative AI performance data and platform properties in the Search Console API",
+   "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+   "published": "2026-12-09T00:00:00Z",
+   "summary": "Today, we're bringing generative AI performance data and platform properties to the Search Console API. Following last week's Search Console reporting updates, this release brings two of the most requested capabilities from the Search ecosystem into the API so developers, SEOs, a…",
+   "first_seen": "2026-12-09T20:49:55Z"
+  },
   {
    "source": "google-blog-search",
    "source_name": "Google 公式ブログ(検索)",
@@ -857,15 +911,6 @@
    "url": "https://openai.com/index/chatgpt-ads-expands-across-europe",
    "published": "2026-08-18T22:00:00Z",
    "summary": "ChatGPT Ads is expanding to 31 European markets. Learn how advertisers can reach people as they explore, compare options, and make decisions.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "openai-news",
-   "source_name": "OpenAI News",
-   "title": "Testing ads in ChatGPT",
-   "url": "https://openai.com/index/testing-ads-in-chatgpt",
-   "published": "2026-08-11T10:00:00Z",
-   "summary": "OpenAI begins testing ads in ChatGPT to support free access, with clear labeling, answer independence, strong privacy protections, and user control.",
    "first_seen": "2026-11-09T09:45:34Z"
   }
  ]
