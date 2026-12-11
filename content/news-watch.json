@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-10T09:31:41Z",
+ "checked": "2026-12-11T05:49:51Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -10,7 +10,7 @@
   "google-search-status": {
    "ok": true,
    "feed": "https://status.search.google.com/en/feed.atom",
-   "items": 2
+   "items": 1
   },
   "google-blog-search": {
    "ok": true,
@@ -40,7 +40,7 @@
   "openai-news": {
    "ok": true,
    "feed": "https://openai.com/news/rss.xml",
-   "items": 15
+   "items": 14
   },
   "ietf-aipref": {
    "ok": true,
@@ -49,6 +49,33 @@
   }
  },
  "items": [
+  {
+   "source": "google-blog-search",
+   "source_name": "Google 公式ブログ(検索)",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "published": "2026-12-10T17:00:00Z",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "first_seen": "2026-12-11T05:49:51Z"
+  },
+  {
+   "source": "google-ads",
+   "source_name": "Google 公式ブログ(広告・コマース)",
+   "title": "UCP checkout expands across Google and more platforms",
+   "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+   "published": "2026-12-10T17:00:00Z",
+   "summary": "Discover how the Universal Commerce Protocol (UCP) brings frictionless direct checkout to YouTube Ads, Shopify, BigCommerce, and more.",
+   "first_seen": "2026-12-11T05:49:51Z"
+  },
+  {
+   "source": "google-ads",
+   "source_name": "Google 公式ブログ(広告・コマース)",
+   "title": "Spark new demand in 2027 with December’s Demand Gen Drop.",
+   "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+   "published": "2026-12-10T17:00:00Z",
+   "summary": "YouTube’s December Demand Gen Drop makes it easier to spark new demand with shoppable ads, detailed performance reports, and more.",
+   "first_seen": "2026-12-11T05:49:51Z"
+  },
   {
    "source": "google-blog-search",
    "source_name": "Google 公式ブログ(検索)",
