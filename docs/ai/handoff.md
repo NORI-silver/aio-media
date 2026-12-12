@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-13 / Claude / 12月スパムアップデートの記事(#86 で公開済み)に追記:AIO対策の OK・なくてよい・注意・NG の線引き表と図、見えない文字を一覧にする Console のスニペット(テスト済み)。同じ題材の重複 PR #87 は閉じた / 下のPR / 12/10 の回は実行が途中で切れていた
 - 2026-12-12 / Claude / 毎日のニュース:news/december-2026-spam-update(12/8開始・12/9完了、約1日4時間で今年5回目。日別グラフで段差を見分ける手順・判断表・点検チェックリスト・時期ごとのやること、当サイトと shiokonbu.com の前後の数字=変化なし)。news-watch の未判断12件をすべて triage。ブラウザがつながらず新しい画面は撮れず、既存の gsc-performance・status-dashboard を使用 / 下のPR / 12/16までのデータがそろったら(12/18ごろ)前後の表を追記。12月コアアップデートが始まったら december-2026-core-update に追記。Search Console API の生成AIデータ(12/9)はブログ本文が読めず保留
 - 2026-12-07 / Claude / 毎日のニュース:news/ai-mode-site-card-brand-search(12/4 AIモードで社名だけの検索に公式サイトのカード。日本語で7語を試し、有名で紛らわしくない名前だけカードが出る・当サイトは出ないことを実測。サイト名・ファビコン・サイトリンクの手順)。検索結果のサイト名が「shiokonbu.com」になっていたので、WebSite に alternateName「aio.shiokonbu.com」、PNG のファビコン(192px)を追加(build.py)。画面3枚を Claude in Chrome で撮影 / 下のPR / 1〜2週間後に site:aio.shiokonbu.com でサイト名が「AIO対策ナビ」に変わったか見て、記事に追記。変わらなければ公式の次の手(name をドメイン名に)を検討
 - 2026-12-06 / Claude / 毎日のニュース(2本目の回):news/robots-txt-error-handling-2026-12(Google が12/2に robots.txt のエラー時の扱いの説明を訂正。429・5xx は12時間停止→最大30日キャッシュ、DNS・接続エラーは直るまで停止。shiokonbu.com 全体の robots.txt レポートとホストのステータスの実測、時期ごとのチェックリスト)。Search Console の画面3枚を Claude in Chrome で撮影(gsc-robots-report・gsc-host-status・gsc-host-server)。広告の完全一致・フレーズ一致のAI枠は ads/ai-search-ads に記載済みのため見送り / 下のPR / 当サイトの robots.txt レポートの確認日時が 11/09 のまま。次回以降も古いままなら再クロールのリクエストを検討。本体 shiokonbu.com はサーバー接続が11月中ごろに一度しきい値超え
