@@ -121,6 +121,7 @@ draft: (true にすると公開しない)
 | AI検索の会話で選ばれる方法(news/google-ai-search-conversation) | ご近所の物知りさんに、いい歯医者さんを聞く |
 | robots.txt が読めないとき(news/robots-txt-error-handling-2026-12) | お店の入口の張り紙(robots.txt と同じたとえ)が混んで読めない・道がふさがっている |
 | AIモードの公式サイトのカード(news/ai-mode-site-card-brand-search) | タクシーで「ユニクロまで」と店の名前だけ言う(看板=サイト名・アイコン、入口の案内板=サイトリンク) |
+| 12月スパムアップデートとAIO対策の線引き(news/december-2026-spam-update) | スポーツのドーピング検査(禁止リスト=スパムのポリシー、検査の方法を新しくする=スパムアップデート、禁止成分入りのサプリ=違反のAIO対策) |
 
 左右の図で「同じもの」を対応させるときは `=`、「くらべる」ときは `vs` を使う(`pair_fig` の `sep`)。
 
