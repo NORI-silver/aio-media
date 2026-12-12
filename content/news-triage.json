@@ -117,5 +117,16 @@
   "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html": "skipped:Bing AIモード広告のターゲティング不具合の修正予定。日本の運用への影響が確認できない",
   "https://www.seroundtable.com/google-search-interview-2027-42695.html": "skipped:Google担当者のインタビュー要約。新しい仕様・機能の発表なし",
   "https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html": "skipped:AIモードの小さな表示テスト",
-  "https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html": "skipped:Bing の地図表示のテスト"
+  "https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html": "skipped:Bing の地図表示のテスト",
+  "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z": "written:december-2026-spam-update(12/8開始・12/9に約28時間で完了。当サイトのGSCで前後4日をくらべた実測、7日合計での見分け方、コアアップデートと重なる前の手順)",
+  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": "skipped:Search Live(音声で話す検索)の表示機能。サイト運営者の作業なし",
+  "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/": "skipped:UCPの決済の対応先拡大。EC向けで、今回はスパムアップデートを優先。glossary/ucp の更新候補",
+  "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/": "skipped:デマンドジェネレーション広告の12月の機能まとめ。広告運用の10日ごとの更新(docs/ads-updates.md)で扱う",
+  "https://blog.google/products-and-platforms/platforms/google-tv/google-tv-annual-recap-2026/": "skipped:Google TV の年間まとめ。検索・広告と無関係",
+  "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026-47prefectures/": "skipped:都道府県別の検索ランキング。年末の話題で、実務の作業なし",
+  "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026/": "skipped:2026年の検索ランキング。年末の話題で、実務の作業なし",
+  "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/": "skipped:2026年の検索の変化のまとめ。新しい仕様・機能の発表なし",
+  "https://blog.google/products-and-platforms/products/search/year-in-search-2026/": "skipped:Year in Search 2026(話題の検索語)。実務の作業なし",
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "skipped:検索の中での画像の生成・編集機能。サイト運営者の作業なし",
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "skipped:GA4 の Ask Advisor で年間をふり返る使い方の紹介。広告運用・計測の定期更新で扱う候補"
 }
