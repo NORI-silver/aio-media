@@ -34,7 +34,8 @@
 
 - Google の AI による概要・AI モードの「中」の広告が日本で始まるか(今は英語のみ)
 - 動的検索広告の AI Max への自動切り替え(2027年2月から)
-- ChatGPT の広告の成果の数字・料金表・日本の管理画面
+- ChatGPT の広告の日本の成果の数字・料金表・日本で自分で申しこめるか、Sponsored Business Agents の提供国
+- Google の featured actions(ベータ)の提供国
 - Meta の次の決算(2027年1月ごろ)の Advantage+ の数字
 
 ## 更新の記録
@@ -42,3 +43,4 @@
 | 日付 | やったこと |
 |---|---|
 | 2026-12-03 | 新記事 ads/ai-max・ads/ai-search-ads・ads/us-ad-ai-features、Meta 決算の数字(PR #63) |
+| 2026-12-12(11日の回) | 新記事なし。performance-max に「12/4から新しいP-MAXはランディングページ画像がオン」とオフの手順・判断表・FAQ。us-ad-ai-features と ai-search-ads に ChatGPT 広告の事例の数字(だれが測ったか付き)・89か国・Sponsored Business Agents、Google の featured actions(ベータ)、AI の答えの中の広告の対象12か国・完全一致/フレーズ一致の条件・成果が分けて見られない点。推奨の消し方の期間指定は公式発表がないので見送り |

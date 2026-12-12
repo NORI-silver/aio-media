@@ -2,7 +2,7 @@
 title: アメリカで始まった広告の新機能と実績まとめ【2026年】
 description: AI Max、AIモードの広告、ChatGPTの広告、Metaの Advantage+ など、アメリカで先に始まった広告の新機能と発表された実績の数字を、日本で使えるかどうかとあわせて公式情報で整理しました。
 date: 2026-12-03
-updated: 2026-12-04
+updated: 2026-12-12
 summary: 広告のAIの新機能は、アメリカで先に始まり、数か月〜1年ほどおくれて日本に来ることが多くあります。2026年12月時点で、AI Max・P-MAX・Advantage+・ChatGPTの広告は日本でも使えます。AIによる概要やAIモードの「中」の広告、AIモードの割引広告(Direct Offers)は、まだアメリカなど英語圏だけです。発表された実績の数字は、ほとんどが広告を売る会社自身の数字です。
 ---
 広告の AI の新機能は、**アメリカで先に始まり、数か月〜1年ほどおくれて日本に来る** ことが多くあります。2026年12月の時点で、**AI Max・P-MAX・Advantage+・ChatGPT の広告は日本でも使えます**。一方、**Google の AI による概要や AI モードの「中」に出る広告** や、AI モードで割引を出す **Direct Offers** は、まだアメリカなど英語圏だけです。この記事では、アメリカで始まった主な機能と、発表された実績の数字を、日本で使えるかどうかとあわせて整理します。
@@ -35,7 +35,10 @@ AI 検索そのもの(広告ではない部分)のアメリカの事例は、[�
 | **AI モードの広告**(Google) | AI モードの答えの中・会話の続きに広告 | 2026年〜(会話の続きは10月〜) | 使えない |
 | **Direct Offers**(Google) | AI モードで、その人向けの割引を広告で出す | 2026年1月から試験 | 未定 |
 | **AI を使ったショッピング広告・リード獲得の AI エージェント**(Google) | 商品を会話で比べる広告、問い合わせに AI が答える | 2026年5月発表、「今後数か月」 | 未定 |
-| **ChatGPT の広告**(OpenAI) | ChatGPT の答えの下に「スポンサー」の広告 | 2026年2月〜 | **使える**(2026年8月〜) |
+| **ChatGPT の広告**(OpenAI) | ChatGPT の答えの下に「スポンサー」の広告 | 2026年2月〜 | **使える**(2026年8月〜)。2026年10月21日時点で89か国 |
+| **広告からAIと会話**(OpenAI、Sponsored Business Agents) | 広告の「チャットを始める」から、広告主が作った AI に質問できる | 2026年11〜12月に「対象の広告主へ順に」 | 国は未発表 |
+| **画像を作っている間の広告**(OpenAI) | ChatGPT で画像を作っている間に、絵の広告を出す | 2026年10月から米国で試験 | 未定 |
+| **featured actions**(Google) | 検索広告から来た人に、Google アプリの中でページの上に「電話」「問い合わせ」のバーを出す | 2026年12月にベータ(一部の広告主) | 国は書かれていない(ヘルプは英語のみ) |
 | **Advantage+**(Meta) | だれに・どこに・いくらを AI に任せる | 先行して開始 | **使える** |
 | **AI Max**(Microsoft 広告) | Google と同じ形の機能を Bing の検索広告に | 2026年8月〜 | Microsoft 広告で使える地域なら対象(すべての広告主と発表) |
 
@@ -56,9 +59,11 @@ AI 検索そのもの(広告ではない部分)のアメリカの事例は、[�
 | AI Max(Microsoft 広告) | コンバージョン **8%以上増** | Microsoft。44件の A/B テスト、予算と入札は固定 |
 | AI モードの広告 | ショッピングの一覧で、広告と広告でない商品の **クリック率が同じくらい** | Google。米国の15日間。率そのものは非公表 |
 | Copilot の広告(Microsoft) | ふつうの検索広告より反応が **101%高い** | Microsoft の2025年6〜8月のデータ |
-| ChatGPT の広告 | 「信頼の数字に影響なし、閉じる人も少ない」(数字なし) | OpenAI(2026年3月) |
+| ChatGPT の広告(WeightWatchers) | 成果1件の費用が、検索広告などの平均より **15.3%低い** | OpenAI の発表。計測は DV Rockerbox(計測会社)。くらべたのは自社の有料検索の平均(2026年10月) |
+| ChatGPT の広告(Portland Leather) | 広告から来た人の **93%が新しいお客さん** | OpenAI の発表。計測は Triple Whale(2026年10月) |
+| ChatGPT の広告(名前なしのネットショップ) | 28日間で ROAS **3倍** | OpenAI の発表。広告主の名前も、くらべた相手も書かれていない(2026年8月) |
 
-出典は上の表と同じ公式ページ、AI Max の事例は Google「[AI Max for Search campaigns](https://blog.google/products/ads-commerce/google-ai-max-for-search-campaigns/)」(2025年5月6日)と Google の日本の事例ページ「[検索キャンペーン向け AI 最大化設定と P-MAX で攻略する](https://business.google.com/jp/accelerate/announcements/the-benefit-of-p-max-and-ai-max-26q1/)」、AI モードの数字は PPC Land の記事(2026年11月1日)で確認(2026年12月3日)。
+出典は上の表と同じ公式ページ、AI Max の事例は Google「[AI Max for Search campaigns](https://blog.google/products/ads-commerce/google-ai-max-for-search-campaigns/)」(2025年5月6日)と Google の日本の事例ページ「[検索キャンペーン向け AI 最大化設定と P-MAX で攻略する](https://business.google.com/jp/accelerate/announcements/the-benefit-of-p-max-and-ai-max-26q1/)」、AI モードの数字は PPC Land の記事(2026年11月1日)で確認(2026年12月3日)。ChatGPT の広告の数字は OpenAI「[Building advertising for the way people use AI](https://openai.com/index/new-chatgpt-ads-format-and-measurement/)」(2026年10月5日)と「[Expanding access to AI with ChatGPT ads](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/)」(2026年8月31日)、国の数は「[ChatGPT ads expands to 26 new countries](https://openai.com/index/chatgpt-ads-expands-26-new-countries/)」(2026年10月21日)、featured actions は Google 広告ヘルプ「[About featured actions](https://support.google.com/google-ads/answer/18952588?hl=en)」で確認(2026年12月12日)。
 
 当編集部は広告アカウントを運用していないため、この表は自分たちで試した数字ではありません。各社の公式ページを開いて、数字と「何とくらべたか」を1つずつ確かめたものです。
 
@@ -89,7 +94,8 @@ Advantage+ そのものは日本でも使えます(使い方は [Advantage+と�
 1. **計測を整える**:どの AI の機能も、あなたが「成果」と報告したものを増やそうとします。本当の問い合わせ・購入だけを成果にします([コンバージョン計測の設定方法](/analytics/conversion-tracking/))
 2. **AI Max を1つのキャンペーンで試す**:「テストと実験」で半分ずつに分けて、2〜4週間くらべます([AI Maxとは?](/ads/ai-max/))
 3. **Advantage+ と P-MAX は「守る条件」だけ入れて任せる**:地域・年齢など、守らなければいけない条件だけを制御に入れます([P-MAXとは?](/ads/performance-max/))
-4. **ChatGPT の広告は小さく試す**:クリックごとの料金で、少ない予算から
+4. **ChatGPT の広告は小さく試し、「新しいお客さんの割合」と「検索広告とくらべた獲得単価」の2つで判断する**:発表された事例(上の表)は、どれも「新しいお客さんが多い」「検索広告より安い」という形です。試すなら月の上限額を決め、成果1件の費用を Google の検索広告と同じ期間でくらべ、購入・問い合わせのうち初めてのお客さんが何割かを見ます。どちらも検索広告より悪ければ止めます
+5. **新しく作る P-MAX は「ランディング ページ画像」を確かめる**:2026年12月4日から、新しい P-MAX は行き先のページの写真を Google が勝手に使う設定が最初からオンです。顔写真・古い価格・他社のロゴがあるページなら、キャンペーンの「設定」→「アセットの最適化」→「画像」でオフにします([P-MAXとは?](/ads/performance-max/))
 
 ### 来る前に準備しておくこと
 
@@ -104,6 +110,8 @@ Advantage+ そのものは日本でも使えます(使い方は [Advantage+と�
 - [ ] P-MAX・Advantage+ の制御には、地域・年齢など **守らないと困る条件だけ** を入れた
 - [ ] 広告の先のページに、よくある質問と答えを書いた(AI モードの長い質問に備える)
 - [ ] ネットショップなら、Merchant Center の価格・在庫・送料が今の内容と合っている
+- [ ] 2026年12月4日以降に作った P-MAX で、「ランディング ページ画像」がオンのままなら、アセットのレポートで出したくない画像がないか見た
+- [ ] 電話や問い合わせフォームを成果にしているなら、Google 広告の「管理者」→「アカウント設定」に「featured actions」の項目が出ていないか見た(ベータ。出ていて使いたくなければ「オフ」にする)
 
 ### やってはいけないこと
 
@@ -122,6 +130,8 @@ Advantage+ そのものは日本でも使えます(使い方は [Advantage+と�
 | 何とくらべた? | 「オンにする前」か「同じ時期の、オフにした半分」か |
 | どの広告主の平均? | 「小売以外」「キーワードをしぼったキャンペーン」など、条件つきのことが多い |
 | どの期間? | 2週間のテストか、1年の平均か |
+
+ChatGPT の広告の数字も、ほとんどは **「広告をクリックした人が買った」ことを計測会社が数えたもの** で、広告がなくても買っていた人かどうかまでは分けていません。OpenAI の発表の中で「広告がなかった場合とくらべて増えた(上積み)」を測ったと書かれているのは、Dose の事例(WorkMagic が測定、上積みの購入の67%が新しいお客さん)だけで、OpenAI 自身も上積みの測定は「まだ始めたばかり」と書いています。
 
 この中でいちばん信頼しやすいのは、**同じ期間に、半分ずつに分けてくらべた(A/B テスト)** 数字です。この記事の表では、Microsoft の AI Max の数字がこの形で、44件のテストのうち、成果がはっきり増えたと言えたのは10件、費用で重みをつけた平均は約13.6%増と、くわしい条件まで書かれています。
 
