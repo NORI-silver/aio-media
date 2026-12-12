@@ -111,7 +111,7 @@ draft: (true にすると公開しない)
 | コンバージョン計測(analytics/conversion-tracking) | チラシに「○○とお伝えください」と書く |
 | 広告の予算(cost/ad-budget) | お客さんを連れてきてくれる人への紹介料 |
 | AIO対策の費用(cost/aio-cost) | 健康づくり(健康診断・トレーナー・体重計) |
-| スパムアップデート(news/september-2026-spam-update) | 迷惑メールフィルター |
+| スパムアップデート(news/september-2026-spam-update) | 迷惑メールフィルター(スパムアップデート専用) |
 | コアアップデート(news/december-2026-core-update) | ネット通販の「おすすめ順」の決め方の見直し |
 | クロール済み-インデックス未登録(news/crawled-currently-not-indexed-help-update) | リサイクルショップに持ちこんだ品物が店に並ばない |
 | AIの答えのリンクが増える(news/ai-search-more-links-2026-10) | テレビの情報番組の「出典:○○」の字幕 |
@@ -121,6 +121,7 @@ draft: (true にすると公開しない)
 | AI検索の会話で選ばれる方法(news/google-ai-search-conversation) | ご近所の物知りさんに、いい歯医者さんを聞く |
 | robots.txt が読めないとき(news/robots-txt-error-handling-2026-12) | お店の入口の張り紙(robots.txt と同じたとえ)が混んで読めない・道がふさがっている |
 | AIモードの公式サイトのカード(news/ai-mode-site-card-brand-search) | タクシーで「ユニクロまで」と店の名前だけ言う(看板=サイト名・アイコン、入口の案内板=サイトリンク) |
+| 12月スパムアップデート(news/december-2026-spam-update) | 迷惑メールフィルター(スパムアップデートと同じたとえ)。今回はフィルターの更新が一晩で配り終わった |
 
 左右の図で「同じもの」を対応させるときは `=`、「くらべる」ときは `vs` を使う(`pair_fig` の `sep`)。
 
