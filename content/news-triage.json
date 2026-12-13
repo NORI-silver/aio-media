@@ -129,5 +129,17 @@
   "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/": "skipped:2026年の検索の使われ方の振り返り。新しい仕様・機能の発表なし",
   "https://blog.google/products-and-platforms/products/search/year-in-search-2026/": "skipped:Year in Search 2026。話題のまとめ",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "skipped:検索の画像生成モデルの更新。サイト運営者の作業なし",
-  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "skipped:GA4 の Ask Advisor で年間の振り返り。宣伝寄りで新しい仕様の変更なし"
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "skipped:GA4 の Ask Advisor で年間の振り返り。宣伝寄りで新しい仕様の変更なし",
+  "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html": "written:search-quality-rater-guidelines-december-2026",
+  "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html": "merged:/news/search-console-ai-clicks-query-groups/",
+  "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html": "skipped:コアアップデート前の順位のゆれ。Google は未確認。始まったら december-2026-core-update に追記",
+  "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html": "skipped:1社のツールの集計(外部リンク71%→15%)で、計測の問題か仕様変更か不明。公式の発表なし",
+  "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html": "skipped:ChatGPT の Business Hub(会社の登録・確認)。ヘルプでは店舗・エージェントは米国のみで、日本の会社が登録できるか確認できない。日本で使えると確認できたら記事にする",
+  "https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html": "skipped:AIモードの表示のテスト",
+  "https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html": "skipped:Business Hub の期間指定。日本での提供が未確認",
+  "https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html": "skipped:自動入札の学習の説明。次の広告の定期更新(docs/ads-updates.md)で ads/smart-bidding に反映を検討",
+  "https://www.seroundtable.com/chatgpt-ads-updates-42742.html": "skipped:ChatGPT 広告の更新(米国中心)。次の広告の定期更新で確認",
+  "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html": "skipped:Search Console のクリックにボットが混ざる報告。Google の新しい発表なし。search-quality-rater-guidelines-december-2026 で長文の検索語の注意として触れた",
+  "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html": "skipped:AIモードの広告の表示テスト",
+  "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html": "skipped:広告の画像作成ツールの小さな機能追加。次の広告の定期更新で確認"
 }

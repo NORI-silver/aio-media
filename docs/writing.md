@@ -113,6 +113,7 @@ draft: (true にすると公開しない)
 | AIO対策の費用(cost/aio-cost) | 健康づくり(健康診断・トレーナー・体重計) |
 | スパムアップデート(news/september-2026-spam-update) | 迷惑メールフィルター(スパムアップデート専用) |
 | コアアップデート(news/december-2026-core-update) | ネット通販の「おすすめ順」の決め方の見直し |
+| 検索品質評価ガイドライン(news/search-quality-rater-guidelines-december-2026) | お店紹介アプリの覆面調査員の採点マニュアル(日付シールの貼り直し・条件の多い注文) |
 | クロール済み-インデックス未登録(news/crawled-currently-not-indexed-help-update) | リサイクルショップに持ちこんだ品物が店に並ばない |
 | AIの答えのリンクが増える(news/ai-search-more-links-2026-10) | テレビの情報番組の「出典:○○」の字幕 |
 | AIモードのレストラン予約(news/ai-mode-restaurant-booking-japan) | 飲み会のお店探しを手伝ってくれる友だち |
