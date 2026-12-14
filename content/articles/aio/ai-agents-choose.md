@@ -3,7 +3,7 @@ title: AIエージェントに選ばれるには?Instinct・Museなど米国の�
 seo_title: AIエージェントに選ばれるには?Instinct・Museと対策
 description: アメリカでは、人の代わりに予約や買い物までするAIエージェント(Instinct・MetaのMuse・GoogleのAIモード)が広がっています。しくみと日本での状況、お店やサイトが選ばれるために今やる5つを解説します。
 date: 2026-12-03
-updated: 2026-12-04
+updated: 2026-12-15
 summary: アメリカでは、利用者に頼まれて、AIが自分のブラウザでサイトを開き、予約や買い物まで代わりにする「AIエージェント」が広がっています(Instinct、MetaのMuse、GoogleのAIモードなど)。選ばれるには、価格・在庫・空き状況をページに文字で書き、予約や注文の手順を短くし、商品データを公式の仕組みで渡すことが基本です。InstinctとMuseは、2026年12月時点で日本向けの提供は発表されていません。
 ---
 アメリカでは、**AI が人の代わりにサイトを開いて、予約や買い物まですませる「AIエージェント」** が広がっています。たとえば2026年9月に Meta(Facebook・Instagram の会社)が始めた **Muse(ミューズ)** は、AI が自分専用のブラウザでサイトを開き、フォームに入力し、旅行の予約までします。招待制で話題の **Instinct(インスティンクト)** は、メッセージや電話で頼むだけで、AI が代わりに作業します。
@@ -67,6 +67,8 @@ Google も、検索の AIモードの中で手続きまでできるようにし�
 
 - **ホテルの予約**:AIモードで、Booking.com・Expedia・Marriott など10社のホテルを、Google Pay で予約できる。2026年8月27日から **アメリカ・英語で** 開始([Google 公式ブログ、2026年8月27日](https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/))
 - **ユニバーサルカート**:いろいろなお店の商品を1つのカートに入れ、Google Pay で買うか、お店のサイトに移って買える。どちらの場合も **売り手はお店のまま**。アメリカの検索と Gemini アプリで2026年に開始([Google 公式ブログ、2026年5月19日](https://blog.google/products-and-platforms/products/shopping/google-shopping-cart/))。日本語版の発表にも、日本での開始は書かれていません
+
+- **Gemini エージェント**(2026年12月14日追記):Gemini アプリに「Agent」タブが加わり、お店への電話での問い合わせや、値下がりしたときの購入まで代わりにするように。米国・カナダ・オーストラリア・韓国で無料で開始し、日本は未定([Gemini エージェントのニュース](/news/gemini-agent-launch-2026-12/))
 
 日本でも、AIモードで飲食店の予約を手伝う機能は始まっています([AIモードの飲食店予約のニュース](/news/ai-mode-restaurant-booking-japan/))。アメリカで始まったことが、数か月〜1年ほどで日本に来ることは多いので、今のうちに準備しておく価値があります([アメリカのAI検索・AIショッピング事例](/aio/us-ai-search-cases/))。
 

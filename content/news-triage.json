@@ -151,5 +151,6 @@
   "https://www.seroundtable.com/nano-banana-3-google-search-42707.html": "skipped:検索・Lens の画像生成モデルの更新。サイト運営者の作業なし",
   "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html": "skipped:Search Console の指名検索の分類の精度改善。設定・作業なし",
   "https://www.seroundtable.com/google-iterating-search-42719.html": "skipped:Google 担当者の発言の報道。新しい仕様の発表なし",
-  "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html": "skipped:Doodle の話題。実務に関係なし"
+  "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html": "skipped:Doodle の話題。実務に関係なし",
+  "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/": "written:gemini-agent-launch-2026-12(Nori さんの依頼。公式ブログ本文と注記を Claude in Chrome で確認。日本のアカウントで Agent タブがないことを撮影)。aio/ai-agents-choose に追記"
 }
