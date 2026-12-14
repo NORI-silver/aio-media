@@ -123,6 +123,7 @@ draft: (true にすると公開しない)
 | robots.txt が読めないとき(news/robots-txt-error-handling-2026-12) | お店の入口の張り紙(robots.txt と同じたとえ)が混んで読めない・道がふさがっている |
 | AIモードの公式サイトのカード(news/ai-mode-site-card-brand-search) | タクシーで「ユニクロまで」と店の名前だけ言う(看板=サイト名・アイコン、入口の案内板=サイトリンク) |
 | 12月スパムアップデート(news/december-2026-spam-update) | 迷惑メールフィルター(スパムアップデートと同じたとえ)。今回はフィルターの更新が一晩で配り終わった |
+| Search Console API の生成AIの数字(news/search-console-api-generative-ai) | お店のレジの売上と、そのうち電子マネー払いの分を会計ソフトへ自動連携(レシート1枚ずつの中身は渡さない) |
 
 左右の図で「同じもの」を対応させるときは `=`、「くらべる」ときは `vs` を使う(`pair_fig` の `sep`)。
 

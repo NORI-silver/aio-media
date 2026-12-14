@@ -196,7 +196,8 @@
             "breadcrumb"
           ],
           "articles": [
-            "/seo/structured-data/", "/news/ai-mode-site-card-brand-search/"
+            "/seo/structured-data/",
+            "/news/ai-mode-site-card-brand-search/"
           ],
           "links": []
         },
@@ -292,7 +293,8 @@
             "/seo/small-business-seo/",
             "/news/december-2026-core-update/",
             "/news/december-2026-spam-update/",
-            "/news/search-console-ai-clicks-query-groups/"
+            "/news/search-console-ai-clicks-query-groups/",
+            "/news/search-console-api-generative-ai/"
           ],
           "links": [
             [
@@ -347,7 +349,8 @@
             "/aio/ai-overviews-clicks/",
             "/aio/ai-search-share/",
             "/news/search-console-ai-clicks-query-groups/",
-            "/news/google-ai-search-conversation/"
+            "/news/google-ai-search-conversation/",
+            "/news/search-console-api-generative-ai/"
           ],
           "links": []
         },

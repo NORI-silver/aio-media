@@ -141,5 +141,15 @@
   "https://www.seroundtable.com/chatgpt-ads-updates-42742.html": "skipped:ChatGPT 広告の更新(米国中心)。次の広告の定期更新で確認",
   "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html": "skipped:Search Console のクリックにボットが混ざる報告。Google の新しい発表なし。search-quality-rater-guidelines-december-2026 で長文の検索語の注意として触れた",
   "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html": "skipped:AIモードの広告の表示テスト",
-  "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html": "skipped:広告の画像作成ツールの小さな機能追加。次の広告の定期更新で確認"
+  "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html": "skipped:広告の画像作成ツールの小さな機能追加。次の広告の定期更新で確認",
+  "https://www.seroundtable.com/google-sc-ai-api-access-42726.html": "written:search-console-api-generative-ai",
+  "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html": "skipped:Google 社員が個別サイトに送った Search Console のメッセージの紹介。新しい仕様・文書の変更なし(403 の扱いは robots-txt-error-handling-2026-12 で触れた範囲)",
+  "https://www.seroundtable.com/google-ads-to-gemini-42692.html": "skipped:Gemini アプリへの広告の予定の報道。日本での提供時期・公式の詳細が未確認。次の広告の定期更新で確認",
+  "https://www.seroundtable.com/google-reinventing-search-ads-42720.html": "skipped:Google 幹部の発言の報道(検索広告の作り直し)。具体的な仕様変更なし。次の広告の定期更新で確認",
+  "https://www.seroundtable.com/google-search-trends-2026-42723.html": "skipped:2026年の検索トレンドのまとめ。実務の作業なし",
+  "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html": "skipped:Search Central Live のスライドの報道(Discover の大量生成対策)。公式文書なし、2月の Discover コアアップデートの説明と同じ趣旨",
+  "https://www.seroundtable.com/nano-banana-3-google-search-42707.html": "skipped:検索・Lens の画像生成モデルの更新。サイト運営者の作業なし",
+  "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html": "skipped:Search Console の指名検索の分類の精度改善。設定・作業なし",
+  "https://www.seroundtable.com/google-iterating-search-42719.html": "skipped:Google 担当者の発言の報道。新しい仕様の発表なし",
+  "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html": "skipped:Doodle の話題。実務に関係なし"
 }
