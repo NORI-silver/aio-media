@@ -1,5 +1,8 @@
 {
   "https://openai.com/index/introducing-gpt-6-3-astra/": "written:ai/gpt-6-3-astra",
   "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/": "written:ai/youtube-ads-ucp-checkout",
-  "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/": "written:ai/google-pomelli"
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/": "written:ai/google-pomelli",
+  "https://www.anthropic.com/research/project-vend-2": "written:ai/ai-agent-organization",
+  "https://openai.com/index/introducing-workspace-agents-in-chatgpt/": "written:ai/build-ai-agent-employee",
+  "https://news.panasonic.com/jp/press/jn260729-1": "written:ai/run-company-with-ai-agents"
 }
