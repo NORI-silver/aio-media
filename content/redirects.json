@@ -1,0 +1,4 @@
+{
+  "_説明": "記事をまとめたときの転送。古いURL → 新しいURL。build.py が古いURLに転送ページを作る。古い記事の .md は消す。一度入れた行は消さない(外からのリンクと検索の評価を新しいURLに引き継ぐため)。",
+  "/aio/us-ai-search-trends/": "/aio/us-ai-search-cases/"
+}
