@@ -1,9 +1,9 @@
 ---
 title: AIO診断ツール
-seo_title: AIO・LLMO診断ツール(無料)|URLだけでAI検索対策をチェック
-description: URLを入れるだけで、AIO対策・LLMO対策ができているかを無料でチェックするAIOツールです。AIクローラーへの公開設定・構造化データ・見出しなど最大38項目を点数と直し方で示します。登録不要。
+seo_title: AIO対策ツール(無料診断)|URLだけでAIO・LLMO対策をチェック
+description: URLを入れるだけで、AIO対策・LLMO対策ができているかを無料で診断するAIOチェッカーです。AIクローラーへの公開設定・構造化データ・見出しなど最大38項目を点数と直し方で示します。登録不要。
 template: checker
-updated: 2026-12-03
+updated: 2026-12-15
 ---
 ## AIOチェックツールでは何を診断する?
 
