@@ -11,6 +11,8 @@
 - [編集方針](https://aio.shiokonbu.com/editorial-policy/): 情報源・検証・更新のルール
 
 ## AIO・LLMO・GEO対策
+- [AIモードが使えない・表示されない原因と対処|出てこないときの確かめ方](https://aio.shiokonbu.com/aio/ai-mode-not-showing/): GoogleのAIモードが使えない・表示されない・出てこないときの原因と対処を、公式ヘルプと実際の画面で解説。会社のアカウントでも使えるか、AIによる概要が出ないとき、サイト運営者の確認方法も紹介します。
+- [AIによる概要・AIモードを消す方法|オフにできる?ウェブ表示の設定](https://aio.shiokonbu.com/aio/turn-off-ai-overviews/): Googleの「AIによる概要」は設定でオフにできません。かわりに「ウェブ」を選ぶとAIなしの結果になり、Chromeに登録すれば毎回そうなります。AIモードの消し方、サイト運営者が知っておくことも公式ヘルプと実際の画面で解説します。
 - [Bing・Yahoo!のAI検索とは?Google以外のAIO対策](https://aio.shiokonbu.com/aio/bing-ai-search/): Bing・Yahoo!検索・DuckDuckGo・BraveのAI検索のしくみと、どこの検索データを使っているかを実際の画面で解説。Bing Webmaster ToolsやIndexNowなど、サイト運営者がやることもまとめます。
 - [AIO対策とは?やり方6ステップと開設1か月の実測データ](https://aio.shiokonbu.com/aio/what-is-aio/): AIO対策とは、ChatGPTやGoogleのAIの答えで自社のページが紹介されるための工夫です。今日からできるやり方6ステップと、当サイトを開設して1か月で測った表示回数・順位・クリックの実測を図解します。
 - [AIエージェントに選ばれるには?Instinct・Museなど米国の新サービス](https://aio.shiokonbu.com/aio/ai-agents-choose/): アメリカでは、人の代わりに予約や買い物までするAIエージェント(Instinct・MetaのMuse・GoogleのAIモード)が広がっています。しくみと日本での状況、お店やサイトが選ばれるために今やる5つを解説します。

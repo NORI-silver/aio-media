@@ -147,7 +147,8 @@
             "/aio/ai-search-share/",
             "/aio/perplexity/",
             "/aio/ai-agents-choose/",
-            "/news/gemini-agent-launch-2026-12/"
+            "/news/gemini-agent-launch-2026-12/",
+            "/aio/turn-off-ai-overviews/"
           ],
           "links": []
         }
@@ -352,7 +353,8 @@
             "/aio/ai-search-share/",
             "/news/search-console-ai-clicks-query-groups/",
             "/news/google-ai-search-conversation/",
-            "/news/search-console-api-generative-ai/"
+            "/news/search-console-api-generative-ai/",
+            "/aio/ai-mode-not-showing/"
           ],
           "links": []
         },

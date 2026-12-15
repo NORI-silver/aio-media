@@ -2,7 +2,7 @@
 title: AI Overviewsとは?表示されない原因5つと表示させる方法
 description: GoogleのAI Overviews(AIによる概要)は、検索結果の上にAIの答えと出典リンクを出す機能です。表示される条件、自分のページが出ないときに確かめる5つ、出したくないときの方法を図解でやさしく解説します。
 date: 2026-11-09
-updated: 2026-12-04
+updated: 2026-12-15
 summary: AI Overviews(日本語の画面では「AIによる概要」)は、Google 検索の結果の上に、AIが作った答えと、その答えのもとになったページへのリンクを出す機能です。出るために特別なことは必要なく、Google はふつうに検索結果に出せるページなら対象になるとしています。
 ---
 AI Overviews(エーアイ・オーバービュー)は、**Google で検索したとき、いつもの検索結果の上に、AI が作った「答えのまとめ」と、そのもとになったページへのリンクを出す機能** です。日本語の画面では「**AIによる概要**」と表示されます。日本では2024年8月に始まりました。
@@ -108,7 +108,7 @@ Google は、AI Overviews を「ふつうの検索結果に足して役に立つ
 
 Google 検索のプロダクト担当の副社長 Robby Stein さんは、CNN のインタビューで「AI Overviews が表示されても、だれも押したり読んだりしない検索では、出さないように学習していく」という趣旨を話しています([Search Engine Journal の報道](https://www.searchenginejournal.com/google-ai-overviews-show-less-when-users-dont-engage/564694/)、2026年1月8日)。同じ言葉でも、日によって出たり出なかったりするのはこのためです。
 
-見る人の側の理由もあります。検索のあとで「**ウェブ**」のフィルタ(検索窓の下のタブ)を選ぶと、AI Overviews などがない、文字のリンクだけの画面になります。また、AI Overviews が使えるのは Google が決めた国・言語だけです(日本・日本語は対象)。なお、検索する人が AI Overviews を **オフにする設定はありません**([Google 検索ヘルプ「AI による概要」](https://support.google.com/websearch/answer/14901683?hl=ja)、2026年11月11日に確認)。
+見る人の側の理由もあります。検索のあとで「**ウェブ**」のフィルタ(検索窓の下のタブ)を選ぶと、AI Overviews などがない、文字のリンクだけの画面になります。また、AI Overviews が使えるのは Google が決めた国・言語だけです(日本・日本語は対象)。なお、検索する人が AI Overviews を **オフにする設定はありません**([Google 検索ヘルプ「AI による概要」](https://support.google.com/websearch/answer/14901683?hl=ja)、2026年11月11日に確認)。自分の画面で AI モードや AI による概要が出てこないときの確かめ方は「[AIモードが使えない・表示されない原因と対処](/aio/ai-mode-not-showing/)」にまとめました。
 
 ### 2. Google のメモ帳(インデックス)にのっているか
 
@@ -149,7 +149,7 @@ Search Console の「設定」→「検索の生成 AI」で「除外」を選�
 
 設定しても表示が続くときは、Search Console の「URL 検査」で設定が読まれているかを確かめ、Google がもう一度読みに来るのを待ちます。反映には数日から数か月かかることがあります。
 
-## 効果はどうやって確かめる? [中級]
+## AI Overviewsの効果はどう計測する? [中級]
 
 Google の説明では、AI Overviews や AIモードで表示された回数やクリックは、**Search Console(Google の無料の分析ツール)の「検索パフォーマンス」レポートの「ウェブ」に合わせて数えられます**。Search Console の始め方は「[Search Consoleの始め方](/seo/search-console-start/)」で説明しています。
 
@@ -205,4 +205,4 @@ AI Overviews は、1つの質問を小さな問いに分けて検索します。
 
 ### AIによる概要を消す・表示させずに検索するには?
 
-検索したあとで、検索窓の下の「ウェブ」のフィルタを選ぶと、AIによる概要のない、文字のリンクだけの結果になります。AIによる概要そのものをオフにする設定はありません。Google のヘルプは「AI Overviews はナレッジパネルと同じ Google 検索の中心の機能で、オフにはできない」としています([Google 検索ヘルプ「AI Overviews」](https://support.google.com/websearch/answer/14901683?hl=ja)、2026年12月4日に確認)。サイトの運営者が自分のページを使わせたくないときの方法は、上の「AI Overviewsに出したくないときは?」の章を見てください。
+検索したあとで、検索窓の下の「ウェブ」のフィルタを選ぶと、AIによる概要のない、文字のリンクだけの結果になります。AIによる概要そのものをオフにする設定はありません。Google のヘルプは「AI Overviews はナレッジパネルと同じ Google 検索の中心の機能で、オフにはできない」としています([Google 検索ヘルプ「AI Overviews」](https://support.google.com/websearch/answer/14901683?hl=ja)、2026年12月4日に確認)。毎回AIなしの結果にする Chrome の設定は「[AIによる概要・AIモードを消す方法](/aio/turn-off-ai-overviews/)」で、実際の画面つきで説明しています。サイトの運営者が自分のページを使わせたくないときの方法は、上の「AI Overviewsに出したくないときは?」の章を見てください。
