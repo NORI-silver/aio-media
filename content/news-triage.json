@@ -152,5 +152,11 @@
   "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html": "skipped:Search Console の指名検索の分類の精度改善。設定・作業なし",
   "https://www.seroundtable.com/google-iterating-search-42719.html": "skipped:Google 担当者の発言の報道。新しい仕様の発表なし",
   "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html": "skipped:Doodle の話題。実務に関係なし",
-  "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/": "written:gemini-agent-launch-2026-12(Nori さんの依頼。公式ブログ本文と注記を Claude in Chrome で確認。日本のアカウントで Agent タブがないことを撮影)。aio/ai-agents-choose に追記"
+  "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/": "written:gemini-agent-launch-2026-12(Nori さんの依頼。公式ブログ本文と注記を Claude in Chrome で確認。日本のアカウントで Agent タブがないことを撮影)。aio/ai-agents-choose に追記",
+  "https://www.seroundtable.com/google-programmatic-content-42749.html": "written:programmatic-pages-mueller-2026-12(ミューラー氏の LinkedIn の発言は報道で確認、スパムポリシーは公式で確認。運営者の地域ページ414本の Search Console の数字と、登録されなかったページの中身を実測)",
+  "https://www.seroundtable.com/google-ugc-fresh-data-program-updated-42752.html": "skipped:掲示板・Q&Aサイト向けの UGC Fresh Data プログラムの条件の明確化。応募制で、中小企業のサイトにはほぼ関係なし",
+  "https://www.seroundtable.com/google-vs-serpapi-lawsuit-ammend-42756.html": "skipped:Google と SerpApi の裁判の訴状の修正。結論は出ておらず、運営者の作業はなし",
+  "https://www.seroundtable.com/google-ads-manage-call-reporting-updated-42751.html": "skipped:Google 広告の通話レポートのヘルプの更新。次の広告の定期更新で確認",
+  "https://www.seroundtable.com/google-ai-overview-link-parameters-42753.html": "skipped:AI による概要に内部の記号が漏れて見えたという1件の報告。Google の説明なし",
+  "https://www.seroundtable.com/recap-12-14-2026-42754.html": "skipped:日々のまとめ記事(個別の話題は別に判断)"
 }

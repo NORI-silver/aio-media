@@ -79,6 +79,7 @@
 
 ## ニュース・仕様変更
 - [Gemini エージェント開始|お店に電話・買い物まで代行、備えは?](https://aio.shiokonbu.com/news/gemini-agent-launch-2026-12/): Googleが2026年12月14日、Geminiに用事を代行するAIエージェントを追加。お店への電話や値下がり時の購入まで行います。日本はまだ対象外です。何ができるか、お店・会社が今から整える4つを解説します。
+- [ページ量産はどこまでOK?Google発言と地域ページ414本の実測](https://aio.shiokonbu.com/news/programmatic-pages-mueller-2026-12/): Google のミューラー氏が12月、公開データを組み合わせてAIの解説を足すだけのページ量産は「役に立つ」とは言えないと発言。地域ページ414本の実測と、テンプレートのページを点検する手順を解説します。
 - [Search Console APIでAIの数字が取れる|直すページの決め方](https://aio.shiokonbu.com/news/search-console-api-generative-ai/): 2026年12月9日、Search Console の API で AI Overviews・AIモードのクリック数と表示回数が取れるようになりました。取れる数字と取れない数字、当サイトの実測、直すページの決め方を解説します。
 - [Google 品質評価ガイドライン更新|古い記事と日付の扱いが明記](https://aio.shiokonbu.com/news/search-quality-rater-guidelines-december-2026/): Googleが検索品質評価ガイドラインを2026年12月10日に更新。古い記事の評価、日付のごまかし、少し誤解させる中身、条件の多い質問の見方が加わりました。コアアップデート前にやる点検の手順を解説します。
 - [Google 12月スパムアップデート完了|1日で終了、影響の見分け方](https://aio.shiokonbu.com/news/december-2026-spam-update/): Googleの2026年12月スパムアップデートは12月8日に始まり約1日で完了しました。今年5回目です。影響を受けたかを日別のグラフで見分ける手順、コアアップデートと混ぜない方法、今日やることを解説します。
