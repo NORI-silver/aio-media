@@ -296,7 +296,7 @@ LOGO = ('<svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidde
 
 # ナビとカード用の短い名前(site.json の name は長いので)
 SHORT = {"aio": "AIO対策", "seo": "SEO", "glossary": "用語集", "ads": "広告運用", "analytics": "分析・改善",
-         "lp-creative": "LP・クリエイティブ", "cost": "費用・外注", "news": "ニュース"}
+         "lp-creative": "LP・クリエイティブ", "cost": "費用・外注", "news": "ニュース", "ai": "AI"}
 
 
 def short(slug):
@@ -314,7 +314,7 @@ def head(title, desc, path, extra_ld=(), og_type="website", noindex=False, image
     url = BASE + path
     verify = "".join(f'\n<meta name="google-site-verification" content="{esc(v)}">' for v in SITE.get("google_site_verification", []))
     lds = "\n".join(ld({"@context": "https://schema.org", **o}) for o in extra_ld)
-    nav = [(f'/{s}/', short(s)) for s in ("aio", "seo", "glossary", "ads", "news") if s in CATS]
+    nav = [(f'/{s}/', short(s)) for s in ("aio", "ai", "seo", "glossary", "ads", "news") if s in CATS]
     if STEPS:
         nav.append(("/roadmap/", "ロードマップ"))
     nav_html = "".join(f'<a href="{h}"{" aria-current=\"page\"" if path.startswith(h) else ""}>{esc(t)}</a>' for h, t in nav)
@@ -452,7 +452,7 @@ def build_og_images(arts):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import ogimage
     jobs = [(og_path(a).lstrip("/"), a["title"], short(a["cat"]), ogimage.CAT_COLORS.get(a["cat"], "#2457e6"),
-             jp_date(a["date"]) if a["cat"] == "news" else "")
+             jp_date(a["date"]) if a["cat"] in ("news", "ai") else "")
             for a in arts if not a.get("image")]
     jobs += [(f'assets/og/cat-{c["slug"]}.png', f'{c["name"]}|記事一覧', short(c["slug"]),
               ogimage.CAT_COLORS.get(c["slug"], "#2457e6"), "") for c in SITE["categories"]]

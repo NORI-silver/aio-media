@@ -17,6 +17,8 @@
 5. 記事は `content/articles/news/<英語スラッグ>.md`。1日の上限は3本。大きな話を1本しっかり書くほうを優先する。
 6. `python3 tools/build.py . && python3 tools/seo_check.py .` で NG 0(サムネイル `assets/og/news/<スラッグ>.png` も自動でできるので一緒にコミット)。ブランチを切って PR を出し、SEO check が緑ならマージする(AGENTS.md の standing approval)。
 
+**AIタブとの分担(2026-12-15)**:SEO・AIO・広告の仕様変更はこのニュースの担当。それ以外のAI企業・AIサービスの話(新しいモデル、AIエージェント、AIの新サービス、AIの活用方法)は AIタブ(`docs/ai-news.md`)の担当なので、ここでは書かない。`content/ai-topics.json` に載っている URL は、AIタブで扱ったもの。
+
 ## ニュース記事の書き方
 
 `docs/writing.md` のルールをすべて守ったうえで:

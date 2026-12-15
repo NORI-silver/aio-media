@@ -40,6 +40,11 @@
 - [SEOとAIOの違いを図解|Google検索とAI検索が答えを選ぶ仕組み](https://aio.shiokonbu.com/aio/how-search-and-ai-work/): SEOとAIOの違いと共通点を、図書館と司書さんのたとえと9枚の図で解説。Google検索とAI検索がページをえらぶ仕組み、ゴールと測り方のちがい、ページが出てこない理由も紹介します。
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
+## AIニュース・活用
+- [Google Pomelliの使い方|写真から宣伝動画を無料で作るAI](https://aio.shiokonbu.com/ai/google-pomelli/): Google Labsの無料AI「Pomelli」は、会社のサイトから色や雰囲気を読みとり、写真から宣伝の画像や縦長動画を作ります。2026年12月の新機能、日本で使えるか、始め方、カフェ・工務店などの使い方、注意点を解説します。
+- [GPT-6.3 Astraとは?会社の仕事で変わる3つと試し方](https://aio.shiokonbu.com/ai/gpt-6-3-astra/): OpenAIが2026年12月11日に発表したGPT-6.3 Astraを、ド素人にもわかる言葉で解説。録音・動画を直接理解、1つの仕事に何時間も取り組む持続モード、料金据え置きで利用枠3倍。会社で試す手順と注意点もまとめます。
+- [YouTube広告からその場で購入|UCPの新機能と日本の準備](https://aio.shiokonbu.com/ai/youtube-ads-ucp-checkout/): Googleが2026年12月10日、YouTube広告の中でGoogle Payで買える機能(UCPチェックアウト)を米国で一般提供。しくみ、日本の会社が今からできる準備4つ、AIエージェントとの関係を解説します。
+
 ## SEO実務
 - [SNSと検索どっちが大事?海外と日本のデータで比べた答え](https://aio.shiokonbu.com/seo/sns-vs-search/): 「検索よりSNSが大事?」に海外と日本の調査とGoogle・Meta・LINEヤフーなどの決算で答えます。検索は今も最大の入口、広告費はSNSへ、伸びているのは生成AI。中小企業の分け方を図解します。
 - [SEOは時間がかかるって本当?効果が出るまでの期間と理由](https://aio.shiokonbu.com/seo/how-long-seo-takes/): SEOは時間がかかるのは本当?Googleの公式説明と調査データ、当サイトの公開直後の実際の記録で、効果が出るまでの期間の目安、時間がかかる4つの理由、待つあいだにやることを解説します。

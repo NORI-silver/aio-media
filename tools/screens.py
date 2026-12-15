@@ -20,6 +20,12 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
+    "openai-astra-pricing": dict(crop=(200, 320, 590, 600), mask=[],
+        marks=[(205, 375, 580, 445, "有料プランで提供", (372, 330)), (205, 445, 580, 510, "API料金は前と同じ", (380, 515))]),
+    "google-ucp-youtube-ads": dict(crop=(0, 105, 800, 262), mask=[],
+        marks=[(34, 155, 770, 215, "米国で一般提供。スマホとテレビで Google Pay 購入", (300, 222))]),
+    "pomelli-top": dict(crop=(0, 0, 800, 640), mask=[],
+        marks=[(335, 512, 465, 548, "ここから始める(Google のログインが必要)", (230, 575))]),
     "gbp-autocall-purpose": dict(crop=(50, 40, 500, 600), mask=[],
         marks=[(68, 175, 458, 292, "予約の代行", (330, 140)), (68, 336, 458, 484, "価格・在庫の確認", (330, 300)), (80, 488, 458, 562, "Merchant Center にあれば電話しない", (150, 566))]),
     "gbp-autocall-limits": dict(crop=(50, 155, 500, 560), mask=[],

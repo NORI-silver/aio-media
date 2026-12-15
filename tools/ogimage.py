@@ -20,7 +20,7 @@ FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "BIZUDP
 
 # style.css の .c-<カテゴリ> と同じ色
 CAT_COLORS = {"aio": "#7c3aed", "seo": "#2457e6", "glossary": "#0e7490", "ads": "#c2410c",
-              "analytics": "#15803d", "lp-creative": "#be185d", "cost": "#a16207", "news": "#c81e1e"}
+              "analytics": "#15803d", "lp-creative": "#be185d", "cost": "#a16207", "news": "#c81e1e", "ai": "#4338ca"}
 INK = (11, 23, 54)        # --ink
 INK2 = (20, 35, 77)       # --ink2
 CYAN = (165, 243, 252)

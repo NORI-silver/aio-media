@@ -1,6 +1,6 @@
 # 記事の書き方
 
-`content/articles/<カテゴリ>/<スラッグ>.md` を作る。カテゴリは `site.json` の slug(aio / seo / glossary / ads / analytics / lp-creative / cost / news)。
+`content/articles/<カテゴリ>/<スラッグ>.md` を作る。カテゴリは `site.json` の slug(aio / ai / seo / glossary / ads / analytics / lp-creative / cost / news)。
 
 ```markdown
 ---
@@ -128,6 +128,9 @@ draft: (true にすると公開しない)
 | ページの量産・プログラマティックSEO(news/programmatic-pages-mueller-2026-12) | 年賀状(印刷の決まり文句・宛名の差し替え・名簿を増やす・手書きの一言) |
 | AIモードが使えない・表示されない(aio/ai-mode-not-showing) | スマホの新しい機能が自分のスマホにだけ来ない(順番に配られる・OSが古い・アイコンの場所・保護者や会社の管理) |
 | AIによる概要・AIモードを消す(aio/turn-off-ai-overviews) | スーパーの入口の特設コーナー(撤去はできない・通らない通路=ウェブ・いつもの入口=ブラウザの設定・別の売り場=AIモード) |
+| GPT-6.3 Astra(ai/gpt-6-3-astra) | 派遣会社から来る新しいベテランのスタッフ(録音を自分で聞ける・1つの仕事を粘る・時給据え置きで来られる時間3倍・派遣会社が出した実技テスト) |
+| YouTube広告からその場で購入(ai/youtube-ads-ucp-checkout) | テレビショッピング(電話して住所とカード番号→リモコンの購入ボタン、売り手はテレビ局でなくお店) |
+| Google Pomelli(ai/google-pomelli) | 行きつけの美容院の美容師さん(カルテ=ビジネスDNA、見本の写真、提案、帰る前に鏡で確かめる) |
 | AIがお店に電話してくる(aio/ai-phone-calls-to-stores) | 社長の代わりにお店へ電話する秘書(名のる・頼まれたことだけ聞く・メモを渡す・資料にあれば電話しない)。UCP はその秘書が使う「共通の注文票」 |
 
 左右の図で「同じもの」を対応させるときは `=`、「くらべる」ときは `vs` を使う(`pair_fig` の `sep`)。
