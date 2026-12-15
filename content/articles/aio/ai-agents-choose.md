@@ -68,7 +68,7 @@ Google も、検索の AIモードの中で手続きまでできるようにし�
 - **ホテルの予約**:AIモードで、Booking.com・Expedia・Marriott など10社のホテルを、Google Pay で予約できる。2026年8月27日から **アメリカ・英語で** 開始([Google 公式ブログ、2026年8月27日](https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/))
 - **ユニバーサルカート**:いろいろなお店の商品を1つのカートに入れ、Google Pay で買うか、お店のサイトに移って買える。どちらの場合も **売り手はお店のまま**。アメリカの検索と Gemini アプリで2026年に開始([Google 公式ブログ、2026年5月19日](https://blog.google/products-and-platforms/products/shopping/google-shopping-cart/))。日本語版の発表にも、日本での開始は書かれていません
 
-- **Gemini エージェント**(2026年12月14日追記):Gemini アプリに「Agent」タブが加わり、お店への電話での問い合わせや、値下がりしたときの購入まで代わりにするように。米国・カナダ・オーストラリア・韓国で無料で開始し、日本は未定([Gemini エージェントのニュース](/news/gemini-agent-launch-2026-12/))
+- **Gemini エージェント**(2026年12月14日追記):Gemini アプリに「Agent」タブが加わり、お店への電話での問い合わせや、値下がりしたときの購入まで代わりにするように。米国・カナダ・オーストラリア・韓国で無料で開始し、日本は未定([Gemini エージェントのニュース](/news/gemini-agent-launch-2026-12/))。お店に AI から電話が来たときの受け方は「[AIがお店に電話してくる?](/aio/ai-phone-calls-to-stores/)」
 
 日本でも、AIモードで飲食店の予約を手伝う機能は始まっています([AIモードの飲食店予約のニュース](/news/ai-mode-restaurant-booking-japan/))。アメリカで始まったことが、数か月〜1年ほどで日本に来ることは多いので、今のうちに準備しておく価値があります([アメリカのAI検索・AIショッピング事例](/aio/us-ai-search-cases/))。
 
