@@ -27,6 +27,7 @@
 | `worker/` `.github/workflows/deploy-worker.yml` | AIO診断ツール(`/aio-checker/`)のAPI。Cloudflare Workers。main に入ると自動デプロイ。説明は `worker/README.md`。URL は `site.json` の `checker_api`(空のあいだ診断ページは noindex・準備中) |
 | `content/news-sources.json` `tools/news_watch.py` `.github/workflows/news-watch.yml` | 公式発表の自動ウォッチ。3時間ごとに新着を `content/news-watch.json`(自動生成・手で直さない)にためて `/news/` に原文リンクで出す |
 | `content/news-triage.json` `docs/news.md` | 新着をどう扱ったか(記事にした・見送った)の記録と、毎日ニュース記事を書く手順 |
+| `docs/ai-news.md` `content/ai-topics.json` | AIタブ(`/ai/`、カテゴリ `ai`)。大手・ベンチャーのAIニュースと会社でのAI活用を毎日3本書く手順と、扱った話題の記録(2026-12-15 Nori さん)。SEO・AIO・広告の仕様変更はニュース(`news`)の担当 |
 | `docs/ads-updates.md` | 広告運用の記事の定期更新(10日に1回:毎月1日・11日・21日)の手順と記録 |
 | `docs/guides.md` | ガイド記事の手順とテーマの順番。2026-11-14 から新記事は週1〜2本、自分たちで測った・試した結果がある記事だけ(冒頭の★) |
 | `assets/` | CSS・ロゴ・診断ツールの画面(`checker.js`) |

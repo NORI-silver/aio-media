@@ -30,6 +30,13 @@
       ]
     },
     {
+      "slug": "ai",
+      "name": "AIニュース・活用",
+      "desc": "Anthropic・OpenAI・Google・Meta などの主要企業から海外のベンチャーまで、AIの最新ニュースを毎日やさしく解説。新しいAI広告・マーケティングの道具と、会社の仕事でAIを使う具体的な方法もまとめます。",
+      "seo_title": "AIニュース・活用事例|OpenAI・Anthropic・Google・Metaの最新情報",
+      "seo_desc": "OpenAI・Anthropic・Google・Meta などのAIの最新ニュースを毎日、公式発表で確かめてやさしく解説。新しいAI広告の道具や、会社の仕事でAIを使う具体的な方法もまとめています。"
+    },
+    {
       "slug": "seo",
       "name": "SEO実務",
       "desc": "AIOの土台になるSEOの実務。内部リンク、構造化データ、Search Console など。"

@@ -65,7 +65,7 @@ main{min-height:60vh}
 
 /* カテゴリの色 */
 .c-aio{--c:#7c3aed;--cb:#f3edff}.c-seo{--c:#2457e6;--cb:#ebf1ff}.c-glossary{--c:#0e7490;--cb:#e4f7fb}.c-ads{--c:#c2410c;--cb:#fff0e6}
-.c-analytics{--c:#15803d;--cb:#e9f7ee}.c-lp-creative{--c:#be185d;--cb:#fdebf3}.c-cost{--c:#a16207;--cb:#fdf6dd}.c-news{--c:#c81e1e;--cb:#fdecec}
+.c-analytics{--c:#15803d;--cb:#e9f7ee}.c-lp-creative{--c:#be185d;--cb:#fdebf3}.c-cost{--c:#a16207;--cb:#fdf6dd}.c-news{--c:#c81e1e;--cb:#fdecec}.c-ai{--c:#4338ca;--cb:#eef0fd}
 .chip{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.03em;line-height:1;padding:5px 9px;border-radius:999px;color:var(--c,var(--brand));background:var(--cb,var(--soft2));text-decoration:none;white-space:nowrap}
 a.chip:hover{filter:brightness(.97);color:var(--c,var(--brand))}
 
