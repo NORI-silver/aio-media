@@ -11,6 +11,7 @@
 - [編集方針](https://aio.shiokonbu.com/editorial-policy/): 情報源・検証・更新のルール
 
 ## AIO・LLMO・GEO対策
+- [AIがお店に電話してくる?話し方・着電・AIで受ける方法](https://aio.shiokonbu.com/aio/ai-phone-calls-to-stores/): GoogleのAIが利用者の代わりにお店へ電話し、料金や空きを聞く機能が米国で広がっています。実際の話し方、着電は増えるか、AIで受けられるか、断り方、お店が今やることを解説します。
 - [AIモードが使えない・表示されない原因と対処|出てこないときの確かめ方](https://aio.shiokonbu.com/aio/ai-mode-not-showing/): GoogleのAIモードが使えない・表示されない・出てこないときの原因と対処を、公式ヘルプと実際の画面で解説。会社のアカウントでも使えるか、AIによる概要が出ないとき、サイト運営者の確認方法も紹介します。
 - [AIによる概要・AIモードを消す方法|オフにできる?ウェブ表示の設定](https://aio.shiokonbu.com/aio/turn-off-ai-overviews/): Googleの「AIによる概要」は設定でオフにできません。かわりに「ウェブ」を選ぶとAIなしの結果になり、Chromeに登録すれば毎回そうなります。AIモードの消し方、サイト運営者が知っておくことも公式ヘルプと実際の画面で解説します。
 - [Bing・Yahoo!のAI検索とは?Google以外のAIO対策](https://aio.shiokonbu.com/aio/bing-ai-search/): Bing・Yahoo!検索・DuckDuckGo・BraveのAI検索のしくみと、どこの検索データを使っているかを実際の画面で解説。Bing Webmaster ToolsやIndexNowなど、サイト運営者がやることもまとめます。
