@@ -1,9 +1,9 @@
 ---
 title: AIO・LLMO・GEO・AEOの違いとは?呼び方別の意味とやるべき対策
-seo_title: LLMO・GEO・AIOとは?違いと意味を図解|AEOとの関係も
+seo_title: AIO・LLMO・GEO・AEOの違いとは?意味と種類を図解|どれを使う?
 description: AIO・LLMO・GEO・AEOは、どれもAIの答えの中で自社のサイトを紹介してもらうための取り組みです。4つの呼び方の違い、Googleの見解、今日からやる5つの対策を図解でやさしく解説します。
 date: 2026-11-09
-updated: 2026-11-30
+updated: 2026-12-16
 summary: AIO・LLMO・GEO・AEOは、呼び方がちがうだけで、目指すものはほぼ同じです。ChatGPTやGoogleの「AIによる概要」などAIが作る答えの中で、自分のサイトを紹介してもらうための工夫のことです。Googleは「AI検索への工夫も、SEOの一部」としています。
 ---
 AIO・LLMO・GEO・AEO は、どれも **「AI が作る答えの中で、自分のサイトを紹介してもらうための工夫」** のことです。呼び方がちがうだけで、目指すものはほとんど同じです。

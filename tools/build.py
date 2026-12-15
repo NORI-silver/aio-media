@@ -863,6 +863,32 @@ Sitemap: {BASE}/sitemap.xml
     write("/llms-full.txt", "\n".join(full))
 
 
+def build_redirects(arts):
+    """content/redirects.json の古いURL → 新しいURL の転送ページを作る(記事をまとめたとき用)。
+    GitHub Pages はサーバーの301を出せないので、meta refresh(0秒)+ canonical + JS で転送する。
+    Google は0秒の meta refresh を恒久的な転送として扱う。転送ページは sitemap・llms.txt に入れない。"""
+    live = {a["path"] for a in arts}
+    for old, new in load_json("content/redirects.json", {}).items():
+        if old.startswith("_"):
+            continue
+        if old in live:
+            sys.exit(f"content/redirects.json: {old} はまだ記事があります。記事を消してから転送してください")
+        url = BASE + new
+        write(old, f"""<!doctype html>
+<html lang="{SITE['lang']}">
+<head>
+{GENERATED_MARK}
+<meta charset="utf-8">
+<title>移動しました</title>
+<link rel="canonical" href="{esc(url)}">
+<meta http-equiv="refresh" content="0; url={esc(new)}">
+<script>location.replace({json.dumps(new)}+location.hash)</script>
+</head>
+<body><p>このページは <a href="{esc(new)}">{esc(url)}</a> に移動しました。</p></body>
+</html>
+""")
+
+
 def main():
     clean_generated()
     global ARTS
@@ -880,6 +906,7 @@ def main():
         build_page(p)
     build_home(arts)
     build_404()
+    build_redirects(arts)
     build_feeds(arts, pages)
     print(f"記事 {len(arts)} 本、固定ページ {len(pages)} 本を作りました。")
 

@@ -20,6 +20,7 @@
 | `site.json` | サイト名・URL・カテゴリ(柱)・GA4・公開前フラグ(`launched`)・Search Console の確認用メタタグ(`google_site_verification` に content の値を配列で) |
 | `content/articles/<カテゴリ>/<スラッグ>.md` | 記事の元。書き方は `docs/writing.md` |
 | `content/pages/*.md` | 運営者情報・編集方針・プライバシーポリシー |
+| `content/redirects.json` | 記事をまとめたときの転送(古いURL → 新しいURL)。build.py が古いURLに転送ページ(0秒の meta refresh + canonical)を作る。古い記事の .md を消し、行は消さない。スラッグは変えない決まりなので、使うのは記事をまとめるときだけ |
 | `content/roadmap.json` | AIO・SEO強化ロードマップ(`/roadmap/`)の14ステップ。記事の末尾の「このあと何をする?」、トップの案内、診断結果からの「次にやるステップ」もここから作る。`checks` は診断ツールのチェックID。進み具合と診断履歴は `assets/progress.js` がブラウザ内だけに保存 |
 | `tools/build.py` | 元データから全ページ・sitemap.xml・feed.xml・robots.txt・llms.txt・llms-full.txt を作る |
 | `tools/seo_check.py` `.github/workflows/seo-check.yml` | SEO・AIOの自動チェック(PRごと。ビルドし忘れも赤くなる) |

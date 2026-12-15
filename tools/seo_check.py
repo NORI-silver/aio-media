@@ -67,6 +67,14 @@ def main():
     n_pages = n_articles = 0
     for rel in sorted(pages()):
         src = open(os.path.join(ROOT, rel), encoding="utf-8").read()
+        if 'http-equiv="refresh"' in src:
+            # content/redirects.json の転送ページ:転送先があり、canonical が転送先を指していればよい
+            m = re.search(r'rel="canonical" href="([^"]+)"', src)
+            target = m.group(1) if m else ""
+            tpath = target.replace(BASE, "")
+            if not target or not os.path.exists(os.path.join(ROOT, tpath.lstrip("/"), "index.html")):
+                ng.append(f"/{rel}: 転送先のページがない: {target}")
+            continue
         p = Page()
         p.feed(src)
         n_pages += 1

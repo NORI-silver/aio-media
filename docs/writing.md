@@ -84,8 +84,7 @@ draft: (true にすると公開しない)
 | BtoBのAIO(aio/btob-aio) | 展示会で、会場に入る前に案内係に聞く |
 | AIエージェントに選ばれる(aio/ai-agents-choose) | 部屋探しをまかせた不動産屋さん |
 | AIエージェントの共通ルール(aio/ai-agent-protocols・glossary/ucp) | お使いを頼まれた人(差し込み口・連絡・注文票・委任状) |
-| アメリカのAI検索の動き(aio/us-ai-search-trends) | 桜前線 |
-| アメリカのAI検索の事例(aio/us-ai-search-cases) | 入試の形が変わった年に先に受験した先輩 |
+| アメリカのAI検索の動向と事例(aio/us-ai-search-cases。2026-12-16 に us-ai-search-trends をまとめた) | 入試の形が変わった年に先に受験した先輩 |
 | AIO対策の学び方(aio/aio-learning-resources) | 料理(人気のレシピ本と、材料メーカーの使い方) |
 | robots.txt・AIクローラー(aio/ai-crawler-robots-txt・news/shared-ai-training-opt-out) | お店の入口の張り紙 |
 | サイトの3つのファイル(glossary/llms-txt) | お店の張り紙・部屋の一覧表・おすすめ案内板 |
