@@ -42,7 +42,7 @@
 
 ## AIニュース・活用
 - [AIエージェントで組織を作る方法|司令塔と担当の分け方](https://aio.shiokonbu.com/ai/ai-agent-organization/): AIエージェントを何体も組み合わせて「組織」にする方法を、司令塔・担当・チェック役の分け方、共通の指示書と引き継ぎメモ、人が止める関所まで解説。当サイトのAI組織とAnthropicの実験の失敗例つきです。
-- [AnthropicのAIエージェント活用事例|社内と楽天の使い方](https://aio.shiokonbu.com/ai/anthropic-ai-agent-cases/): Claudeの開発元Anthropicは、社内でAIエージェントをどう使っているのか。AIの作業時間が社員の6倍、広告づくり30分→30秒、法務チェック2〜3日→24時間、楽天の事例と、中小企業がまねできる5つのことを解説します。
+- [AnthropicのAIエージェント活用事例|社内の数字と部署別の使い方](https://aio.shiokonbu.com/ai/anthropic-ai-agent-cases/): Claudeの開発元Anthropicは、社内でAIエージェントをどう使っているのか。AIの作業時間が社員の6倍、広告づくり30分→30秒、法務チェック2〜3日→24時間など、部署ごとの使い方と、中小企業がまねできる5つのことを解説します。
 - [AIエージェント(AI社員)の作り方|中小企業の始め方5ステップ](https://aio.shiokonbu.com/ai/build-ai-agent-employee/): AIエージェント(AI社員)の作り方を、任せる仕事の選び方、指示書の書き方、道具と費用、人が止める場所まで5ステップで解説。当サイトで毎日動いているAIのニュース係の実例つきです。
 - [OpenAI Skydiveとは?声でパソコンを操作するAIの使い方](https://aio.shiokonbu.com/ai/openai-skydive/): OpenAIが2026年12月14日に出したSkydiveは、話しかけるとAIが画面を見ながらパソコンを操作する機能です。日本で使えるか、料金と使える時間、会社の仕事での使い方、安全の仕組みと注意点を解説します。
 - [AIエージェントで会社を運営するには?事例と人に残る仕事](https://aio.shiokonbu.com/ai/run-company-with-ai-agents/): AIエージェントで会社を運営できるのか。AIが店長の店やKlarna・パナソニック コネクトなど国内外の事例と失敗、人に残る仕事、中小企業が90日で進める手順を、人1人+AIで運営する当サイトの実例つきで解説します。
