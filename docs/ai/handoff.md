@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-16 / Claude / Nori「AIが電話してくるの記事に」→ 新記事 aio/ai-phone-calls-to-stores(Googleの自動通話の話し方・着電・AI受付・断り方・Gemini エージェントとUCPのちがい。GBPヘルプと米国の公式ブログの画面4枚) / 下のPR / 日本で自動通話かGeminiエージェントの電話が始まったら、日本語の名のり方と画面を撮って更新
 - 2026-12-15 / Claude / Nori「SEO強化(既存記事・新規記事・タイトル説明文)」→ 新記事 aio/ai-mode-not-showing(「AIモード 使えない」月9,900・「出てこない/表示されない」各880、Workspace でも AI モードは使える=管理者ヘルプ)と aio/turn-off-ai-overviews(「AIによる概要 消す」月320・「AIモード オフ」260、ウェブ=udm=14 の Chrome 登録)。seo_title:診断ページ(AIO対策ツール)・計測ツール(LLMOツール)・費用(LLMO対策)。ai-overviews の計測の見出し、AIモードの記事から新記事へリンク / 下のPR / 2027-01-05ごろ gsc_query site=aio で「aiモード 使えない」「aiによる概要 消す」「aio対策 ツール」「aio対策 費用」の順位を見る
 - 2026-12-15 / Claude / 毎日のニュース:news/programmatic-pages-mueller-2026-12(12/14報道のミューラー氏「公開データを増やしAIの解説を足すだけの量産は役に立たない」。スパムポリシーで裏づけ。pet.shiokonbu.com の地域ページ414本を実測=3か月で84%が表示・107ページにクリック、クロール済み未登録は366本中1本。対照として WordPress のタグ・カテゴリ15件が未登録。名前隠しテスト・時期ごとの点検手順)。画面3枚を Claude in Chrome で撮影(gsc-crawled-not-indexed-list・gsc-performance-hinan・pet-hinan-city-rule) / 下のPR / 2026年3月ごろに地域ページの数字を取り直して追記。12月コアアップデートはまだ始まっていない(12/15時点)
 - 2026-12-15 / Claude / 磨き直し(定期作業):aio/btob-aio のタイトルに LLMO・AEO、当サイトの4週間の検索語の実測、「AEO・LLMOはAIOとちがう?」「BtoBに合うツールや外注先は?」の質問を追加 / 下のPR / 12月下旬に btob aeo・btobのllmo対策のクリックを見る
