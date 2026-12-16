@@ -2,7 +2,7 @@
 title: AI学習を一括で断るrobots.txt共通ルール|Google・Bing対応へ
 description: Google・Microsoft(Bing)・OpenAIが、robots.txtの「__usage_ai-training」でAI学習の可否を一括で伝える共通ルールへの対応を発表。書き方、各社の時期、AI検索への影響を解説します。
 date: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-16
 summary: 2026年10月30日、Google・Microsoft・OpenAIが、robots.txt に `User-Agent: __usage_ai-training` と書くだけで「AIの学習に使わないで」を各社にまとめて伝えられる共通ルールへの対応を発表しました。Google は2027年前半の対応予定で、検索や AI Overviews への掲載には影響しません。
 ---
 > **ひとことで言うと**:あなたのサイトを「お店」、robots.txt を「入口の張り紙」だと思ってください。これまでは「A社さん、うちの商品を教材に使わないで」「B社さんも…」と、AI会社ごとに張り紙を書く必要がありました。これからは「どのAI会社も、教材(AIの学習)には使わないで」という**共通の張り紙1枚**で済むようになります。お客さんがお店に入って見て回ること(検索結果やAI検索に載ること)は、今までどおり自由です。始まるのは2027年からです。
@@ -125,7 +125,20 @@ Microsoft は同じ日に、学習(AI Training)とは別に **AI Grounding(Copil
 | 2027年3月1日 | NoArchive / NoCache が学習・グラウンディングの意思表示として扱われなくなる。新しい設定はこの日までに |
 | 2027年9月30日 | 一時的なグラウンディング設定の期限 |
 
-**今 `noarchive` や `nocache` で Bing の AI 利用を止めているサイトは、2027年3月1日までに書き換えが必要** です。AIOに取り組むサイトは、ふつうはグラウンディングを止める必要はありません(止めると Copilot などで引用されにくくなります)。
+**今 `noarchive` や `nocache` で Bing の AI 利用を止めているサイトは、2027年3月1日までに書き換えが必要** です。
+
+### 続報(2026年12月16日):一時的な設定の受付が始まった
+
+予定どおり2026年12月15日に、Bing Webmaster Tools(Bing 版の Search Console)で **「Temporary AI preferences(一時的な AI の設定)」** の受付が始まりました。Microsoft の Krishna Madhavan 氏が LinkedIn で知らせたものです([Search Engine Roundtable、2026年12月15日](https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html) の報道で確認。Bing Blog への掲載は12月16日時点で見つかりませんでした)。
+
+- **対象**:2026年12月15日の時点で、Bing が NoArchive / NoCache を見つけていたサイトだけです。使っていないサイトには関係ありません。
+- **場所**:Bing Webmaster Tools で確認済みのサイトを選び、「Configuration(設定)」→「Temporary AI preferences」。管理者か読み書きの権限が必要です。
+- **選べる値**:Allow・DisallowExtended・Disallow の3つ(上のグラウンディングの値と同じ)。**決めるのはグラウンディングだけ** で、学習(AI Training)は対象外です。
+- **一度決めたら固定**:「Lock preference」で確定します。24時間以内に1回だけ変えられ、変えるとそれで確定します。何もしなくても24時間で固定されます。
+- **NoArchive / NoCache はまだ消さない**:2027年3月1日までは残しておくように、とされています。一方で、NoArchive / NoCache を残すだけでは、今のグラウンディングの制限は引き継がれないとも書かれています。
+- **期限**:一時的な設定は2027年9月30日まで。それより前でも、クロールでページ単位の新しい設定(meta タグなど)が見つかれば、そちらに切りかわります。
+
+**あなたがやること**:まず自分のサイトに `noarchive` や `nocache` があるかを確かめます(ページのソースで `noarchive` を検索、または HTTP ヘッダーの `X-Robots-Tag` を見る)。なければ何もしなくて大丈夫です。あって、しかも Copilot などで引用されたいなら、一時的な設定は Allow を選び、2027年3月1日までにページの `noarchive` を外す予定を立ててください。AIOに取り組むサイトは、ふつうはグラウンディングを止める必要はありません(止めると Copilot などで引用されにくくなります)。
 
 ### 一次資料の読みどころ
 
@@ -159,6 +172,7 @@ Microsoft は同じ日に、学習(AI Training)とは別に **AI Grounding(Copil
 - [ ] 今ある個別の指定(GPTBot・Google-Extended など)は、各社が対応するまで消さずに残した
 - [ ] 書きかえたあと、もう一度 robots.txt を開いて、書いたとおりになっているか確かめた
 - [ ] Bing を使うなら、Bing Webmaster Tools の AI の設定も確かめる日を決めた
+- [ ] `noarchive` / `nocache` を使っているなら、Bing Webmaster Tools の「Temporary AI preferences」を決めた(2026年12月15日から受付)
 
 やってはいけないのは、**学習を断るつもりで、検索用のボットまで止めてしまうこと** です。AI 検索で紹介される入口もなくなります。
 
