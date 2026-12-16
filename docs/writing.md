@@ -136,6 +136,8 @@ draft: (true にすると公開しない)
 | OpenAI Skydive(ai/openai-skydive) | となりの席のパソコンにくわしい先輩(声をかける・マウスを借りて操作・画面を指でさす・マウスをつかむと手を離す・送る前に「これでいい?」) |
 | Anthropic のAIエージェント活用事例(ai/anthropic-ai-agent-cases) | 家電メーカーの社員が自分の家で新製品を先に使う(気づきを開発に戻す・使い方をカタログにのせる) |
 | AIがお店に電話してくる(aio/ai-phone-calls-to-stores) | 社長の代わりにお店へ電話する秘書(名のる・頼まれたことだけ聞く・メモを渡す・資料にあれば電話しない)。UCP はその秘書が使う「共通の注文票」 |
+| Google Workspace の Gemini エージェント・minis(ai/google-workspace-gemini-agent) | 会社に来たインターン生(何でも手伝う・自分専属・部署の名札と机つき、渡した書類だけ見る、社外に出す前に上司の確認) |
+| Claude のスマホのウィジェット(ai/claude-widgets-business) | 駅の電光掲示板(見たいことだけ大きく出す・数分おきに書きかわる・表示を決める駅員さん=Claude・運行情報の回線=つないだアプリ) |
 
 左右の図で「同じもの」を対応させるときは `=`、「くらべる」ときは `vs` を使う(`pair_fig` の `sep`)。
 

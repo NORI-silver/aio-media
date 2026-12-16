@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-16 / Claude / AIタブ毎日の回(2本):ai/google-workspace-gemini-agent(12/9 Workspace の Gemini エージェントと minis、日本の50名以下向け割引 〜2027/3/31、ベータの制限)と ai/claude-widgets-business(12/14 Claude のホーム画面ウィジェット、Pro以上、日本語ヘルプあり)。画面4枚はクラウドの Playwright で claude.com・support.claude.com・cloud.google.com を撮影(workspace.google.com・kling.ai はこの環境から開けない、Claude in Chrome は未接続)。②枠の Kling 4.5 Preview は画面が撮れず料金も不明で見送り / 下のPR / Workspace の日本語対応・既存契約者への配布が発表されたら追記。Claude ウィジェットを実機で試せたら画面を追記
 - 2026-12-16 / Claude / Nori「既存記事を見直してSEO対策して、マージもあり」→ aio/us-ai-search-trends を aio/us-ai-search-cases にまとめた(内容が重なり、どちらも表示ほぼ0)。転送の仕組み content/redirects.json を新設(build.py・seo_check.py)。seo_title:違いの記事を「AIO・LLMO・GEO・AEOの違い」に戻す(「llmoとは」は60日で表示0、違い系の語は表示あり)、一次情報(ライティング)、広告クリエイティブ(Meta広告 クリエイティブ) / 下のPR / 1月上旬に gsc_query site=aio で us-ai-search-cases と上の3本を確認。/cost/ カテゴリと cost/aio-cost の食い合いは様子見
 - 2026-12-16 / Claude / Nori「楽天がよくわからないけど入ってる。タイトルからも本文からも消して」→ ai/anthropic-ai-agent-cases から楽天の章・FAQ・出典・図の行を削除(Anthropic 社内の話だけに) / 下のPR / 社外の会社の事例をこの記事に戻さない
 - 2026-12-16 / Claude / Nori「スカイダイブとかアンソロピックのAI Agentの活用事例とかも記事にして」→ ai/openai-skydive(OpenAI 12/14、Mac・Pro/Business Premium、日本も対象)と ai/anthropic-ai-agent-cases(社内の数字・マーケ・法務・調べもの・楽天・Managed Agents)。画面4枚 / 下のPR / Skydive の Windows 版・ほかのプランへの拡大、日本語の声の対応が発表されたら更新

@@ -7,5 +7,11 @@
   "https://news.panasonic.com/jp/press/jn260729-1": "written:ai/run-company-with-ai-agents",
   "https://openai.com/index/meet-skydive/": "written:ai/openai-skydive",
   "https://www.anthropic.com/research/employment-at-anthropic": "written:ai/anthropic-ai-agent-cases",
-  "https://claude.com/blog/how-anthropic-uses-claude-marketing": "written:ai/anthropic-ai-agent-cases"
+  "https://claude.com/blog/how-anthropic-uses-claude-marketing": "written:ai/anthropic-ai-agent-cases",
+  "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace": "written:ai/google-workspace-gemini-agent",
+  "https://workspace.google.com/blog/ja/ai-and-machine-learning/gemini-agent-comes-standard-with-google-workspace": "written:ai/google-workspace-gemini-agent",
+  "https://claude.com/resources/articles/make-widgets": "written:ai/claude-widgets-business",
+  "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access": "skipped:公式ページがこの環境から開けず画面を撮れない・プランと料金が発表にない(12/16)。撮れる日に書くなら候補",
+  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "skipped:安全対策の報告で、会社の人がやることにつながらない",
+  "https://openai.com/index/preserving-human-understanding/": "skipped:方針の文章で、仕事での使い方の話ではない"
 }
