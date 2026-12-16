@@ -111,13 +111,57 @@ OpenAI は、会社で使われたAIの出力(AIが書いた文字の量)のう�
 - **つまずいた形**:AIだけで店や会社を丸ごと回そうとした実験は、2026年12月時点で黒字の公開例がありません([AIエージェントで会社を運営するには?](/ai/run-company-with-ai-agents/))。
 - **新しい困りごと**:AIの仕事が増えて、確かめる「人の目」が足りなくなりました。AIにわたす権限やIDが、情報漏えいの新しい入口にもなっています([情報漏えいとAIの悪用](/news/data-breach-ai-2026/))。
 
-## 2027年はどうなる? [中級]
+## 2026年の予想は当たった?2027年以降はどうなる? [中級]
 
-{{figure:ai-2027-forecast|図6 2027年のAIの予想。上は決まっている予定、下は当サイトの予想}}
+### 2026年に向けた予想は、当たった?
+
+AIの会社のトップは、毎年のように「いつ何が起きるか」を話しています。2025年以前に出た、2026年までについての予想を、2026年12月16日時点の事実とくらべました。運転支援で言えば、「来年には手放し運転」と言った人の予定表を、1年たって見返す作業です。判定は当サイトの見方で、根拠を右の列に書いています。
+
+| 人 | 言った日 | いつまでに | 何が起こる | 2026年12月の実際 | 判定 |
+|---|---|---|---|---|---|
+| イーロン・マスク(xAI・Tesla) | 2024年4月 | 2025年末ごろ | どの1人の人間より賢いAI | 本人が2026年1月に、同じ予想を「2026年末」に言いなおした | 外れ(先送り) |
+| イーロン・マスク | 2026年1月22日 | 2026年末 | どの人間より賢いAI | 試験の点では人を上回るモデルが多いが、AIだけで店を黒字で回せた例はない。ハサビス氏は「AGIは2030年ごろ」 | 判定が分かれる(期限まであと2週間) |
+| サム・アルトマン(OpenAI) | 2025年10月28日 | 2026年9月 | 研究のインターン並みのAI | OpenAI が2026年9月6日に「達成した」と発表 | 当たり(会社の自己申告) |
+| サム・アルトマン | 2025年6月 | 2026年 | 新しい発見ができるAI | 上のインターンの発表はあるが、AIだけで大きな発見をしたという第三者の確認はない | 途中 |
+| ダリオ・アモデイ(Anthropic) | 2024年10月 | 早ければ2026年 | 「強力なAI」(多くの分野でノーベル賞級の頭脳) | 本人が2026年1月に「早ければこの1〜2年」と言いなおした | 先送り |
+| ダリオ・アモデイ | 2025年3月 | 3〜6か月後 | コードの90%をAIが書く | 2026年3月、米国の著名なブロガーが「書かれる行数ならおそらく90%以上」と評価。測り方で答えが変わる | おおむね当たり(時期は遅れ) |
+| マーク・ザッカーバーグ(Meta) | 2025年1月 | 2025年中 | 中堅エンジニア並みのAI | Meta から「達成した」という発表は見つからなかった | 確かめられず |
+| ジェンスン・フアン(NVIDIA) | 2024年3月1日 | 約5年後(2029年ごろ) | どんな人間の試験にも受かるAI | 本人が2026年3月に「AGIはもう達成したと思う」と発言(10億ドルの事業を作れるか、という話の中で) | 途中(本人は前倒しを主張) |
+
+出典:マスク氏 [Fortune(2024年4月9日)](https://fortune.com/2024/04/09/elon-musk-ai-smarter-than-humans-by-next-year/)・[世界経済フォーラム(2026年1月24日)](https://www.weforum.org/stories/2026/01/elon-musk-technology-abundant-future-davos-2026)、アルトマン氏 [TechCrunch(2025年10月28日)](https://techcrunch.com/2025/10/28/sam-altman-says-openai-will-have-a-legitimate-ai-researcher-by-2028/)・[OpenAI(2026年9月6日)](https://openai.com/index/research-acceleration-view-inside-openai/)・[本人のブログ「The Gentle Singularity」](https://blog.samaltman.com/the-gentle-singularity)、アモデイ氏 [TechCrunch(2024年10月11日)](https://techcrunch.com/2024/10/11/anthropic-ceo-goes-full-techno-optimist-in-15000-word-paean-to-ai)・[Fortune(2026年1月27日)](https://fortune.com/2026/01/27/country-of-geniuses-anthropic-dario-amodei-50-million-nobel-prize-winners/)・[Daring Fireball(2026年3月13日)](https://daringfireball.net/linked/2026/03/13/amodei-ai-code-claim-chowder)、ザッカーバーグ氏 [Entrepreneur(2025年1月20日)](https://www.entrepreneur.com/business-news/meta-developing-ai-engineers-to-write-code-instead-of-humans/485806)、フアン氏 [Mezha(2024年3月5日、Reuters の報道を引用)](https://mezha.ua/en/2024/03/05/nvidia-ceo-believes-that-ai-will-be-able-to-pass-human-tests-in-five-years/)・[Fortune(2026年3月30日)](https://fortune.com/2026/03/30/agi-definition-jensen-huang-lex-fridman-deepmind-turing-text-cognitive-taxonomy/)。いずれも2026年12月16日に確認。
+
+まとめると、**「いつまでに人より賢くなる」という大きな予想は、たいてい先送りになりました。** 一方で、**「コードを書く」「研究の下働きをする」のような、仕事を決めた予想は、少し遅れても当たりに近づいて** います。2026年に職場で起きたこと(AIエージェントが決まった仕事を任される)も、この「仕事を決めた予想」の延長です。会社が計画を立てるときは、大きな予想の年号ではなく、**すでに出た道具で、どの仕事が任せられるか** を基準にするのが安全です。
+
+### 2027年より先について、トップは何と言っている?
+
+{{figure:ai-leader-predictions|図6 AIのトップの人たちの予想を年ごとに。数年後に答え合わせをするための一覧}}
+
+あとで答え合わせができるように、**だれが・いつ・何年に・何が起こると言ったか** を一覧にしました。言った人の会社の立場(AIや半導体を売る会社のトップ)も考えて読んでください。
+
+| 人 | 言った日 | 何年に | 何が起こる | 出典 |
+|---|---|---|---|---|
+| サム・アルトマン | 2025年6月 | 2027年 | 現実の世界で作業をするロボットが出てくる「かもしれない」 | [The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity) |
+| サム・アルトマン | 2026年12月(AWS re:Invent) | 2027年末 | AIにできると思われていることが「まったく変わる」 | [YourStory(2026年12月2日)](https://yourstory.com/2026/12/sam-altman-says-what-ai-can-do-will-totally-change-by-the-end-of-2027) |
+| イーロン・マスク | 2026年1月22日 | 2026年末〜2027年 | 人型ロボット Optimus が、2026年末に簡単な工場の作業を、その後12か月で複雑な作業を | [Euronews(2026年1月22日)](https://www.euronews.com/2026/01/22/elon-musk-predicts-robot-majority-future-in-first-davos-appearance) |
+| ダリオ・アモデイ | 2026年1月26日 | 2027〜2028年 | 「強力なAI」が早ければこの1〜2年で | [Fortune(2026年1月27日)](https://fortune.com/2026/01/27/country-of-geniuses-anthropic-dario-amodei-50-million-nobel-prize-winners/) |
+| OpenAI(アルトマン) | 2025年10月28日・2026年9月6日 | 2028年3月 | 自分で研究を進める「自動のAI研究者」 | [OpenAI(2026年9月6日)](https://openai.com/index/research-acceleration-view-inside-openai/) |
+| ジェンスン・フアン | 2024年3月1日 | 2029年ごろ | どんな人間の試験にも受かるAI | [Mezha(Reuters の報道を引用)](https://mezha.ua/en/2024/03/05/nvidia-ceo-believes-that-ai-will-be-able-to-pass-human-tests-in-five-years/) |
+| デミス・ハサビス(Google DeepMind) | 2026年5月 | 2030年ごろ(早ければ2029年) | AGI(人と同じように何でもこなせるAI) | [Axios(2026年5月26日)](https://www.axios.com/2026/05/26/deepmind-ceo-demis-hassabis) |
+| ダリオ・アモデイ | 2025年5月 | 2026〜2030年 | 入門レベルの事務職の半分がなくなり、米国の失業率が10〜20%に | [Axios(2025年5月28日)](https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic) |
+| サンダー・ピチャイ(Google) | 2025年6月 | 2030年より少しあと | AGI | [TechNews(2025年6月11日)](https://technews.tw/2025/06/11/sundar-pichai-agi-2030/) |
+| イーロン・マスク | 2026年1月22日 | 2030〜2031年ごろ | 人類全体を合わせたより賢いAI | [世界経済フォーラム](https://www.weforum.org/stories/2026/01/elon-musk-technology-abundant-future-davos-2026) |
+| イーロン・マスク | 2026年1月22日 | 時期は言わず | ロボットの数が人より多くなる | [Euronews](https://www.euronews.com/2026/01/22/elon-musk-predicts-robot-majority-future-in-first-davos-appearance) |
+| 孫正義(ソフトバンクグループ) | 2026年7月14日 | 2040年 | AIが世界のGDPの約20%に。人型ロボット約10億台、AIエージェント約100兆が動く | [ソフトバンク(2026年7月16日)](https://www.softbank.jp/business/content/blog/202607/sbw2026-softbank-son-main-keynote) |
+
+いずれも2026年12月16日に確認。発言の日付は、報道や発表の日付です。「AGI」「人より賢い」の意味は人によってちがうので、答え合わせのときは **その人が何を基準にしたか** もいっしょに見てください。当サイトは、この表を毎年12月の総括で見なおします。
+
+### 2027年の、決まっている予定と当サイトの予想は?
+
+{{figure:ai-2027-forecast|図7 2027年のAIの予想。上は決まっている予定、下は当サイトの予想}}
 
 予想は、**決まっている予定** と、**当サイトの予想** を分けて書きます。予想は、2026年の流れと各社の発表から当サイトが考えたもので、確かな情報ではありません。
 
-### 決まっている予定は?
+#### 決まっている予定
 
 | 時期 | 予定 | 対象 |
 |---|---|---|
@@ -129,7 +173,7 @@ OpenAI は、会社で使われたAIの出力(AIが書いた文字の量)のう�
 
 EU の日付は [EU AI Act Service Desk の実施スケジュール](https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline)、日本の基本計画は [内閣府(2026年2月6日)](https://www.cao.go.jp/press/new_wave/20260206.html) で確認しました(どちらも2026年12月16日に確認)。EU のお客さんがいない会社は、EU の AI法を今すぐ気にする必要は少ないですが、EU 向けにAIで作った画像や文章を出す会社は、2026年8月から始まった「AIで作ったことを示す」ルールを確かめてください。
 
-### 当サイトの予想は?
+#### 当サイトの予想
 
 1. **会社のAIはエージェントが主役になる(可能性は高め)**:OpenAI は「2027年はエージェントの会社の年になる」と書いています。これはAIを売る会社の予想ですが、2026年の数字(3%→76%)と、Google・Microsoft・Anthropic も会社向けのエージェントを出したことから、流れは確かだと考えます。
 2. **新モデルは2〜3か月ごとに出る(可能性は高め)**:2026年は、各社がほぼ毎月新しいモデルを出しました。道具の名前を追いかけるより、「この仕事はこう頼む」という **仕事の型(指示書)** をためた会社が、モデルが変わっても得をします。
@@ -138,7 +182,7 @@ EU の日付は [EU AI Act Service Desk の実施スケジュール](https://ai-
 
 ## 2027年に向けて、会社は何をする? [中級]
 
-{{figure:ai-2027-todo|図7 2027年に向けて会社がやること}}
+{{figure:ai-2027-todo|図8 2027年に向けて会社がやること}}
 
 ### 1月にやること
 
@@ -202,6 +246,10 @@ EU の日付は [EU AI Act Service Desk の実施スケジュール](https://ai-
 ### 日本の会社は、2027年に何から始めればいいですか?
 
 1月に、使っているAIと費用を書き出し、毎週くり返す仕事を1つだけAIに任せてみてください。そのとき、社外に送る・お金を払う・消す前は人が確かめる、という決まりを先に作ります。
+
+### イーロン・マスクは、AIについて何と予想していますか?
+
+2026年1月22日の世界経済フォーラム(ダボス会議)で、「2026年末までに、どの人間より賢いAIができるかもしれない」「5年ほどで人類全体より賢くなる」と話しました。2024年4月には同じことを「2025年末ごろ」と言っていたので、1年先送りしています。ほかのトップの予想とあわせて、この記事の「[2026年の予想は当たった?](#2026年の予想は当たった-2027年以降はどうなる)」に一覧にしています。
 
 ### どのAIを選べばいいですか?
 
