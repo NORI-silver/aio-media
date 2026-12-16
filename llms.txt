@@ -40,6 +40,7 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [2026年のAI総括|2025年との違いと2027年の予想・会社の準備](https://aio.shiokonbu.com/ai/ai-2026-review/): 2026年のAIを総括。Claude Cowork・GPT-6・Gemini 4などの主な出来事を時系列で、2025年以前との違い、日本の利用率58.8%、会社で増えたAIエージェント、2027年の予定と予想、今やることをまとめます。
 - [AIエージェントで組織を作る方法|司令塔と担当の分け方](https://aio.shiokonbu.com/ai/ai-agent-organization/): AIエージェントを何体も組み合わせて「組織」にする方法を、司令塔・担当・チェック役の分け方、共通の指示書と引き継ぎメモ、人が止める関所まで解説。当サイトのAI組織とAnthropicの実験の失敗例つきです。
 - [AnthropicのAIエージェント活用事例|社内の数字と部署別の使い方](https://aio.shiokonbu.com/ai/anthropic-ai-agent-cases/): Claudeの開発元Anthropicは、社内でAIエージェントをどう使っているのか。AIの作業時間が社員の6倍、広告づくり30分→30秒、法務チェック2〜3日→24時間など、部署ごとの使い方と、中小企業がまねできる5つのことを解説します。
 - [AIエージェント(AI社員)の作り方|中小企業の始め方5ステップ](https://aio.shiokonbu.com/ai/build-ai-agent-employee/): AIエージェント(AI社員)の作り方を、任せる仕事の選び方、指示書の書き方、道具と費用、人が止める場所まで5ステップで解説。当サイトで毎日動いているAIのニュース係の実例つきです。
@@ -93,6 +94,7 @@
 
 ## ニュース・仕様変更
 - [商品画像は500×500以上に|Merchant Center 1月31日から不承認](https://aio.shiokonbu.com/news/merchant-center-image-500px-2027/): Google Merchant Center は2027年1月31日から、500×500ピクセル未満の商品画像を不承認にします。対象の見つけ方、画像の自動改善の設定、差し替えの手順と期限までの予定を解説します。
+- [2026年のSEO・AIO総括|2025年との違いと2027年の予想](https://aio.shiokonbu.com/news/seo-aio-2026-review/): 2026年のSEO・AIOを総括。Googleの順位の更新9件、AIモードの予約・購入、Search ConsoleのAIの数字、ChatGPTの広告を2025年以前とくらべ、2027年の予定と予想、今やることをまとめます。
 - [Gemini エージェント開始|お店に電話・買い物まで代行、備えは?](https://aio.shiokonbu.com/news/gemini-agent-launch-2026-12/): Googleが2026年12月14日、Geminiに用事を代行するAIエージェントを追加。お店への電話や値下がり時の購入まで行います。日本はまだ対象外です。何ができるか、お店・会社が今から整える4つを解説します。
 - [ページ量産はどこまでOK?Google発言と地域ページ414本の実測](https://aio.shiokonbu.com/news/programmatic-pages-mueller-2026-12/): Google のミューラー氏が12月、公開データを組み合わせてAIの解説を足すだけのページ量産は「役に立つ」とは言えないと発言。地域ページ414本の実測と、テンプレートのページを点検する手順を解説します。
 - [Search Console APIでAIの数字が取れる|直すページの決め方](https://aio.shiokonbu.com/news/search-console-api-generative-ai/): 2026年12月9日、Search Console の API で AI Overviews・AIモードのクリック数と表示回数が取れるようになりました。取れる数字と取れない数字、当サイトの実測、直すページの決め方を解説します。
