@@ -138,6 +138,7 @@ draft: (true にすると公開しない)
 | AIがお店に電話してくる(aio/ai-phone-calls-to-stores) | 社長の代わりにお店へ電話する秘書(名のる・頼まれたことだけ聞く・メモを渡す・資料にあれば電話しない)。UCP はその秘書が使う「共通の注文票」 |
 | Google Workspace の Gemini エージェント・minis(ai/google-workspace-gemini-agent) | 会社に来たインターン生(何でも手伝う・自分専属・部署の名札と机つき、渡した書類だけ見る、社外に出す前に上司の確認) |
 | Claude のスマホのウィジェット(ai/claude-widgets-business) | 駅の電光掲示板(見たいことだけ大きく出す・数分おきに書きかわる・表示を決める駅員さん=Claude・運行情報の回線=つないだアプリ) |
+| Merchant Center の商品画像 500×500(news/merchant-center-image-500px-2027) | 証明写真の規定サイズ(申請書の写真=商品画像・窓口=Google・規定が変わる案内=警告・撮り直し=差し替え。本物の窓口とちがい Google は一部を自分で補正する) |
 
 左右の図で「同じもの」を対応させるときは `=`、「くらべる」ときは `vs` を使う(`pair_fig` の `sep`)。
 

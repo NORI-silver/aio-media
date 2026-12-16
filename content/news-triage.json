@@ -158,5 +158,19 @@
   "https://www.seroundtable.com/google-vs-serpapi-lawsuit-ammend-42756.html": "skipped:Google と SerpApi の裁判の訴状の修正。結論は出ておらず、運営者の作業はなし",
   "https://www.seroundtable.com/google-ads-manage-call-reporting-updated-42751.html": "skipped:Google 広告の通話レポートのヘルプの更新。次の広告の定期更新で確認",
   "https://www.seroundtable.com/google-ai-overview-link-parameters-42753.html": "skipped:AI による概要に内部の記号が漏れて見えたという1件の報告。Google の説明なし",
-  "https://www.seroundtable.com/recap-12-14-2026-42754.html": "skipped:日々のまとめ記事(個別の話題は別に判断)"
+  "https://www.seroundtable.com/recap-12-14-2026-42754.html": "skipped:日々のまとめ記事(個別の話題は別に判断)",
+  "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html": "written:merchant-center-image-500px-2027(500×500の期限 2027-01-31 と自動改善の設定・場所は Merchant Center ヘルプ4本で確認。1/14 に自動改善がオンになるメールは報道で確認。当サイトはショップがないので、チェック用プログラムをテスト画像で実行した画面を入れた)",
+  "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html": "merged:news/shared-ai-training-opt-out(12/15 受付開始・場所・ロックの仕組み・グラウンディングだけが対象。LinkedIn の発表を報道で確認)",
+  "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html": "skipped:AI Max のキャンペーンの絞り込みなど管理画面の小さな改善。公式の発表ページなし。次の広告の定期更新(1/1)で ads/ai-max に反映を検討",
+  "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html": "skipped:Search プロフィールの分析機能。SNSのフォロワー1万人以上のクリエイター・媒体向けで、中小企業のサイトにはほぼ関係なし",
+  "https://www.seroundtable.com/search-usage-report-42757.html": "skipped:Similarweb の検索利用の集計。運営者の作業につながらない",
+  "https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html": "skipped:Merchant Center の接続のヘルプの書きかえ。仕様の変更なし",
+  "https://www.seroundtable.com/bing-sponsored-ads-images-above-below-right-42747.html": "skipped:Bing 広告の画像の位置のテスト。日本の運用への影響が小さい",
+  "https://www.seroundtable.com/google-updates-several-publisher-center-docs-42759.html": "skipped:Publisher Center(ニュース媒体向け)のヘルプの更新",
+  "https://www.seroundtable.com/microsoft-advertising-copilot-ads-broken-out-42755.html": "skipped:Microsoft 広告の Copilot 広告の数字を分けて見たいかのアンケート。仕様の変更なし",
+  "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html": "skipped:Google 広告の医療・ヘルスケアのポリシーの2027年の更新予告。中身が出たら広告の定期更新で確認",
+  "https://www.seroundtable.com/google-job-search-spam-42762.html": "skipped:求人検索のスパムの話題。中小企業のサイトの作業なし",
+  "https://searchengineland.com/google-analytics-introduces-multi-source-event-deduplication-504254": "skipped:GA4 の購入イベントの重複をトランザクションIDでまとめる機能。サーバー連携とタグの両方で購入を送っているサイト向け。次の候補(analytics/conversion-tracking に追記を検討)",
+  "https://searchengineland.com/google-ai-mode-now-displays-urls-on-sponsored-ads-504276": "skipped:AIモードの広告に URL が出るようになったという画面の報告。Google の確認なし、日本で未確認",
+  "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/": "skipped:AIエージェントの道具を見つける仕様 ARD・AI Catalog(/.well-known/ard.json)。企業の開発者向けで検索・AIモードとの関係は書かれていない。AIタブ向けの話題"
 }

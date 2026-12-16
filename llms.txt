@@ -92,6 +92,7 @@
 - [広告予算の決め方|Google広告・Meta広告の費用と逆算方法](https://aio.shiokonbu.com/cost/ad-budget/): Google広告・Meta広告の予算の決め方を、許容CPAから逆算する方法で解説。課金のしくみ、日予算が多めに使われるルール、学習に必要な件数から見た最低ライン、代理店手数料の考え方まで、計算例つきで紹介します。
 
 ## ニュース・仕様変更
+- [商品画像は500×500以上に|Merchant Center 1月31日から不承認](https://aio.shiokonbu.com/news/merchant-center-image-500px-2027/): Google Merchant Center は2027年1月31日から、500×500ピクセル未満の商品画像を不承認にします。対象の見つけ方、画像の自動改善の設定、差し替えの手順と期限までの予定を解説します。
 - [Gemini エージェント開始|お店に電話・買い物まで代行、備えは?](https://aio.shiokonbu.com/news/gemini-agent-launch-2026-12/): Googleが2026年12月14日、Geminiに用事を代行するAIエージェントを追加。お店への電話や値下がり時の購入まで行います。日本はまだ対象外です。何ができるか、お店・会社が今から整える4つを解説します。
 - [ページ量産はどこまでOK?Google発言と地域ページ414本の実測](https://aio.shiokonbu.com/news/programmatic-pages-mueller-2026-12/): Google のミューラー氏が12月、公開データを組み合わせてAIの解説を足すだけのページ量産は「役に立つ」とは言えないと発言。地域ページ414本の実測と、テンプレートのページを点検する手順を解説します。
 - [Search Console APIでAIの数字が取れる|直すページの決め方](https://aio.shiokonbu.com/news/search-console-api-generative-ai/): 2026年12月9日、Search Console の API で AI Overviews・AIモードのクリック数と表示回数が取れるようになりました。取れる数字と取れない数字、当サイトの実測、直すページの決め方を解説します。

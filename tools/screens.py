@@ -20,6 +20,8 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
+    "mc-image-size-check": dict(crop=(0, 0, 796, 156), mask=[],
+        marks=[(12, 40, 405, 84, "500未満は差し替え", (580, 48)), (12, 86, 425, 112, "ぎりぎり合格", (580, 90))]),
     "gemini-agent-workspace-ja": dict(crop=(0, 20, 800, 1000), mask=[],
         marks=[(12, 150, 300, 200, "2026年12月10日(日本語の抄訳)", (320, 155)), (36, 805, 790, 998, "minis と Workspace への搭載", (300, 330))]),
     "gemini-minis-ja": dict(crop=(0, 0, 800, 714), mask=[],
