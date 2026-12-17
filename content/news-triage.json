@@ -172,5 +172,13 @@
   "https://www.seroundtable.com/google-job-search-spam-42762.html": "skipped:求人検索のスパムの話題。中小企業のサイトの作業なし",
   "https://searchengineland.com/google-analytics-introduces-multi-source-event-deduplication-504254": "skipped:GA4 の購入イベントの重複をトランザクションIDでまとめる機能。サーバー連携とタグの両方で購入を送っているサイト向け。次の候補(analytics/conversion-tracking に追記を検討)",
   "https://searchengineland.com/google-ai-mode-now-displays-urls-on-sponsored-ads-504276": "skipped:AIモードの広告に URL が出るようになったという画面の報告。Google の確認なし、日本で未確認",
-  "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/": "skipped:AIエージェントの道具を見つける仕様 ARD・AI Catalog(/.well-known/ard.json)。企業の開発者向けで検索・AIモードとの関係は書かれていない。AIタブ向けの話題"
+  "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/": "skipped:AIエージェントの道具を見つける仕様 ARD・AI Catalog(/.well-known/ard.json)。企業の開発者向けで検索・AIモードとの関係は書かれていない。AIタブ向けの話題",
+  "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp": "written:january-2027-core-update",
+  "https://www.seroundtable.com/google-december-2026-core-update-42666.html": "merged:news/december-2026-core-update(12月2日開始の後からの発表)",
+  "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/": "skipped:ポッドキャストの紹介(新しい仕様・機能なし)",
+  "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html": "skipped:GA4 で Search Console の生成AIレポートが見られるようになったという報道。今日は1月コアの予告を優先。次の候補(news/search-console-api-generative-ai か analytics 記事に追記を検討)",
+  "https://www.seroundtable.com/google-search-login-30-results-42783.html": "skipped:31件目以降の検索結果にログインが必要になり順位計測ツールに影響という報道。ふつうの読者の作業はなし。計測ツールの記事への追記候補",
+  "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html": "skipped:AIモード・AIによる概要の広告がブラジル・メキシコへ拡大。日本は対象外",
+  "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html": "skipped:RSA の見出しにコールアウト・サイト名・URL が使われることがあるという報道。広告運用の10日ごとの更新で検討",
+  "https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html": "skipped:Merchant Center の AI 短縮タイトル。ネットショップ向けの小さな機能。広告運用の更新で検討"
 }
