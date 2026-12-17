@@ -79,6 +79,7 @@ draft: (true にすると公開しない)
 | LLMO対策(aio/llmo-checklist) | ガイドブックの取材を受ける準備 |
 | アクセス4種類(aio/ai-vs-human-access) | お店に来る人(お客さん・ガイドブックの取材・お使い・紹介) |
 | AIO・LLMO・GEO・AEO(aio/aio-llmo-geo-aeo-difference) | 今川焼き・大判焼きの呼び名ちがい |
+| AEOとは(aio/what-is-aeo) | 家族が国語辞典を引いて答えの1文を読み上げてくれる(見出し語=質問の見出し・意味の1文=冒頭の答え・用例=具体例・辞書の名前=出典) |
 | 冒頭で答える(aio/answer-first-writing) | 道案内 |
 | JavaScriptの表示(aio/javascript-ai-crawlers) | できあがったお弁当と、材料+作り方メモ |
 | BtoBのAIO(aio/btob-aio) | 展示会で、会場に入る前に案内係に聞く |
