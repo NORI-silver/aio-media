@@ -26,5 +26,7 @@
   "https://claude.com/changelog/voice-conversations-in-claude-code": "skipped:Claude Code(開発者向け)の音声ベータ。中小企業の会社の人の仕事に直結しない",
   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/": "skipped:音楽生成モデル。同じ日に Google 2本になるため見送り。会社のBGM・動画広告の活用で書くなら候補",
   "https://openai.com/index/model-disproves-discrete-geometry-conjecture/": "written:ai/new-technology-new-companies",
-  "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/": "written:ai/new-technology-new-companies"
+  "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/": "written:ai/new-technology-new-companies",
+  "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/": "written:ai/personal-data-leak-countermeasures",
+  "https://holdings.panasonic/jp/information/topics/20261023.html": "written:ai/personal-data-leak-countermeasures"
 }
