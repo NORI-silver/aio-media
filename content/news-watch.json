@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-17T12:57:07Z",
+ "checked": "2026-12-17T19:43:37Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -10,7 +10,7 @@
   "google-search-status": {
    "ok": true,
    "feed": "https://status.search.google.com/en/feed.atom",
-   "items": 3
+   "items": 1
   },
   "google-blog-search": {
    "ok": true,
@@ -49,6 +49,15 @@
   }
  },
  "items": [
+  {
+   "source": "google-blog-search",
+   "source_name": "Google 公式ブログ(検索)",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "published": "2026-12-17T17:00:00Z",
+   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "first_seen": "2026-12-17T19:43:37Z"
+  },
   {
    "source": "google-search-status",
    "source_name": "Google 検索ステータス ダッシュボード",
@@ -938,15 +947,6 @@
    "url": "https://blog.google/products/ads-commerce/ai-max-testing-planning-tools/",
    "published": "2026-08-20T13:00:00Z",
    "summary": "Use new AI Max tools — like A/B tests and performance planners for budget and bidding changes — to maximize your Search campaigns.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "google-blog-search",
-   "source_name": "Google 公式ブログ(検索)",
-   "title": "5 new ways to level up your learning with Search",
-   "url": "https://blog.google/products-and-platforms/products/search/back-to-school-study-tools/",
-   "published": "2026-08-19T19:00:00Z",
-   "summary": "Here’s how you can use Google Search tools to study for classes and standardized tests.",
    "first_seen": "2026-11-09T09:45:34Z"
   }
  ]
