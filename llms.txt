@@ -11,7 +11,7 @@
 - [編集方針](https://aio.shiokonbu.com/editorial-policy/): 情報源・検証・更新のルール
 
 ## AIO・LLMO・GEO対策
-- [AEOとは?意味とSEO・AIOとの違い、今日からのやり方](https://aio.shiokonbu.com/aio/what-is-aeo/): AEO(回答エンジン最適化)とは、検索やAIが質問にその場で答えるとき、答えの元として自社のページが使われるようにする工夫です。SEO・AIOとの違い、Googleの見解、今日からできる5ステップを図解します。
+- [AEOとは?意味とSEOとの違い、今日からのやり方](https://aio.shiokonbu.com/aio/what-is-aeo/): AEO(回答エンジン最適化)とは、検索やAIが質問にその場で答えるとき、答えの元として自社のページが使われるようにする工夫です。SEOとの違い、Googleの見解、今日からできる5ステップを図解します。
 - [AIがお店に電話してくる?話し方・着電・AIで受ける方法](https://aio.shiokonbu.com/aio/ai-phone-calls-to-stores/): GoogleのAIが利用者の代わりにお店へ電話し、料金や空きを聞く機能が米国で広がっています。実際の話し方、着電は増えるか、AIで受けられるか、断り方、お店が今やることを解説します。
 - [AIモードが使えない・表示されない原因と対処|出てこないときの確かめ方](https://aio.shiokonbu.com/aio/ai-mode-not-showing/): GoogleのAIモードが使えない・表示されない・出てこないときの原因と対処を、公式ヘルプと実際の画面で解説。会社のアカウントでも使えるか、AIによる概要が出ないとき、サイト運営者の確認方法も紹介します。
 - [AIによる概要・AIモードを消す方法|オフにできる?ウェブ表示の設定](https://aio.shiokonbu.com/aio/turn-off-ai-overviews/): Googleの「AIによる概要」は設定でオフにできません。かわりに「ウェブ」を選ぶとAIなしの結果になり、Chromeに登録すれば毎回そうなります。AIモードの消し方、サイト運営者が知っておくことも公式ヘルプと実際の画面で解説します。
