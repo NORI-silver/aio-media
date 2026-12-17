@@ -16,5 +16,13 @@
   "https://openai.com/index/preserving-human-understanding/": "skipped:方針の文章で、仕事での使い方の話ではない",
   "https://openai.com/index/enterprise-ai-in-2027/": "written:ai/ai-2026-review",
   "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/html/nd111110.html": "written:ai/ai-2026-review",
-  "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf": "written:ai/ai-unemployment-basic-income"
+  "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf": "written:ai/ai-unemployment-basic-income",
+  "https://gemini.google/release-notes/#2026-12-15-computer-use-free": "written:ai/gemini-mac-computer-use-free",
+  "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/": "written:ai/gemini-mac-computer-use-free",
+  "https://canva.com/newsroom/news/cora-ai-creative-partner/": "written:ai/canva-cora",
+  "https://www.anthropic.com/research/economic-index-december-2026-report": "written:ai/ai-productivity-anthropic-economic-index",
+  "https://emergent.sh/news/emergent-launches-google-ads-ai-agent-small": "skipped:Emergent のGoogle広告エージェント(12/3)。Emergent で作ったサイトの客だけが対象で料金・対象国が未定。外部の会社に広がったら(2027年1〜3月の予定)候補",
+  "https://www.anthropic.com/institute/scaling-agents": "skipped:Anthropic 社内の4.3万エージェントの話は ai/anthropic-ai-agent-cases と重なる。同じ日に Anthropic 2本になるため見送り",
+  "https://claude.com/changelog/voice-conversations-in-claude-code": "skipped:Claude Code(開発者向け)の音声ベータ。中小企業の会社の人の仕事に直結しない",
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/": "skipped:音楽生成モデル。同じ日に Google 2本になるため見送り。会社のBGM・動画広告の活用で書くなら候補"
 }

@@ -40,7 +40,10 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [AIで仕事は速くなった?Anthropic経済レポートと自社での測り方](https://aio.shiokonbu.com/ai/ai-productivity-anthropic-economic-index/): Anthropicが2026年12月15日に出した経済レポートを解説。AIで米国の生産性は年0.3〜1ポイント上がった推計、営業の人もAIを表計算などに使う実態、会社が効果を測る手順をまとめます。
 - [AIで仕事はなくなる?失業とベーシックインカムの予測と答え合わせ](https://aio.shiokonbu.com/ai/ai-unemployment-basic-income/): AIで仕事はなくなるのか。アモデイ・アルトマン・マスク・ヒントン・ゲイツ・IMFなどの予測を「いつ・何が起こるか」で一覧にし、期限が来た予測の的中率、日米の失業率、ベーシックインカムの実験結果、今やることをまとめます。
+- [Canvaの新AI「Cora」とは?販促物をまとめて作る使い方と注意点](https://aio.shiokonbu.com/ai/canva-cora/): Canvaが2026年12月8日に発表したAI「Cora」を解説。頼むと計画・調べもの・制作・見直しまで進め、名刺やチラシ、SNS投稿をまとめて作ります。日本語対応、無料で使えるか、お店の販促での頼み方、注意点をまとめます。
+- [Gemini for Macのパソコン操作が無料に|日本で使う条件と仕事の例](https://aio.shiokonbu.com/ai/gemini-mac-computer-use-free/): Googleが2026年12月15日、Mac版Geminiの「コンピュータの使用」を無料にし、日本も対象に。英語・個人アカウントだけ等の条件、Windows版の新機能、会社で試す仕事の選び方と注意点を解説します。
 - [2026年のAI総括|2025年との違いと2027年の予想・会社の準備](https://aio.shiokonbu.com/ai/ai-2026-review/): 2026年のAIを総括。Claude Cowork・GPT-6・Gemini 4などの主な出来事を時系列で、2025年以前との違い、日本の利用率58.8%、会社で増えたAIエージェント、2027年の予定と予想、今やることをまとめます。
 - [AIエージェントで組織を作る方法|司令塔と担当の分け方](https://aio.shiokonbu.com/ai/ai-agent-organization/): AIエージェントを何体も組み合わせて「組織」にする方法を、司令塔・担当・チェック役の分け方、共通の指示書と引き継ぎメモ、人が止める関所まで解説。当サイトのAI組織とAnthropicの実験の失敗例つきです。
 - [AnthropicのAIエージェント活用事例|社内の数字と部署別の使い方](https://aio.shiokonbu.com/ai/anthropic-ai-agent-cases/): Claudeの開発元Anthropicは、社内でAIエージェントをどう使っているのか。AIの作業時間が社員の6倍、広告づくり30分→30秒、法務チェック2〜3日→24時間など、部署ごとの使い方と、中小企業がまねできる5つのことを解説します。
