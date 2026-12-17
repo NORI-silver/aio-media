@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-16T17:09:40Z",
+ "checked": "2026-12-17T00:00:24Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -10,7 +10,7 @@
   "google-search-status": {
    "ok": true,
    "feed": "https://status.search.google.com/en/feed.atom",
-   "items": 2
+   "items": 3
   },
   "google-blog-search": {
    "ok": true,
@@ -49,6 +49,24 @@
   }
  },
  "items": [
+  {
+   "source": "google-search-status",
+   "source_name": "Google 検索ステータス ダッシュボード",
+   "title": "UPDATE: January 2027 core update",
+   "url": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp",
+   "published": "2026-12-16T22:51:06Z",
+   "summary": "Incident began at 2026-12-16 10:00 (all times are US/Pacific ). Preannounced the January 2027 core update, which focuses on improving how our systems evaluate content, including freshness, especially when people ask longer, more complex questions. This core update applies to all…",
+   "first_seen": "2026-12-17T00:00:24Z"
+  },
+  {
+   "source": "google-ads",
+   "source_name": "Google 公式ブログ(広告・コマース)",
+   "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+   "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+   "published": "2026-12-16T20:00:00Z",
+   "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+   "first_seen": "2026-12-17T00:00:24Z"
+  },
   {
    "source": "google-blog-search",
    "source_name": "Google 公式ブログ(検索)",
@@ -929,15 +947,6 @@
    "url": "https://blog.google/products-and-platforms/products/search/back-to-school-study-tools/",
    "published": "2026-08-19T19:00:00Z",
    "summary": "Here’s how you can use Google Search tools to study for classes and standardized tests.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "openai-news",
-   "source_name": "OpenAI News",
-   "title": "ChatGPT Ads expands across Europe",
-   "url": "https://openai.com/index/chatgpt-ads-expands-across-europe",
-   "published": "2026-08-18T22:00:00Z",
-   "summary": "ChatGPT Ads is expanding to 31 European markets. Learn how advertisers can reach people as they explore, compare options, and make decisions.",
    "first_seen": "2026-11-09T09:45:34Z"
   }
  ]
