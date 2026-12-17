@@ -70,7 +70,7 @@
 
 ## 用語集
 - [UCPとは?GoogleのAIで買い物できる仕組みと日本のお店への影響](https://aio.shiokonbu.com/glossary/ucp/): UCP(Universal Commerce Protocol)は、GoogleのAIモードやGeminiの中で商品を買えるようにする共通ルールです。しくみ、参加条件、日本で使えるか、MCP・ACPとの違いを解説します。
-- [llms.txtとは?書き方の例とGoogleの見解、置くべきかを解説](https://aio.shiokonbu.com/glossary/llms-txt/): llms.txtは、サイトの概要と主なページをまとめてAIに伝える「案内板」のようなファイルです。robots.txtとのちがい、書き方の例、Googleの見解、置くべきサイトを図解でやさしく解説します。
+- [llms.txtとは?書き方の例とGoogleの見解、置くべきかを解説](https://aio.shiokonbu.com/glossary/llms-txt/): llms.txtは、サイトの概要と主なページをまとめてAIに伝える「案内板」のようなファイルです。そのまま使えるひな形と置き方の手順、robots.txtとのちがい、Googleの見解、置くべきサイトを図解します。
 - [MCPとは?AIとツールをつなぐ仕組みをSEO・AIOの実例で図解](https://aio.shiokonbu.com/glossary/mcp/): MCPは、AIとほかの道具やデータをつなぐ「みんなで決めた共通のつなぎ方」です。USB-Cのたとえと7枚の図で、しくみ、Search ConsoleをAIから使う実例、安全な使い方をやさしく解説します。
 
 ## 広告運用
