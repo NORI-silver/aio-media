@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-18T00:30:57Z",
+ "checked": "2026-12-18T17:41:39Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -10,7 +10,7 @@
   "google-search-status": {
    "ok": true,
    "feed": "https://status.search.google.com/en/feed.atom",
-   "items": 1
+   "items": 2
   },
   "google-blog-search": {
    "ok": true,
@@ -40,7 +40,7 @@
   "openai-news": {
    "ok": true,
    "feed": "https://openai.com/news/rss.xml",
-   "items": 13
+   "items": 14
   },
   "ietf-aipref": {
    "ok": true,
@@ -49,6 +49,15 @@
   }
  },
  "items": [
+  {
+   "source": "openai-news",
+   "source_name": "OpenAI News",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "first_seen": "2026-12-18T17:41:39Z"
+  },
   {
    "source": "google-blog-search",
    "source_name": "Google 公式ブログ(検索)",
@@ -929,24 +938,6 @@
    "url": "https://blog.google/products-and-platforms/products/search/home-decor-tips/",
    "published": "2026-08-25T16:00:00Z",
    "summary": "Learn how to use Google Search tools to find home decor inspiration, shop for furniture, and tackle DIY projects.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "google-blog-search",
-   "source_name": "Google 公式ブログ(検索)",
-   "title": "Personalize the content you see on Search, Discover, and News",
-   "url": "https://blog.google/products-and-platforms/products/search/personalize-search-discover-news/",
-   "published": "2026-08-20T16:00:00Z",
-   "summary": "New personalization features across Search, Discover, and Google News give you even more control.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "google-ads",
-   "source_name": "Google 公式ブログ(広告・コマース)",
-   "title": "Make AI Max work for your business with new testing and planning tools.",
-   "url": "https://blog.google/products/ads-commerce/ai-max-testing-planning-tools/",
-   "published": "2026-08-20T13:00:00Z",
-   "summary": "Use new AI Max tools — like A/B tests and performance planners for budget and bidding changes — to maximize your Search campaigns.",
    "first_seen": "2026-11-09T09:45:34Z"
   }
  ]
