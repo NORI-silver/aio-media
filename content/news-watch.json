@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-18T17:41:39Z",
+ "checked": "2026-12-19T11:58:04Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -10,7 +10,7 @@
   "google-search-status": {
    "ok": true,
    "feed": "https://status.search.google.com/en/feed.atom",
-   "items": 2
+   "items": 1
   },
   "google-blog-search": {
    "ok": true,
