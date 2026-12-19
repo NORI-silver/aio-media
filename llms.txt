@@ -100,6 +100,7 @@
 
 ## ニュース・仕様変更
 - [AIによる概要、自社1位の比較記事の引用が37%→2%に|対策](https://aio.shiokonbu.com/news/ai-overviews-self-promotional-lists-2026-12/): アメリカのソフト選びの64検索で、AIによる概要が自社を1位にした比較記事をほぼ引用しなくなり、製品ページへのリンクが45%に増えました。製品ページの直し方と比較記事の作り直し方を手順で解説します。
+- [Googleビジネスプロフィール 新規は最長1か月|閉業してもすぐ消えない](https://aio.shiokonbu.com/news/google-business-profile-new-closed-timing/): Googleはビジネスプロフィールのヘルプに、新しいお店が安定して検索に出るまで最長30日、閉業・削除してもすぐには消えないと書き足しました。開業・休業・移転・閉業のときに押す場所と時期を解説します。
 - [Google 2027年1月コアアップデート予告|鮮度の評価と今やること](https://aio.shiokonbu.com/news/january-2027-core-update/): Googleが2027年1月のコアアップデートを予告。中心は情報の鮮度の評価です。12月の分は12月2日に始まっていたことも後から発表されました。鮮度が大事なページの見分け方と、日付の点検、くらべ方を手順で解説します。
 - [商品画像は500×500以上に|Merchant Center 1月31日から不承認](https://aio.shiokonbu.com/news/merchant-center-image-500px-2027/): Google Merchant Center は2027年1月31日から、500×500ピクセル未満の商品画像を不承認にします。対象の見つけ方、画像の自動改善の設定、差し替えの手順と期限までの予定を解説します。
 - [2026年のSEO・AIO総括|2025年との違いと2027年の予想](https://aio.shiokonbu.com/news/seo-aio-2026-review/): 2026年のSEO・AIOを総括。Googleの順位の更新9件、AIモードの予約・購入、Search ConsoleのAIの数字、ChatGPTの広告を2025年以前とくらべ、2027年の予定と予想、今やることをまとめます。
