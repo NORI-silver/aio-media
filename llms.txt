@@ -40,6 +40,8 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [ChatGPTのライブビデオと画面共有とは?見せながら聞く使い方と注意点](https://aio.shiokonbu.com/ai/chatgpt-live-video-screen-share/): OpenAIが2026年12月18日に出したGPT-Live-1.2で、ChatGPTの音声にカメラと画面共有が戻りました。対象プラン、日本で使えるか、会社での使い方、映してはいけないもの、OpenAIが書く弱点をまとめます。
+- [Claudeのquick writeとは?どのアプリにも声で書ける新機能と使い方](https://aio.shiokonbu.com/ai/claude-quick-write/): Anthropicが2026年12月17日に出したClaudeの「quick write」を解説。メールやチャットに声でそのまま書けます。日本語で使えるか、対象プラン、設定の手順、会社での注意、お店で使えるライブ翻訳までまとめます。
 - [AIで仕事は速くなった?Anthropic経済レポートと自社での測り方](https://aio.shiokonbu.com/ai/ai-productivity-anthropic-economic-index/): Anthropicが2026年12月15日に出した経済レポートを解説。AIで米国の生産性は年0.3〜1ポイント上がった推計、営業の人もAIを表計算などに使う実態、会社が効果を測る手順をまとめます。
 - [AIで仕事はなくなる?失業とベーシックインカムの予測と答え合わせ](https://aio.shiokonbu.com/ai/ai-unemployment-basic-income/): AIで仕事はなくなるのか。アモデイ・アルトマン・マスク・ヒントン・ゲイツ・IMFなどの予測を「いつ・何が起こるか」で一覧にし、期限が来た予測の的中率、日米の失業率、ベーシックインカムの実験結果、今やることをまとめます。
 - [Canvaの新AI「Cora」とは?販促物をまとめて作る使い方と注意点](https://aio.shiokonbu.com/ai/canva-cora/): Canvaが2026年12月8日に発表したAI「Cora」を解説。頼むと計画・調べもの・制作・見直しまで進め、名刺やチラシ、SNS投稿をまとめて作ります。日本語対応、無料で使えるか、お店の販促での頼み方、注意点をまとめます。
