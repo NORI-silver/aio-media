@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-19 / Claude / 毎日のニュース(12/18の回が途中で切れていた分):news/ai-overviews-self-promotional-lists-2026-12(Lily Ray 氏の米国64検索の集計=自社1位の比較記事 37%→2%・製品ページ 12%→45%、Patel 氏の返信。Google の生成AI向けガイド(12/2更新)と「質の高いレビュー」で裏づけ。当サイトの AI に話しかけるような「おすすめはありますか?」の検索語、自社ツールの載せ方の点検)。news/december-2026-core-update に完了(12/18、16日間)の続報と当サイトの最中の数字。画面は既存の3枚(g-aio-overview・g-aio-sources・gsc-ai-report)を使用:Claude in Chrome が未接続で、クラウドのブラウザは google.com などに出られず新しく撮れず / 下のPR / 12月28日ごろ、完了後の1週間(12/19〜25)の数字を december-2026-core-update の表に追記。日本の「○○ おすすめ」で同じ変化があるか、画面が撮れる日に10の質問で確かめて追記
 - 2026-12-19 / Claude / 磨き直し(定期作業):aio/perplexity の検索結果のタイトルと冒頭に「Perplexity AI」(検索語 perplexity ai とは 8.7位・クリック0) / 下のPR / 1月にクリックを見る
 - 2026-12-17 / Claude / AIタブに「個人情報流出の対策(個人と会社が今日やること)」を追加。図7枚・画面5枚(個人情報保護委員会の期限・Have I Been Pwned・ピザハットのお知らせ・Google パスキー)。news/data-breach-ai-2026 に12月の追記と相互リンク / PR(このPR) / 安全管理措置のガイドライン改正の施行日が決まったら会社向けの章を更新
 - 2026-12-17 / Claude / Nori「新しい技術から会社が生まれるタイムラグと条件、AIでは?」→ ai/new-technology-new-companies(電気36年・ウェブ1〜5年・App Store 2〜5年・S3 1年、生成AIは4年目。5つの条件=安さ・使う人・まわりの仕組み・ルール・前はできなかったこと、Kodak と Netflix、トランジスタ・CRISPR の発見からの年数、AIの条件の今、AIが中核の会社の3つの形、OpenAI のエルデシュ問題(2026/5/20)・AlphaEvolve・rentosertib。当サイトの39日で105件・89本を一次情報に)。画面3枚(Apple 2008・AWS S3 2006・OpenAI)はクラウドブラウザで撮影。ai-2026-review と ai-unemployment-basic-income から相互リンク / 下のPR / 毎年12月に表を見なおす。Isomorphic Labs の治験開始・AIが支払う仕組みの日本開始が出たら追記

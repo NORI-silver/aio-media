@@ -99,6 +99,7 @@
 - [広告予算の決め方|Google広告・Meta広告の費用と逆算方法](https://aio.shiokonbu.com/cost/ad-budget/): Google広告・Meta広告の予算の決め方を、許容CPAから逆算する方法で解説。課金のしくみ、日予算が多めに使われるルール、学習に必要な件数から見た最低ライン、代理店手数料の考え方まで、計算例つきで紹介します。
 
 ## ニュース・仕様変更
+- [AIによる概要、自社1位の比較記事の引用が37%→2%に|対策](https://aio.shiokonbu.com/news/ai-overviews-self-promotional-lists-2026-12/): アメリカのソフト選びの64検索で、AIによる概要が自社を1位にした比較記事をほぼ引用しなくなり、製品ページへのリンクが45%に増えました。製品ページの直し方と比較記事の作り直し方を手順で解説します。
 - [Google 2027年1月コアアップデート予告|鮮度の評価と今やること](https://aio.shiokonbu.com/news/january-2027-core-update/): Googleが2027年1月のコアアップデートを予告。中心は情報の鮮度の評価です。12月の分は12月2日に始まっていたことも後から発表されました。鮮度が大事なページの見分け方と、日付の点検、くらべ方を手順で解説します。
 - [商品画像は500×500以上に|Merchant Center 1月31日から不承認](https://aio.shiokonbu.com/news/merchant-center-image-500px-2027/): Google Merchant Center は2027年1月31日から、500×500ピクセル未満の商品画像を不承認にします。対象の見つけ方、画像の自動改善の設定、差し替えの手順と期限までの予定を解説します。
 - [2026年のSEO・AIO総括|2025年との違いと2027年の予想](https://aio.shiokonbu.com/news/seo-aio-2026-review/): 2026年のSEO・AIOを総括。Googleの順位の更新9件、AIモードの予約・購入、Search ConsoleのAIの数字、ChatGPTの広告を2025年以前とくらべ、2027年の予定と予想、今やることをまとめます。
@@ -111,7 +112,7 @@
 - [GoogleがAI検索で選ばれる5つの方法を公表|運営者がやること](https://aio.shiokonbu.com/news/google-ai-search-conversation/): 2026年12月1日、GoogleがAI検索の「会話」の中で紹介されるための5つの方法と、Search Consoleの新しい数字を発表。お気に入りボタンの置き方、当サイトの実測、時期ごとの手順を解説します。
 - [robots.txtが読めないとGoogleは巡回停止|12月の仕様訂正と確認法](https://aio.shiokonbu.com/news/robots-txt-error-handling-2026-12/): Google が2026年12月2日、robots.txt が読めないときの扱いの説明を訂正しました。429・5xx・DNS エラーで巡回が止まる条件と、Search Console で今日確かめる手順を解説します。
 - [Search ConsoleでAIのクリック数が見える|12月の新機能と使い方](https://aio.shiokonbu.com/news/search-console-ai-clicks-query-groups/): 2026年12月1日、Search Console の生成AIレポートにクリック数とCTRが入り、質問のテーマ別の表示シェアも順に出始めました。何が見えるか、当サイトの数字、順位と集客を上げるために今日からやる手順を解説します。
-- [Google 2026年12月コアアップデート予告|11月完了と今やること](https://aio.shiokonbu.com/news/december-2026-core-update/): Googleが2026年12月のコアアップデートを予告しました。長い質問と個人向け結果の改善が中心です。順位を守り上げるために始まる前・最中・完了後にやること、点検の10の質問を解説します。
+- [Google 2026年12月コアアップデート完了|影響の確かめ方](https://aio.shiokonbu.com/news/december-2026-core-update/): Googleの2026年12月コアアップデートが12月18日に完了しました(12月2日開始、16日間)。長い質問と個人向け結果の改善が中心です。完了後にくらべる期間と順位を上げる手順、点検の10の質問を解説します。
 - [AIモードでレストラン予約検索が日本で開始|飲食店がやること](https://aio.shiokonbu.com/news/ai-mode-restaurant-booking-japan/): 2026年11月6日、Google検索のAIモードで、空席のあるお店をまとめて探せるレストラン予約検索が日本で始まりました。ぐるなび・一休・ebicaと連携。しくみと飲食店がやることを解説します。
 - [AIモードとAI Overviewsのリンクが増加|Googleの5つの変更](https://aio.shiokonbu.com/news/ai-search-more-links-2026-10/): 2026年10月15日、GoogleがAIモードとAI Overviews(AIによる概要)の答えに出すリンクを増やす5つの変更を発表。何が変わったか、サイト運営者がやること、効果の確かめ方を解説します。
 - [「クロール済み - インデックス未登録」の説明が変更|対処法](https://aio.shiokonbu.com/news/crawled-currently-not-indexed-help-update/): Search Console の「クロール済み - インデックス未登録」のヘルプが2026年11月に書き換わりました。何が変わったか、慌てなくてよい理由、大事なページだけ確かめる手順をやさしく解説します。
