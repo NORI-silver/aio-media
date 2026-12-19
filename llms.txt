@@ -63,7 +63,7 @@
 - [SEOは時間がかかるって本当?効果が出るまでの期間と理由](https://aio.shiokonbu.com/seo/how-long-seo-takes/): SEOは時間がかかるのは本当?Googleの公式説明と調査データ、当サイトの公開直後の実際の記録で、効果が出るまでの期間の目安、時間がかかる4つの理由、待つあいだにやることを解説します。
 - [中小企業のSEO対策|人手も知識もなくてもできる集客・受注の始め方](https://aio.shiokonbu.com/seo/small-business-seo/): 人手も専門知識もない中小企業のためのSEO対策。大きな言葉を追わず、Googleビジネスプロフィール、お客さんの質問に答えるページ、問い合わせの導線の3つに絞って、月数時間で集客と受注を増やす手順を図解します。
 - [canonical(正規URL)とは?書き方と重複ページの正しい整理方法](https://aio.shiokonbu.com/seo/canonical-url/): canonical(正規URL)は、同じ内容のページが複数あるときに検索に出したいURLを伝える仕組みです。書き方、リダイレクトとの使い分け、よくある間違い、Googleの選んだURLの確かめ方を解説します。
-- [E-E-A-Tとは?Googleが重視する「信頼」の高め方と具体策](https://aio.shiokonbu.com/seo/eeat/): E-E-A-T(経験・専門性・権威性・信頼性)の意味と、ランキング要因ではないというGoogleの公式見解、Who・How・Whyの考え方、著者情報やAI利用の開示など今日からできる具体策を解説します。
+- [E-E-A-Tとは?AIO対策の執筆者プロフィールと信頼の高め方](https://aio.shiokonbu.com/seo/eeat/): E-E-A-T(経験・専門性・権威性・信頼性)の意味と、ランキング要因ではないというGoogleの見解、Who・How・Whyの考え方、AIO対策にも役立つ執筆者プロフィールの書き方を解説します。
 - [一次情報とは?SEOとAIOで評価される作り方と記事への載せ方](https://aio.shiokonbu.com/seo/first-party-information/): 一次情報とは、自分で試した結果・計測した数字・実際の画面など、他から引き写していない情報です。SEOとAI検索でなぜ重要か、中小企業でも作れる一次情報の例、記事への載せ方と注意点を解説します。
 - [Search Consoleの始め方|登録から最初に見るべき画面まで](https://aio.shiokonbu.com/seo/search-console-start/): Google Search Consoleの始め方を、ドメインとURLプレフィックスの選び方、所有権の確認方法、サイトマップ送信、URL検査の見方まで実例つきで解説します。AI Overviewsの成果の確認方法も紹介します。
 - [構造化データとは?JSON-LDの書き方とAI検索時代の役割](https://aio.shiokonbu.com/seo/structured-data/): 構造化データは、ページの内容を検索エンジンに機械が読める形で伝える仕組みです。JSON-LDの書き方の実例、確認ツール、FAQリッチリザルト終了など最新の変更、AI検索での役割を解説します。
