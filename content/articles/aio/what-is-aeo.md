@@ -8,7 +8,7 @@ summary: AEO(エー・イー・オー、Answer Engine Optimization=回答エン�
 ---
 AEO(エー・イー・オー)とは、**Answer Engine Optimization(アンサー・エンジン・オプティマイゼーション、回答エンジン最適化)の略で、検索や AI が質問にその場で答えるとき、その答えの元として自社のページが使われるようにする工夫** のことです。
 
-答えを返すしくみ(回答エンジン)には、Google 検索の上に出る「強調スニペット」や「AI による概要」、ChatGPT・Perplexity(パープレキシティ)などの AI 検索、スマートスピーカーの音声の答えがあります。AEO は AI が広まる前から使われてきた言葉で、いまは AIO・LLMO・GEO とほぼ同じ意味で使われることが多くなりました(4つのちがいは「[AIO・LLMO・GEO・AEOの違い](/aio/aio-llmo-geo-aeo-difference/)」)。
+答えを返すしくみ(回答エンジン)には、Google 検索の上に出る「強調スニペット」や「AI による概要」、ChatGPT・Perplexity(パープレキシティ)などの AI 検索、スマートスピーカーの音声の答えがあります。AEO は強調スニペットや音声の答えもふくめた「答え」全体を指す呼び方で、いまは AIO・LLMO・GEO とほぼ同じ意味で使われることが多くなりました(4つのちがいは「[AIO・LLMO・GEO・AEOの違い](/aio/aio-llmo-geo-aeo-difference/)」)。
 
 先に結論を書くと、**Google は AEO・GEO の呼び方にふれたうえで、生成 AI の検索への工夫はつまり SEO のままだとしていて、AEO のための特別な裏ワザはありません**(Google 検索セントラル、2026年12月2日更新のガイド。2026年12月17日に確認)。この記事では、AEO の意味と SEO とのちがい、今日からできる5ステップを「どの画面で何を押すか」まで書きます。
 
@@ -55,7 +55,7 @@ Google の「AI による概要」は、次の画面のように検索結果の�
 | 呼び方 | めざすところ | ひとことで |
 |---|---|---|
 | SEO | 検索結果のリンクの一覧で、上のほうに出る | 検索への工夫の全体 |
-| AEO | 質問への「答え」の元として使われる | 答えの部分にしぼった呼び方。AI の前からある |
+| AEO | 質問への「答え」の元として使われる | 答えの部分にしぼった呼び方。強調スニペット・音声の答えもふくむ |
 | AIO・LLMO・GEO | AI が作る答えの中で紹介・引用される | AI 検索にしぼった呼び方(くわしいちがいは「[AIO・LLMO・GEO・AEOの違い](/aio/aio-llmo-geo-aeo-difference/)」) |
 
 ちがいは「どこに出たいか」だけで、やることは大きく重なります。
@@ -104,7 +104,7 @@ Google は2026年12月2日に更新したガイド「[Optimizing your website fo
 
 ねらった質問を、Google 検索・ChatGPT・Perplexity に実際に入れて、自分のページが答えの元に出るかを月1回記録します。出ない質問は、見出しと最初の1〜2文を見直すか、答えになる章を足します。記録のしかたは「[AIに引用されているか確かめる方法](/aio/ai-citation-tracking/)」で説明しています。
 
-Google の AI による概要・AI モードについては、Search Console の「生成 AI 機能」のレポートで、自分のサイトのリンクが出た回数を見られます。
+Google の AI による概要・AI モードについては、Search Console の「生成 AI」のパフォーマンス レポートと「インサイト」レポートで、AI による概要・AI モードでの出方と、出たきっかけの検索語のまとまりを見られます([AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)、2026年12月2日更新、2026年12月19日に確認)。
 
 ## やらなくていいこと・古くなった情報は? [中級]
 
@@ -113,7 +113,7 @@ AEO の記事には、いまは効かない方法がまだ多く書かれてい�
 - **「よくある質問」の構造化データでリッチリザルトを出す**:Google は2026年5月7日から、検索結果に「よくある質問」のリッチリザルト(質問と答えが検索結果の下に開いて出る表示)を出すのをやめました([Google 検索セントラルの更新履歴](https://developers.google.com/search/updates)、2026年12月17日に確認)。FAQ の構造化データを入れても、この表示はもう出ません。ページの中に「よくある質問」の章を置くこと自体は、読者の役に立つなら続けてかまいません。
 - **強調スニペット用の特別なマークアップ**:上で書いたとおり、そういうものはありません。
 - **AI 用の特別なファイルや書き直し**:Google は上のガイドで、llms.txt などの AI 用ファイル、文章の細切れ、AI 向けの言い回しへの書き直し、作られた「言及」集め、AI 用の構造化データへのこだわりの5つを「Google 検索では無視してよい」としています(5つの説明は「[LLMO対策のやり方チェックリスト](/aio/llmo-checklist/)」)。
-- **キーワードの詰めこみ**:同じ語を何度もくり返しても答えに選ばれやすくはなりません。研究でも逆効果と報告されています(「[AIO・LLMO・GEO・AEOの違い](/aio/aio-llmo-geo-aeo-difference/)」の[上級]の章)。
+- **キーワードの詰めこみ**:同じ語を何度もくり返しても答えに選ばれやすくはなりません。研究でも逆効果と報告されています(論文「[GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735)」、くわしくは「[AIO・LLMO・GEO・AEOの違い](/aio/aio-llmo-geo-aeo-difference/)」の[上級]の章)。
 
 ## このサイトではAEOの語でどう出ていた? [中級]
 
@@ -142,7 +142,7 @@ AEO とは逆に、「このページの一部は答えに使ってほしくな�
 
 AI による概要・AI モードに出るための条件として、Google は「Google 検索に登録され、スニペットつきで表示できること」と「Search Console で、サイトが検索の生成 AI 機能に含める設定になっていること」をあげています([AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)、2026年12月2日更新、2026年12月17日に確認)。つまり `nosnippet` を入れたページは、AI の答えの元にもなりません。**AEO をしたいページに、昔の設定の `nosnippet` が残っていないか** を、ページのソース(ブラウザで右クリック →「ページのソースを表示」)で `nosnippet` を検索して確かめてください。
 
-サイト全体で Google の AI の機能から外したいときは、Search Console の「設定」→「検索の生成 AI」で「含めない」を選べます(最初は「含める」。[Search Console ヘルプ](https://support.google.com/webmasters/answer/16908024)、2026年12月17日に確認)。くわしくは「[AIモードとは?](/aio/google-ai-mode/)」で説明しています。
+サイト全体で Google の AI の機能から外したいときは、Search Console の「設定」→「検索の生成 AI」で「含めない」を選べます(最初は「含める」)。この設定は順位には使われず、「含めない」にしてから外れるまでは通常数日かかります([Search Console ヘルプ](https://support.google.com/webmasters/answer/16908024)、2026年12月19日に確認)。くわしくは「[AIモードとは?](/aio/google-ai-mode/)」で説明しています。
 
 ## よくある質問
 
@@ -156,7 +156,7 @@ SEO の土台が先です。Google 検索に登録されていないページや
 
 ### AEOとAIO・GEOの違いは?
 
-やることの中身は大きく重なり、ちがいは AEO が AI の前からある「答え」全体の呼び方という点です。くわしくは「[AIO・LLMO・GEO・AEOの違い](/aio/aio-llmo-geo-aeo-difference/)」でくらべています。
+やることの中身は大きく重なり、ちがいは AEO が強調スニペットや音声の答えもふくめた「答え」全体の呼び方という点です。くわしくは「[AIO・LLMO・GEO・AEOの違い](/aio/aio-llmo-geo-aeo-difference/)」でくらべています。
 
 ### AEOにFAQの構造化データは必要?
 
