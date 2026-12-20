@@ -149,7 +149,8 @@
             "/news/gemini-agent-launch-2026-12/",
             "/aio/ai-phone-calls-to-stores/",
             "/aio/turn-off-ai-overviews/",
-            "/news/merchant-center-image-500px-2027/"
+            "/news/merchant-center-image-500px-2027/",
+            "/news/ai-overviews-self-promotional-lists-2026-12/"
           ],
           "links": []
         }
@@ -220,7 +221,8 @@
           "articles": [
             "/seo/eeat/",
             "/seo/first-party-information/",
-            "/news/search-quality-rater-guidelines-december-2026/"
+            "/news/search-quality-rater-guidelines-december-2026/",
+            "/ai/personal-data-leak-countermeasures/"
           ],
           "links": [
             [
@@ -294,7 +296,9 @@
             "/glossary/mcp/",
             "/analytics/conversion-tracking/",
             "/seo/small-business-seo/",
+            "/news/google-business-profile-new-closed-timing/",
             "/news/december-2026-core-update/",
+        "/news/january-2027-core-update/",
             "/news/december-2026-spam-update/",
             "/news/search-console-ai-clicks-query-groups/",
             "/news/search-console-api-generative-ai/"
