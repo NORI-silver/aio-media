@@ -28,5 +28,18 @@
   "https://openai.com/index/model-disproves-discrete-geometry-conjecture/": "written:ai/new-technology-new-companies",
   "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/": "written:ai/new-technology-new-companies",
   "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/": "written:ai/personal-data-leak-countermeasures",
-  "https://holdings.panasonic/jp/information/topics/20261023.html": "written:ai/personal-data-leak-countermeasures"
+  "https://holdings.panasonic/jp/information/topics/20261023.html": "written:ai/personal-data-leak-countermeasures",
+  "https://claude.com/changelog/dictate-with-quick-write": "written:ai/claude-quick-write",
+  "https://claude.com/blog/talk-instead-of-type": "written:ai/claude-quick-write",
+  "https://openai.com/index/introducing-gpt-live-1-2/": "written:ai/chatgpt-live-video-screen-share",
+  "https://research.meta.ai/blog/muse-realtime-voice": "skipped:Meta の音声モデル Muse Realtime Voice(12/17)。開発者向けAPIで日本語は検証済みの11言語に入るが、公式ページがこの環境から開けず画面を撮れない・中小企業は電話受付サービス経由になる。電話受付サービスが採用したら候補",
+  "https://thinkingmachines.ai/news/inkling-interaction/": "skipped:Thinking Machines の Inkling Interaction(12/18)。米国だけのプレビュー",
+  "https://www.anthropic.com/conjectures": "skipped:Claude Conjectures(12/17)。生物学の研究者向けの助成で、会社の人がやることにつながらない",
+  "https://claude.com/changelog/claude-sheets-is-generally-available": "written:ai/claude-sheets",
+  "https://claude.com/changelog/saved-logins-for-browser-tasks": "written:ai/claude-browser-logins-codes",
+  "https://claude.com/changelog/claude-finds-verification-codes": "written:ai/claude-browser-logins-codes",
+  "https://openai.com/ja-JP/index/meet-skydive/": "merged:ai/openai-skydive(12/18 Windows 版のデスクトップアプリに対応。Plus などへの無料お試しは報道だけで公式で確認できず書かない)",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": "skipped:Gemini Helium(12/18、Gemini アプリは全員・API $1.50/$7.50)。blog.google・gemini.google・ai.google.dev・docs.cloud.google.com がこの環境から開けず画面を撮れない。撮れる日に書くなら最有力の候補",
+  "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/": "skipped:Meta Muse の Interests(会話の興味を Facebook・Instagram の広告に使うという報道、12/18)。公式ページ(about.fb.com)が開けず画面を撮れない・日本の提供が未確認。公式で日本の扱いが出たら広告運用の記事で候補",
+  "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering": "skipped:Perplexity for Engineering(12/17)。開発者向けで中小企業の会社の人の仕事に直結しない"
 }
