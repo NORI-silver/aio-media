@@ -177,7 +177,7 @@
   "https://www.seroundtable.com/google-december-2026-core-update-42666.html": "merged:news/december-2026-core-update(12月2日開始の後からの発表)",
   "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/": "skipped:ポッドキャストの紹介(新しい仕様・機能なし)",
   "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html": "skipped:GA4 で Search Console の生成AIレポートが見られるようになったという報道。今日は1月コアの予告を優先。次の候補(news/search-console-api-generative-ai か analytics 記事に追記を検討)",
-  "https://www.seroundtable.com/google-search-login-30-results-42783.html": "skipped:31件目以降の検索結果にログインが必要になり順位計測ツールに影響という報道。ふつうの読者の作業はなし。計測ツールの記事への追記候補",
+  "https://www.seroundtable.com/google-search-login-30-results-42783.html": "written:google-search-sign-in-page-4-rank-tracking(前回の見送りを見直し。日本でも ITmedia・SEMリサーチが確認、当サイトの31位以下の割合と12/16前後の数字で深掘り)",
   "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html": "skipped:AIモード・AIによる概要の広告がブラジル・メキシコへ拡大。日本は対象外",
   "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html": "skipped:RSA の見出しにコールアウト・サイト名・URL が使われることがあるという報道。広告運用の10日ごとの更新で検討",
   "https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html": "skipped:Merchant Center の AI 短縮タイトル。ネットショップ向けの小さな機能。広告運用の更新で検討",
@@ -199,5 +199,8 @@
   "https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html": "skipped:AIモードで質問の時刻を出すテスト。運営者の作業なし",
   "https://www.seroundtable.com/google-local-order-online-logo-links-42788.html": "skipped:オンライン注文リンクのロゴ表示。小さな表示の変更。ビジネスプロフィールの記事の続報候補",
   "https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html": "skipped:Merchant Center の送料表の上限の拡大。小さな仕様",
-  "https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html": "skipped:季節の遊び機能"
+  "https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html": "skipped:季節の遊び機能",
+  "https://www.itmedia.co.jp/news/article/2612/18/2000004188/": "written:google-search-sign-in-page-4-rank-tracking",
+  "https://www.sem-r.com/entry/20261217/1797464705": "written:google-search-sign-in-page-4-rank-tracking",
+  "https://searchengineland.com/google-ads-adds-ai-feature-performance-breakdowns-to-search-insights-504222": "skipped:Google広告の検索に関する分析情報に AI Max の機能別の内訳(12/11、報道のみ・公式ヘルプ未確認)。広告運用の10日ごとの更新(12/21)で確認"
 }

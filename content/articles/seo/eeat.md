@@ -103,7 +103,7 @@ Google は、**架空の著者や、AI で作った顔写真、うその経歴�
 
 ### AI検索とE-E-A-Tの関係
 
-Google は、生成AI検索(AI Overviews など)に出るための特別な対策は不要で、通常のSEOと同じだとしています([AI Overviewsとは?](/aio/ai-overviews/))。ただし条件が1つあり、AI による概要・AI モードに出るには、Search Console の「検索の生成 AI 機能」に含める設定になっている必要があります([AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)、2026年12月2日更新、2026年12月19日に確認)。この設定は最初から「含める」になっています([検索の生成 AI 設定](https://support.google.com/webmasters/answer/16908024?hl=ja)、2026年12月19日に確認)。つまり、AI検索でも、ここで挙げた「信頼できる情報を、だれが、どうやって作ったかがわかる形で出す」ことがそのまま土台になります。GEO の研究でも、出典や数字を示す書き方がAIの回答で使われやすかったと報告されています([AIO・LLMO・GEO・AEOの違い](/aio/aio-llmo-geo-aeo-difference/))。
+Google は、生成AI検索(AI Overviews など)に出るための特別な対策は不要で、通常のSEOと同じだとしています([AI Overviewsとは?](/aio/ai-overviews/))。ただし条件が1つあり、AI による概要・AI モードに出るには、Search Console の「検索の生成 AI 機能」に含める設定になっている必要があります([AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)、2026年12月2日更新、2026年12月19日に確認)。この設定は最初から「含める」になっています([検索の生成 AI 設定](https://support.google.com/webmasters/answer/16908024?hl=ja)、2026年12月19日に確認)。そのうえで、AI検索でも、ここで挙げた「信頼できる情報を、だれが、どうやって作ったかがわかる形で出す」ことがそのまま土台になります。GEO の研究でも、出典や数字を示す書き方がAIの回答で使われやすかったと報告されています([AIO・LLMO・GEO・AEOの違い](/aio/aio-llmo-geo-aeo-difference/))。
 
 ## よくある質問
 
