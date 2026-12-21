@@ -44,3 +44,4 @@
 |---|---|
 | 2026-12-03 | 新記事 ads/ai-max・ads/ai-search-ads・ads/us-ad-ai-features、Meta 決算の数字(PR #63) |
 | 2026-12-12(11日の回) | 新記事なし。performance-max に「12/4から新しいP-MAXはランディングページ画像がオン」とオフの手順・判断表・FAQ。us-ad-ai-features と ai-search-ads に ChatGPT 広告の事例の数字(だれが測ったか付き)・89か国・Sponsored Business Agents、Google の featured actions(ベータ)、AI の答えの中の広告の対象12か国・完全一致/フレーズ一致の条件・成果が分けて見られない点。推奨の消し方の期間指定は公式発表がないので見送り |
+| 2026-12-21(21日の回) | 新記事 ads/lead-quality(営業・いたずらの問い合わせを減らす:Google のリードフォームの「電話番号の確認を必須にする」と選別用の質問の手順、Meta の確認画面つきフォームと Conversion Leads の条件(月200件など)、「有望な見込み顧客」の取りこみ、有望1件あたりの費用での判断)。12/16 の Google の公式ブログがきっかけ。us-ad-ai-features に ChatGPT 広告の第三者の研究(購入率0.37%対検索広告1.17%、査読前)と Sponsored Business Agents の会話の中身が渡らない点。P-MAX の学習のヘルプ改訂(12/10)は既存記事と食いちがいがないので確認のみ。AI Brief・Merchant Center の「最大◯%」禁止は次回以降 |
