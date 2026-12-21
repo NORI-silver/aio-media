@@ -245,7 +245,8 @@
             "html-size"
           ],
           "articles": [
-            "/aio/javascript-ai-crawlers/"
+            "/aio/javascript-ai-crawlers/",
+            "/news/google-cloud-markdown-ai-crawlers/"
           ],
           "links": [
             [
@@ -267,7 +268,8 @@
             "ogp"
           ],
           "articles": [
-            "/glossary/llms-txt/"
+            "/glossary/llms-txt/",
+            "/news/google-cloud-markdown-ai-crawlers/"
           ],
           "links": []
         }
@@ -298,10 +300,12 @@
             "/seo/small-business-seo/",
             "/news/google-business-profile-new-closed-timing/",
             "/news/december-2026-core-update/",
-        "/news/january-2027-core-update/",
+            "/news/january-2027-core-update/",
             "/news/december-2026-spam-update/",
             "/news/search-console-ai-clicks-query-groups/",
-            "/news/search-console-api-generative-ai/"
+            "/news/search-console-api-generative-ai/",
+            "/news/google-search-sign-in-page-4-rank-tracking/",
+            "/ads/lead-quality/"
           ],
           "links": [
             [

@@ -40,6 +40,8 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [Claude Whiteboardsとは?AIと会議のアイデア出しをする使い方](https://aio.shiokonbu.com/ai/claude-whiteboards/): Anthropicが2026年12月17日に一般提供を始めたClaude Whiteboardsを解説。話したアイデアをAIが図とグループに整理します。無料や日本で使えるか、会議での使い方、上限と会社の設定をまとめます。
+- [Microsoft Copilot Codeとは?言葉で社内ツールを作る機能と費用](https://aio.shiokonbu.com/ai/microsoft-copilot-code/): Microsoftが2026年12月から一般の会社に配り始めたCopilot Codeを解説。言葉で頼むと管理表やアプリを作ります。必要なライセンス、クレジットの料金、日本で使えるか、会社で試す手順と注意点をまとめます。
 - [Claudeにログインを任せてよい?ログイン保存と確認コードの新機能](https://aio.shiokonbu.com/ai/claude-browser-logins-codes/): Anthropicが2026年12月18日に出した、Claudeのブラウザ作業のログイン保存と確認コード入力を解説。日本で使えるか、パスキーと「常に許可」のちがい、会社で任せてよいサイト・いけないサイトの決め方をまとめます。
 - [Claude Sheetsとは?AIと作る予算表・管理表の使い方と注意点](https://aio.shiokonbu.com/ai/claude-sheets/): Anthropicが2026年12月17日に一般公開したClaude Sheetsを解説。頼むだけで数式つきの予算表・管理表を作れます。無料や日本で使えるか、Excelとのちがい、会社での使い方と確かめ方、できないことをまとめます。
 - [ChatGPTのライブビデオと画面共有とは?見せながら聞く使い方と注意点](https://aio.shiokonbu.com/ai/chatgpt-live-video-screen-share/): OpenAIが2026年12月18日に出したGPT-Live-1.2で、ChatGPTの音声にカメラと画面共有が戻りました。対象プラン、日本で使えるか、会社での使い方、映してはいけないもの、OpenAIが書く弱点をまとめます。
@@ -67,7 +69,7 @@
 - [SEOは時間がかかるって本当?効果が出るまでの期間と理由](https://aio.shiokonbu.com/seo/how-long-seo-takes/): SEOは時間がかかるのは本当?Googleの公式説明と調査データ、当サイトの公開直後の実際の記録で、効果が出るまでの期間の目安、時間がかかる4つの理由、待つあいだにやることを解説します。
 - [中小企業のSEO対策|人手も知識もなくてもできる集客・受注の始め方](https://aio.shiokonbu.com/seo/small-business-seo/): 人手も専門知識もない中小企業のためのSEO対策。大きな言葉を追わず、Googleビジネスプロフィール、お客さんの質問に答えるページ、問い合わせの導線の3つに絞って、月数時間で集客と受注を増やす手順を図解します。
 - [canonical(正規URL)とは?書き方と重複ページの正しい整理方法](https://aio.shiokonbu.com/seo/canonical-url/): canonical(正規URL)は、同じ内容のページが複数あるときに検索に出したいURLを伝える仕組みです。書き方、リダイレクトとの使い分け、よくある間違い、Googleの選んだURLの確かめ方を解説します。
-- [E-E-A-Tとは?Googleが重視する「信頼」の高め方と具体策](https://aio.shiokonbu.com/seo/eeat/): E-E-A-T(経験・専門性・権威性・信頼性)の意味と、ランキング要因ではないというGoogleの公式見解、Who・How・Whyの考え方、著者情報やAI利用の開示など今日からできる具体策を解説します。
+- [E-E-A-Tとは?AIO対策の執筆者プロフィールと信頼の高め方](https://aio.shiokonbu.com/seo/eeat/): E-E-A-T(経験・専門性・権威性・信頼性)の意味と、ランキング要因ではないというGoogleの見解、Who・How・Whyの考え方、AIO対策にも役立つ執筆者プロフィールの書き方を解説します。
 - [一次情報とは?SEOとAIOで評価される作り方と記事への載せ方](https://aio.shiokonbu.com/seo/first-party-information/): 一次情報とは、自分で試した結果・計測した数字・実際の画面など、他から引き写していない情報です。SEOとAI検索でなぜ重要か、中小企業でも作れる一次情報の例、記事への載せ方と注意点を解説します。
 - [Search Consoleの始め方|登録から最初に見るべき画面まで](https://aio.shiokonbu.com/seo/search-console-start/): Google Search Consoleの始め方を、ドメインとURLプレフィックスの選び方、所有権の確認方法、サイトマップ送信、URL検査の見方まで実例つきで解説します。AI Overviewsの成果の確認方法も紹介します。
 - [構造化データとは?JSON-LDの書き方とAI検索時代の役割](https://aio.shiokonbu.com/seo/structured-data/): 構造化データは、ページの内容を検索エンジンに機械が読める形で伝える仕組みです。JSON-LDの書き方の実例、確認ツール、FAQリッチリザルト終了など最新の変更、AI検索での役割を解説します。
@@ -80,6 +82,7 @@
 - [MCPとは?AIとツールをつなぐ仕組みをSEO・AIOの実例で図解](https://aio.shiokonbu.com/glossary/mcp/): MCPは、AIとほかの道具やデータをつなぐ「みんなで決めた共通のつなぎ方」です。USB-Cのたとえと7枚の図で、しくみ、Search ConsoleをAIから使う実例、安全な使い方をやさしく解説します。
 
 ## 広告運用
+- [広告の問い合わせの質を上げる方法|営業・いたずらを減らす設定](https://aio.shiokonbu.com/ads/lead-quality/): Google広告・Meta広告で営業電話やいたずらの問い合わせが多いときの直し方。電話番号の確認、選別用の質問、有望な見込み顧客の取り込みの設定手順と、有望1件あたりの費用で判断する方法を解説します。
 - [AI Maxとは?Google検索広告のAI最大化設定の使い方と実績](https://aio.shiokonbu.com/ads/ai-max/): Google広告のAI Max(検索キャンペーン向けAI最大化設定)の仕組み、3つの機能、米国と日本の実績の数字、動的検索広告からの切り替え時期、失敗しない設定の手順を公式情報つきで解説します。
 - [AI検索の広告とは?AIモード・ChatGPT広告の今と日本の状況](https://aio.shiokonbu.com/ads/ai-search-ads/): GoogleのAIによる概要・AIモードの広告、ChatGPTの広告、Microsoft Copilotの広告の仕組みと、米国で始まった機能、日本で使えるもの・使えないもの、出し方と注意点を公式情報で解説します。
 - [アメリカで始まった広告の新機能と実績まとめ【2026年】](https://aio.shiokonbu.com/ads/us-ad-ai-features/): AI Max、AIモードの広告、ChatGPTの広告、Metaの Advantage+ など、アメリカで先に始まった広告の新機能と発表された実績の数字を、日本で使えるかどうかとあわせて公式情報で整理しました。
@@ -103,6 +106,8 @@
 - [広告予算の決め方|Google広告・Meta広告の費用と逆算方法](https://aio.shiokonbu.com/cost/ad-budget/): Google広告・Meta広告の予算の決め方を、許容CPAから逆算する方法で解説。課金のしくみ、日予算が多めに使われるルール、学習に必要な件数から見た最低ライン、代理店手数料の考え方まで、計算例つきで紹介します。
 
 ## ニュース・仕様変更
+- [AI用のMarkdown版は必要?Google Cloudの消えた記事と公式の答え](https://aio.shiokonbu.com/news/google-cloud-markdown-ai-crawlers/): Google Cloudが「AIクローラーにはMarkdown版を渡そう」と書いた記事を12月に削除しました。Google検索の公式の答え、クローキングの線引き、当サイトで測ったページの大きさ、運営者がやることを解説します。
+- [Google検索4ページ目からログイン必須に|31位以下の順位の測り方](https://aio.shiokonbu.com/news/google-search-sign-in-page-4-rank-tracking/): 2026年12月16日から、Google検索の4ページ目以降はログインしないと見られなくなりました。順位チェックツールで31位以下が取れない理由、Search Consoleでの測り方、読み違いの防ぎ方を当サイトの実測つきで解説します。
 - [AIによる概要、自社1位の比較記事の引用が37%→2%に|対策](https://aio.shiokonbu.com/news/ai-overviews-self-promotional-lists-2026-12/): アメリカのソフト選びの64検索で、AIによる概要が自社を1位にした比較記事をほぼ引用しなくなり、製品ページへのリンクが45%に増えました。製品ページの直し方と比較記事の作り直し方を手順で解説します。
 - [Googleビジネスプロフィール 新規は最長1か月|閉業してもすぐ消えない](https://aio.shiokonbu.com/news/google-business-profile-new-closed-timing/): Googleはビジネスプロフィールのヘルプに、新しいお店が安定して検索に出るまで最長30日、閉業・削除してもすぐには消えないと書き足しました。開業・休業・移転・閉業のときに押す場所と時期を解説します。
 - [Google 2027年1月コアアップデート予告|鮮度の評価と今やること](https://aio.shiokonbu.com/news/january-2027-core-update/): Googleが2027年1月のコアアップデートを予告。中心は情報の鮮度の評価です。12月の分は12月2日に始まっていたことも後から発表されました。鮮度が大事なページの見分け方と、日付の点検、くらべ方を手順で解説します。
