@@ -41,5 +41,12 @@
   "https://openai.com/ja-JP/index/meet-skydive/": "merged:ai/openai-skydive(12/18 Windows 版のデスクトップアプリに対応。Plus などへの無料お試しは報道だけで公式で確認できず書かない)",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": "skipped:Gemini Helium(12/18、Gemini アプリは全員・API $1.50/$7.50)。blog.google・gemini.google・ai.google.dev・docs.cloud.google.com がこの環境から開けず画面を撮れない。撮れる日に書くなら最有力の候補",
   "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/": "skipped:Meta Muse の Interests(会話の興味を Facebook・Instagram の広告に使うという報道、12/18)。公式ページ(about.fb.com)が開けず画面を撮れない・日本の提供が未確認。公式で日本の扱いが出たら広告運用の記事で候補",
-  "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering": "skipped:Perplexity for Engineering(12/17)。開発者向けで中小企業の会社の人の仕事に直結しない"
+  "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering": "skipped:Perplexity for Engineering(12/17)。開発者向けで中小企業の会社の人の仕事に直結しない",
+  "https://www.microsoft.com/ja-jp/microsoft-365/roadmap?id=571887": "written:ai/microsoft-copilot-code",
+  "https://www.microsoft.com/ja-jp/copilot/features/code": "written:ai/microsoft-copilot-code",
+  "https://claude.com/changelog/claude-whiteboards-is-now-generally-available": "written:ai/claude-whiteboards",
+  "https://claude.com/changelog/files-now-work-with-connectors": "skipped:つないだアプリとのファイルのやりとり(12/18 一般提供)。対応アプリの名前が書かれておらず、同じ日に Claude 2本になるため見送り。対応アプリがわかったら ai/claude-whiteboards か ai/claude-sheets に追記の候補",
+  "https://claude.com/changelog/claude-motion-is-now-generally-available": "skipped:Claude Motion(12/17、Team・Enterprise)。同じ日に Claude 2本になるため見送り。広告の動画・図の動きの活用で書くなら候補",
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research": "skipped:AIの事前学習の研究への利用の制限(12/18)。研究者向けで、会社の人がやることにつながらない",
+  "https://mistral.ai/news": "skipped:Mistral 5 Flash・Nano(12/19)。開発者向けのオープンなモデルで、公式ページがこの環境から開けず画面を撮れない"
 }
