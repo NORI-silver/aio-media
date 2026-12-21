@@ -82,6 +82,7 @@
 - [MCPとは?AIとツールをつなぐ仕組みをSEO・AIOの実例で図解](https://aio.shiokonbu.com/glossary/mcp/): MCPは、AIとほかの道具やデータをつなぐ「みんなで決めた共通のつなぎ方」です。USB-Cのたとえと7枚の図で、しくみ、Search ConsoleをAIから使う実例、安全な使い方をやさしく解説します。
 
 ## 広告運用
+- [広告の問い合わせの質を上げる方法|営業・いたずらを減らす設定](https://aio.shiokonbu.com/ads/lead-quality/): Google広告・Meta広告で営業電話やいたずらの問い合わせが多いときの直し方。電話番号の確認、選別用の質問、有望な見込み顧客の取り込みの設定手順と、有望1件あたりの費用で判断する方法を解説します。
 - [AI Maxとは?Google検索広告のAI最大化設定の使い方と実績](https://aio.shiokonbu.com/ads/ai-max/): Google広告のAI Max(検索キャンペーン向けAI最大化設定)の仕組み、3つの機能、米国と日本の実績の数字、動的検索広告からの切り替え時期、失敗しない設定の手順を公式情報つきで解説します。
 - [AI検索の広告とは?AIモード・ChatGPT広告の今と日本の状況](https://aio.shiokonbu.com/ads/ai-search-ads/): GoogleのAIによる概要・AIモードの広告、ChatGPTの広告、Microsoft Copilotの広告の仕組みと、米国で始まった機能、日本で使えるもの・使えないもの、出し方と注意点を公式情報で解説します。
 - [アメリカで始まった広告の新機能と実績まとめ【2026年】](https://aio.shiokonbu.com/ads/us-ad-ai-features/): AI Max、AIモードの広告、ChatGPTの広告、Metaの Advantage+ など、アメリカで先に始まった広告の新機能と発表された実績の数字を、日本で使えるかどうかとあわせて公式情報で整理しました。
