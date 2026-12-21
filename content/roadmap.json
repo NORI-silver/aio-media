@@ -245,7 +245,8 @@
             "html-size"
           ],
           "articles": [
-            "/aio/javascript-ai-crawlers/"
+            "/aio/javascript-ai-crawlers/",
+            "/news/google-cloud-markdown-ai-crawlers/"
           ],
           "links": [
             [
@@ -267,7 +268,8 @@
             "ogp"
           ],
           "articles": [
-            "/glossary/llms-txt/"
+            "/glossary/llms-txt/",
+            "/news/google-cloud-markdown-ai-crawlers/"
           ],
           "links": []
         }

@@ -20,6 +20,13 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
+    # Google Cloud の消えた記事と AI 用の Markdown(news/google-cloud-markdown-ai-crawlers)。2026-12-21 撮影(クラウドの Playwright。CSS が読めないので文字の部分を整えて撮影)
+    "gcloud-ai-crawler-post-404": dict(crop=(0, 0, 1000, 300), mask=[],
+        marks=[(24, 124, 976, 262, "12月21日に開くと「404」(削除ずみ)", (560, 272))]),
+    "aico-readme-what-you-get": dict(crop=(0, 1100, 1000, 1560), mask=[],
+        marks=[(60, 1172, 968, 1222, "Googlebot・Applebot には回さない", (560, 1136)), (60, 1438, 968, 1504, "llms.txt・llms-full.txt も自動で作る", (520, 1510))]),
+    "aio-llms-txt": dict(crop=(0, 0, 1000, 420), mask=[],
+        marks=[(12, 48, 990, 150, "サイト名と説明", (800, 6)), (12, 168, 990, 290, "主なページへのリンク", (780, 296))]),
     # Microsoft Copilot Code(ai/microsoft-copilot-code)。2026-12-21 撮影(クラウドの Playwright。ページ内の画像は読みこめず、文字の部分を撮影)
     "ms-copilot-code-hero": dict(crop=(30, 225, 520, 660), mask=[],
         marks=[(48, 452, 500, 562, "言葉で頼むと管理表・アプリを作る", (200, 600))]),
