@@ -3,7 +3,7 @@ title: AI用のMarkdown版は必要?Google Cloudの消えた記事と公式の�
 seo_title: AI用Markdown版は必要?Google Cloudの消えた記事と公式見解
 description: Google Cloudが「AIクローラーにはMarkdown版を渡そう」と書いた記事を12月に削除しました。Google検索の公式の答え、クローキングの線引き、当サイトで測ったページの大きさ、運営者がやることを解説します。
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 summary: Google Cloud のブログが2026年12月16日に「AIクローラーには軽い Markdown 版を渡そう」とすすめる記事を出し、数日で削除しました。Google 検索は Markdown 版や llms.txt を無視すると公式に書いているので、Google の順位や AI の答えのために別の版を作る必要はありません。作るなら、人に見せるページと同じ中身にすることが条件です。
 ---
 > **ひとことで言うと**:レストランの **メニュー** の話に似ています。店内には写真つきのメニュー(ふつうのページ)があります。厨房機器のメーカー(Google Cloud)が「グルメ雑誌の取材の人(AI クローラー)には、文字だけの読みやすいメニュー(Markdown 版)を別に渡しましょう。うちの機械で自動で作れます」というチラシを出し、数日で引っこめました。いっぽう、いちばん大きなガイドブックの調査員(Google 検索)は、前から「わたしは店内のメニューしか見ません」と言っています。
@@ -37,7 +37,7 @@ Google のクラウド部門(Google Cloud)のブログに、2026年12月16日、
 
 最後の一文が「Google がクリックの減少を認めた」と海外で話題になり、記事は削除されました。2026年12月21日に当サイトが元の URL を開くと、「404(ページが見つかりません)」でした。Google は削除の理由を説明していません。
 
-{{screen:gcloud-ai-crawler-post-404|画面1 Google Cloud のブログの元の URL を開いたところ。①「404. That's an error.」と出て、記事は消えている(2026年12月21日に撮影。画面の飾りが読みこめないため、文字の部分を整えて撮影)}}
+{{screen:gcloud-ai-crawler-post-404|画面1 Google Cloud のブログの元の URL を開いたところ。①12月22日に開いても「404. That's an error.」と出て、記事は消えたまま(2026年12月22日に撮影)}}
 
 ## Google検索の公式の答えは? [初級]
 
@@ -103,7 +103,7 @@ Google のポリシーに Markdown 版を名指しで禁止する文はありま
 - **AI からのクリックを数字で見る**:Search Console の「生成 AI」のレポートで、AI の答えからのクリック・表示回数を毎月記録する(見方は「[Search Console の生成AIレポート](/news/search-console-ai-clicks-query-groups/)」)。Markdown 版を作ったりやめたりしたら、その日をメモしておき、前後をくらべる
 - **llms.txt は自動で作れるなら置く**:Google 検索は使いませんが、置いて困ることもほとんどありません。手で書くと古くなるので、記事の一覧から自動で作れる場合だけにします(くわしくは「[llms.txtとは?](/glossary/llms-txt/)」)
 
-{{screen:aio-llms-txt|画面2 当サイトの llms.txt(aio.shiokonbu.com/llms.txt)。①サイト名と説明、②主なページへのリンクを、記事を公開するたびに自動で作り直している(2026年12月21日に撮影)}}
+{{screen:aio-llms-txt|画面2 当サイトの llms.txt(aio.shiokonbu.com/llms.txt)。①サイト名と説明、②主なページへのリンクを、記事を公開するたびに自動で作り直している(2026年12月22日に撮影)}}
 
 ### やってはいけないこと
 
@@ -145,9 +145,9 @@ curl -s -o /dev/null -w "%{content_type} %{size_download}\n" -H "Accept: text/ma
 
 ### Google Cloud の仕組み(AICO)
 
-Google Cloud の記事が紹介していた仕組みは、GitHub に公開されています([cloudcdn-ai-content-optimizer](https://github.com/mikehansen20/cloudcdn-ai-content-optimizer)、2026年12月21日に確認)。前もってサイトを回って Markdown と llms.txt・llms-full.txt を作り、ロードバランサー(入口で振り分ける装置)で AI クローラーだけをそちらへ回します。説明には「Googlebot・Applebot などは、わざと回さない」と書かれています。
+Google Cloud の記事が紹介していた仕組みは、GitHub に公開されています([cloudcdn-ai-content-optimizer](https://github.com/mikehansen20/cloudcdn-ai-content-optimizer)、2026年12月21日に確認)。前もってサイトを回って Markdown と llms.txt・llms-full.txt を作り、ロードバランサー(入口で振り分ける装置)で AI クローラーだけをそちらへ回します。説明には「Googlebot・Applebot などは、わざと回さない」と書かれています。なお、2026年12月22日にもう一度開くと、このリポジトリは「404」で見られなくなっていました(作った人の公開リポジトリの一覧からも消えています)。ブログ記事に続いて、仕組みのほうも取り下げられたとみられます。
 
-{{screen:aico-readme-what-you-get|画面3 Google Cloud の記事が紹介していた仕組みの説明(GitHub)。①検索エンジン(Googlebot・Applebot)には回さない、②llms.txt・llms-full.txt も自動で作る(2026年12月21日に撮影。画面の飾りが読みこめないため、文字の部分を整えて撮影)}}
+{{screen:aico-readme-what-you-get|画面3 Google Cloud の記事が紹介していた仕組みの説明(GitHub)。①検索エンジン(Googlebot・Applebot)には回さない、②llms.txt・llms-full.txt も自動で作る(2026年12月21日に撮影。画面の飾りが読みこめないため、文字の部分を整えて撮影。12月22日にはこのページは見られなくなっていた)}}
 
 ### 知っておくと役に立つ細部
 
@@ -184,7 +184,7 @@ Google は理由を説明していません(2026年12月21日時点)。記事の
 - [スパムに関するポリシー](https://developers.google.com/search/docs/essentials/spam-policies)(Google 検索セントラル、2026年11月23日更新)
 - [Googlebot の説明](https://developers.google.com/search/docs/crawling-indexing/googlebot)(2026年2月3日更新)・[Google の一般的なクローラー](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers)(2026年12月4日更新)
 - [Markdown for Agents](https://developers.cloudflare.com/fundamentals/reference/markdown-for-agents)(Cloudflare、2026年11月25日更新)
-- [cloudcdn-ai-content-optimizer](https://github.com/mikehansen20/cloudcdn-ai-content-optimizer)(GitHub、Google Cloud の記事が紹介していた仕組み)
+- [cloudcdn-ai-content-optimizer](https://github.com/mikehansen20/cloudcdn-ai-content-optimizer)(GitHub、Google Cloud の記事が紹介していた仕組み。2026年12月22日には見られなくなっていた)
 - 海外メディアの報道:[Search Engine Roundtable](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html)(2026年12月20日)、[PPC Land:Google Cloud の記事の中身](https://ppc.land/google-cloud-wants-ai-crawlers-fed-2kb-of-markdown-not-150kb-of-html/)(2026年12月20日)、[Search Engine Watch:記事の削除](https://searchenginewatch.com/google-cloud-removes-blog-post-discussing-ai-search-and-source-clicks/)(2026年12月21日)、[PPC Land:ミューラーさん・カネルさんの発言](https://ppc.land/google-and-bing-say-no-separate-markdown-pages-for-ai-violate-search-policies/)
 - 元の記事の URL(削除ずみ):cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn
 

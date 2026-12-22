@@ -20,24 +20,24 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
-    # Google Cloud の消えた記事と AI 用の Markdown(news/google-cloud-markdown-ai-crawlers)。2026-12-21 撮影(クラウドの Playwright。CSS が読めないので文字の部分を整えて撮影)
-    "gcloud-ai-crawler-post-404": dict(crop=(0, 0, 1000, 300), mask=[],
-        marks=[(24, 124, 976, 262, "12月21日に開くと「404」(削除ずみ)", (560, 272))]),
+    # Google Cloud の消えた記事と AI 用の Markdown(news/google-cloud-markdown-ai-crawlers)。gcloud・llms は 2026-12-22 に Chrome で撮り直し(1440px 幅)。aico は 12-21 のクラウド撮影のまま(12-22 にはリポジトリが見られなくなっていた)
+    "gcloud-ai-crawler-post-404": dict(crop=(0, 0, 1440, 340), mask=[],
+        marks=[(60, 196, 1380, 306, "12月22日に開いても「404」(削除ずみ)", (520, 140))]),
     "aico-readme-what-you-get": dict(crop=(0, 1100, 1000, 1560), mask=[],
         marks=[(60, 1172, 968, 1222, "Googlebot・Applebot には回さない", (560, 1136)), (60, 1438, 968, 1504, "llms.txt・llms-full.txt も自動で作る", (520, 1510))]),
-    "aio-llms-txt": dict(crop=(0, 0, 1000, 420), mask=[],
-        marks=[(12, 48, 990, 150, "サイト名と説明", (800, 6)), (12, 168, 990, 290, "主なページへのリンク", (780, 296))]),
-    # Microsoft Copilot Code(ai/microsoft-copilot-code)。2026-12-21 撮影(クラウドの Playwright。ページ内の画像は読みこめず、文字の部分を撮影)
-    "ms-copilot-code-hero": dict(crop=(30, 225, 520, 660), mask=[],
-        marks=[(48, 452, 500, 562, "言葉で頼むと管理表・アプリを作る", (200, 600))]),
-    "ms-copilot-code-billing": dict(crop=(0, 2590, 1000, 3070), mask=[],
-        marks=[(48, 2666, 952, 2728, "Microsoft 365 Copilot のライセンスが必要", (520, 2734)), (72, 2886, 476, 2964, "使った分だけクレジットで払う", (90, 3044))]),
-    "ms-copilot-code-faq": dict(crop=(200, 3700, 1000, 4700), mask=[],
-        marks=[(216, 3718, 952, 3828, "GitHub はなくてよい", (600, 3676)), (216, 3990, 952, 4100, "単体の契約はなく、クレジットを使う", (480, 4104)), (216, 4534, 952, 4644, "プログラムの知識はなくてよい", (560, 4650))]),
-    "ms-roadmap-copilot-code": dict(crop=(56, 5225, 944, 5775), mask=[],
-        marks=[(540, 5260, 832, 5336, "2026年12月から配布", (590, 5345)), (212, 5552, 488, 5628, "世界(標準のテナント)", (500, 5520))]),
-    "ms-copilot-business-price": dict(crop=(56, 7520, 660, 7860), mask=[],
-        marks=[(72, 7605, 330, 7668, "12/31まで ¥2,698(税抜・年払い)", (300, 7676))]),
+    "aio-llms-txt": dict(crop=(0, 0, 1440, 420), mask=[],
+        marks=[(4, 6, 1060, 76, "サイト名と説明", (1080, 20)), (4, 88, 1060, 416, "主なページへのリンク", (1080, 160))]),
+    # Microsoft Copilot Code(ai/microsoft-copilot-code)。2026-12-22 に Chrome で撮り直し(1440px 幅)。faq と roadmap は2枚をつないだ画像
+    "ms-copilot-code-hero": dict(crop=(40, 225, 700, 680), mask=[],
+        marks=[(62, 502, 630, 584, "言葉で頼むと管理表・アプリを作る", (100, 600))]),
+    "ms-copilot-code-billing": dict(crop=(40, 60, 1400, 680), mask=[],
+        marks=[(64, 136, 1090, 170, "Microsoft 365 Copilot のライセンスが必要", (600, 176)), (86, 532, 704, 626, "使った分だけクレジットで払う", (130, 632))]),
+    "ms-copilot-code-faq": dict(crop=(40, 56, 1400, 860), mask=[],
+        marks=[(228, 60, 1380, 200, "GitHub はなくてよい", (900, 204)), (228, 370, 1380, 452, "単体の契約はなく、クレジットを使う", (700, 458)), (228, 662, 1380, 800, "プログラムの知識はなくてよい", (800, 806))]),
+    "ms-roadmap-copilot-code": dict(crop=(60, 0, 1380, 634), mask=[],
+        marks=[(812, 28, 1134, 118, "2026年12月から配布", (840, 130)), (224, 282, 500, 360, "世界(標準のテナント)", (520, 300))]),
+    "ms-copilot-business-price": dict(crop=(930, 235, 1365, 580), mask=[],
+        marks=[(962, 388, 1258, 470, "12/31まで ¥2,698(税抜・年払い)", (940, 245))]),
     # Claude Whiteboards(ai/claude-whiteboards)。2026-12-21 撮影。ヘルプは文字の部分だけを整えて撮影(CSS が読めないため)
     "claude-whiteboards-ga": dict(crop=(30, 160, 900, 720), mask=[],
         marks=[(50, 178, 242, 206, "2026年12月17日 一般提供", (270, 176)), (44, 506, 860, 662, "無料〜Enterprise に順に配布", (480, 670))]),
