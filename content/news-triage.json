@@ -208,5 +208,13 @@
   "https://searchenginewatch.com/google-cloud-removes-blog-post-discussing-ai-search-and-source-clicks/": "written:google-cloud-markdown-ai-crawlers",
   "https://searchengineland.com/google-expands-smart-bidding-exploration-to-shopping-campaigns-504597": "skipped:ショッピングキャンペーンにも入札の探索設定(2027/1/18、ポートフォリオ戦略で探索を使う広告主だけ)。公式は広告主へのメールのみで確認できず。次の広告の定期更新(1/1)の候補",
   "https://searchengineland.com/google-discover-traffic-losses-adapt-504605": "skipped:Discover の流入減に Google 社員が「適応を」と答えたイベントでの発言。具体的な仕様変更なし",
-  "https://ppc.land/google-drops-its-18-month-old-ai-search-help-page-as-mostly-outdated/": "skipped:古い AI 機能のヘルプを生成AIガイドにまとめた(12/2)。内容は既存記事(aio/google-ai-mode・glossary/llms-txt)で生成AIガイドを出典にしており、google-cloud-markdown-ai-crawlers でも使用"
+  "https://ppc.land/google-drops-its-18-month-old-ai-search-help-page-as-mostly-outdated/": "skipped:古い AI 機能のヘルプを生成AIガイドにまとめた(12/2)。内容は既存記事(aio/google-ai-mode・glossary/llms-txt)で生成AIガイドを出典にしており、google-cloud-markdown-ai-crawlers でも使用",
+  "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html": "written:ga4-ask-advisor-google-trends",
+  "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/": "written:ga4-ask-advisor-google-trends",
+  "https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html": "skipped:Mueller の一般的な回答(スパム由来の404は多くを無視・レポートはリセット不可)。新しい作業なし。404の扱いは次の記事で使える",
+  "https://www.seroundtable.com/google-ai-mode-previous-threads-42808.html": "skipped:AIモードの前の会話の判定の不具合を担当者が認めた話。サイト運営者の作業なし",
+  "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html": "merged:news/google-cloud-markdown-ai-crawlers",
+  "https://www.seroundtable.com/google-racist-ai-overview-42806.html": "skipped:AIによる概要の不適切な答えへの Google の説明。運営者の作業なし",
+  "https://www.seroundtable.com/google-santa-tracker-christmas-42812.html": "skipped:季節の企画",
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": "skipped:Google のAIの使い方のまとめ記事。SEO・AIO の仕様変更なし"
 }
