@@ -40,6 +40,9 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [ChatGPT for Marketingとは?販促を1つの会話で作る使い方](https://aio.shiokonbu.com/ai/chatgpt-for-marketing/): OpenAIが2026年12月18日に発表したChatGPT for Marketingを解説。ブランドの資料を覚えさせ、調査から広告・メール・動画・効果測定まで進めます。日本で使えるか、準備する資料と注意点も紹介。
+- [Claude Opus 5.6・Sonnet 5.6とは?会社での使い分けと注意点](https://aio.shiokonbu.com/ai/claude-opus-5-6-sonnet-5-6/): Anthropicが2026年12月21日に出したClaude Opus 5.6とSonnet 5.6を解説。無料の標準がSonnet 5.6に、料金は据え置き、1月3日まで利用枠2倍。日本で使えるか、使い分けと注意点も。
+- [Gemini Heliumとは?速くて安いAIの会社での使い方](https://aio.shiokonbu.com/ai/gemini-helium/): Googleが2026年12月18日に出したGemini Heliumを解説。速さと安さ重視のモデルで、Geminiアプリは全員、APIは100万トークン1.50ドルから。大量の仕事での使い方と無料枠の注意点も。
 - [Claude Whiteboardsとは?AIと会議のアイデア出しをする使い方](https://aio.shiokonbu.com/ai/claude-whiteboards/): Anthropicが2026年12月17日に一般提供を始めたClaude Whiteboardsを解説。話したアイデアをAIが図とグループに整理します。無料や日本で使えるか、会議での使い方、上限と会社の設定をまとめます。
 - [Microsoft Copilot Codeとは?言葉で社内ツールを作る機能と費用](https://aio.shiokonbu.com/ai/microsoft-copilot-code/): Microsoftが2026年12月から一般の会社に配り始めたCopilot Codeを解説。言葉で頼むと管理表やアプリを作ります。必要なライセンス、クレジットの料金、日本で使えるか、会社で試す手順と注意点をまとめます。
 - [Claudeにログインを任せてよい?ログイン保存と確認コードの新機能](https://aio.shiokonbu.com/ai/claude-browser-logins-codes/): Anthropicが2026年12月18日に出した、Claudeのブラウザ作業のログイン保存と確認コード入力を解説。日本で使えるか、パスキーと「常に許可」のちがい、会社で任せてよいサイト・いけないサイトの決め方をまとめます。
