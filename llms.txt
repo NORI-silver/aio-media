@@ -40,6 +40,8 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [Claudeのプロジェクト同士のメッセージとは?仕事の引き継ぎ方](https://aio.shiokonbu.com/ai/claude-projects-message/): Anthropicが2026年12月22日にベータ版で始めた、Claudeのプロジェクト同士のメッセージを解説。別のプロジェクトに決定を伝え、質問し、仕事を渡せます。対象プラン、許可の選び方、会社での分け方をまとめます。
+- [Museネットワークとは?AI同士が予定を調整する使い方と注意点](https://aio.shiokonbu.com/ai/meta-muse-network/): Metaが2026年12月21日に始めたMuseネットワークを解説。自分のMuseと相手のMuseが予定の調整や連絡を代わりに進めます。日本で使えるか、共有する情報の決め方、会社で試すときの注意点をまとめます。
 - [ChatGPT for Marketingとは?販促を1つの会話で作る使い方](https://aio.shiokonbu.com/ai/chatgpt-for-marketing/): OpenAIが2026年12月18日に発表したChatGPT for Marketingを解説。ブランドの資料を覚えさせ、調査から広告・メール・動画・効果測定まで進めます。日本で使えるか、準備する資料と注意点も紹介。
 - [Claude Opus 5.6・Sonnet 5.6とは?会社での使い分けと注意点](https://aio.shiokonbu.com/ai/claude-opus-5-6-sonnet-5-6/): Anthropicが2026年12月21日に出したClaude Opus 5.6とSonnet 5.6を解説。無料の標準がSonnet 5.6に、料金は据え置き、1月3日まで利用枠2倍。日本で使えるか、使い分けと注意点も。
 - [Gemini Heliumとは?速くて安いAIの会社での使い方](https://aio.shiokonbu.com/ai/gemini-helium/): Googleが2026年12月18日に出したGemini Heliumを解説。速さと安さ重視のモデルで、Geminiアプリは全員、APIは100万トークン1.50ドルから。大量の仕事での使い方と無料枠の注意点も。
