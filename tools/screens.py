@@ -20,6 +20,11 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
+    # ニュース 2026-12-23(news/search-console-mcp-server)。Claude in Chrome(1440px 幅)。Cloud はプロジェクト名とアイコンが入らないよう上の帯を切る
+    "cloud-search-console-api": dict(crop=(16, 56, 1424, 706), mask=[(712, 384, 740, 416)],
+        marks=[(96, 120, 700, 236, "Google Search Console API", (720, 130)), (204, 268, 306, 306, "有効にする(まだ押していない)", (330, 300)), (906, 586, 1130, 612, "サービス名 searchconsole.googleapis.com", (760, 620))]),
+    "gsc-same-query-two-pages": dict(crop=(378, 70, 1420, 778), mask=[(894, 496, 918, 526)],
+        marks=[(1042, 144, 1290, 178, "検索語でしぼる", (1040, 186)), (382, 422, 1412, 518, "同じ検索語に2つのページ", (400, 318)), (382, 520, 1412, 666, "見出しへのリンクつきURL", (700, 318))]),
     # ニュース 2026-12-22(news/ga4-ask-advisor-google-trends)。Claude in Chrome(1000px 幅)。GA4 は aio のプロパティ、トレンドは日本・過去90日
     "ga4-ask-advisor-open": dict(crop=(0, 0, 1000, 679), mask=[(938, 8, 984, 56), (636, 136, 760, 236)],
         marks=[(840, 10, 888, 54, "Ask Advisor のボタン", (600, 60)), (640, 86, 790, 122, "ベータ版", (650, 150))]),
