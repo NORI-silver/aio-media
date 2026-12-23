@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-21T22:36:16Z",
+ "checked": "2026-12-23T20:39:19Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -938,15 +938,6 @@
    "url": "https://blog.google/products/ads-commerce/demand-gen-drop-august-2026/",
    "published": "2026-08-27T16:00:00Z",
    "summary": "Drive high-quality leads and acquire customers with new messaging, travel, and creative features in YouTube’s August Demand Gen Drop.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "google-blog-search",
-   "source_name": "Google 公式ブログ(検索)",
-   "title": "5 ways to upgrade your home decor with Google Search",
-   "url": "https://blog.google/products-and-platforms/products/search/home-decor-tips/",
-   "published": "2026-08-25T16:00:00Z",
-   "summary": "Learn how to use Google Search tools to find home decor inspiration, shop for furniture, and tackle DIY projects.",
    "first_seen": "2026-11-09T09:45:34Z"
   }
  ]
