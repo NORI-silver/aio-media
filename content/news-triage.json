@@ -216,5 +216,16 @@
   "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html": "merged:news/google-cloud-markdown-ai-crawlers",
   "https://www.seroundtable.com/google-racist-ai-overview-42806.html": "skipped:AIによる概要の不適切な答えへの Google の説明。運営者の作業なし",
   "https://www.seroundtable.com/google-santa-tracker-christmas-42812.html": "skipped:季節の企画",
-  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": "skipped:Google のAIの使い方のまとめ記事。SEO・AIO の仕様変更なし"
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": "skipped:Google のAIの使い方のまとめ記事。SEO・AIO の仕様変更なし",
+  "https://www.seroundtable.com/google-search-console-mcp-42834.html": "written:search-console-mcp-server(12/23 に searchconsole.googleapis.com/mcp へ initialize・tools/list を送って確認:道具は sites_list と query の2つ・読み取り専用・未ログインは401)",
+  "https://www.seroundtable.com/google-search-holiday-update-hits-42813.html": "skipped:11月・12月コアと12月スパムで落ちたサイトの X 投稿の寄せ集め。新しい事実なし。december-2026-core-update・january-2027-core-update で扱い済み",
+  "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html": "skipped:WSJ の報道(社内資料と匿名の関係者)だけで、Google の発表なし。米国のテスト。ads/ai-search-ads の続報候補",
+  "https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html": "skipped:ChatGPT 広告の掲載ポリシー更新(健康・法律・お金の深刻な話題に広告を出さない)。ChatGPT 広告は日本の広告主の実務に未到達。ads/us-ad-ai-features の次回更新で触れる候補",
+  "https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html": "skipped:P-MAX のリード課金の目標に除外キーワードのリスト。米国中心の機能。広告の定期更新(1/1)で確認",
+  "https://www.seroundtable.com/google-ads-lead-intent-scores-42819.html": "skipped:Google 広告のリードの見込み度スコア(報道のみ)。広告の定期更新(1/1)で ads/lead-quality に足す候補",
+  "https://www.seroundtable.com/google-ads-channel-prioritization-not-working-42810.html": "skipped:広告主の不具合の報告。Google の確認なし",
+  "https://www.seroundtable.com/google-share-of-voice-100-42809.html": "skipped:広告のシェア・オブ・ボイスの説明。実務への影響が小さい",
+  "https://www.seroundtable.com/google-kwanzaa-search-42824.html": "skipped:季節の企画",
+  "https://www.seroundtable.com/google-christmas-snow-flakes-42823.html": "skipped:季節の企画",
+  "https://www.seroundtable.com/google-christmas-celebration-2026-doodle-42821.html": "skipped:Doodle の話題"
 }
