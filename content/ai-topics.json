@@ -57,5 +57,16 @@
   "https://claude.com/changelog/design-3d-parts-in-claude": "skipped:Claude 3D Builds(12/21 ベータ)。同じ日に Anthropic 2本になるため見送り。ものづくりの会社向けに書くなら候補",
   "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools": "skipped:Adobe の AI エージェント向けの道具(12/16)。大企業向けの CX Enterprise だけで提供時期・地域が書かれていない。Cyber Monday の数字はAIO記事の更新に使える",
   "https://axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy": "skipped:Meta Muse の Interests(広告への利用)。公式の発表ページが見つからず、広告に使う開始日が報道で食いちがう(1/19 と 3/31)",
-  "https://www.globenewswire.com/news-release/2026/12/18/3424210/0/en/vicevox-announces-social-media-management-for-ai-agents-claude-chatgpt-and-other-ai-assistants-answer-comments-and-dms-from-a-brand-s-own-accounts.html": "skipped:ViceVox(12/18、SNSのコメント・DMにAIが返信)。プレスリリースのみで日本語・日本の対応が不明"
+  "https://www.globenewswire.com/news-release/2026/12/18/3424210/0/en/vicevox-announces-social-media-management-for-ai-agents-claude-chatgpt-and-other-ai-assistants-answer-comments-and-dms-from-a-brand-s-own-accounts.html": "skipped:ViceVox(12/18、SNSのコメント・DMにAIが返信)。プレスリリースのみで日本語・日本の対応が不明",
+  "https://about.fb.com/ja/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/": "written:ai/meta-muse-network",
+  "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/": "written:ai/meta-muse-network",
+  "https://claude.com/changelog/projects-can-message-each-other": "written:ai/claude-projects-message",
+  "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping": "merged:aio/ai-agents-choose(12/21 Instinct×Amazon Alexa for Shopping。米国の Instinct 利用者だけで、単独の記事にすると ai-agents-choose と重なるため追記。あわせて Muse の日本提供(10/23)の見落としを訂正)",
+  "https://claude.com/changelog/choose-claude-duet-model-on-more-plans": "skipped:Claude Duet のモデル・エフォートの選択(12/21)。同じ日に Anthropic 2本になるため見送り",
+  "https://openai.com/index/voyager/": "skipped:OpenAI Voyager(12/21)。選ばれた一部の会社・研究機関だけの先行利用で、会社の人がやることにつながらない",
+  "https://openai.com/index/introducing-gpt-6-2-cyber/": "skipped:GPT-6.2 Cyber(12/21)。審査つきのセキュリティ専門家向け",
+  "https://openai.com/index/chatgpt-financial-services-updates/": "skipped:ChatGPT for Financial Services の更新(12/22)。金融機関向けで中小企業の仕事に直結しない",
+  "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": "skipped:DeepMind のAIエージェントの見張り役(12/22)。Antigravity(開発者向け)と Gemini アプリのコード実行が対象。AIに操作を任せる記事の上級の章で使える",
+  "https://about.fb.com/ja/news/2026/12/small-business-growth-academy/": "skipped:Meta の Small Business Growth Academy(12/10)。直近2〜3日の発表ではない・同じ日に Meta 2本になる。中小企業向けの無料の研修なので、Meta 広告の記事への追記候補(日本の小規模事業者505社の調査:AI活用にもっと手引きが必要63%)",
+  "https://www.micro1.ai/blog/micro1-acquires-openhands": "skipped:micro1 の OpenHands 買収(12/21)。開発者向けの道具の買収で会社の人がやることにつながらない"
 }
