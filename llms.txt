@@ -113,6 +113,7 @@
 - [広告予算の決め方|Google広告・Meta広告の費用と逆算方法](https://aio.shiokonbu.com/cost/ad-budget/): Google広告・Meta広告の予算の決め方を、許容CPAから逆算する方法で解説。課金のしくみ、日予算が多めに使われるルール、学習に必要な件数から見た最低ライン、代理店手数料の考え方まで、計算例つきで紹介します。
 
 ## ニュース・仕様変更
+- [「AIに載せます」記事広告は危ない?Googleの次の取りしまりと対策](https://aio.shiokonbu.com/news/ai-visibility-paid-mentions/): 有名サイトが「AIの答えに載る記事」を売り始め、Googleの次の取りしまり対象になると予測されています。AIモードの引用元33件を調べた結果と、買う側・売る側がやることを手順で解説します。
 - [Search ConsoleのMCPが見つかった|AIに順位を聞く方法と注意](https://aio.shiokonbu.com/news/search-console-mcp-server/): Google が発表していない Search Console の MCP サーバーが見つかりました。当サイトで確かめた中身(道具は2つ・見るだけ)、AIに聞くと直すページが決まる5つの質問、試すときの手順と注意をまとめます。
 - [GA4にGoogleトレンド連携|アクセス減は需要か順位か見分ける](https://aio.shiokonbu.com/news/ga4-ask-advisor-google-trends/): 2026年12月21日、GA4のAsk AdvisorでGoogleトレンドの検索の人気度が聞けるようになりました。日本語で試した結果と、アクセス減が需要の減少か順位の低下かを見分ける手順を当サイトの数字で解説します。
 - [AI用のMarkdown版は必要?Google Cloudの消えた記事と公式の答え](https://aio.shiokonbu.com/news/google-cloud-markdown-ai-crawlers/): Google Cloudが「AIクローラーにはMarkdown版を渡そう」と書いた記事を12月に削除しました。Google検索の公式の答え、クローキングの線引き、当サイトで測ったページの大きさ、運営者がやることを解説します。
