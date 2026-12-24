@@ -227,5 +227,14 @@
   "https://www.seroundtable.com/google-share-of-voice-100-42809.html": "skipped:広告のシェア・オブ・ボイスの説明。実務への影響が小さい",
   "https://www.seroundtable.com/google-kwanzaa-search-42824.html": "skipped:季節の企画",
   "https://www.seroundtable.com/google-christmas-snow-flakes-42823.html": "skipped:季節の企画",
-  "https://www.seroundtable.com/google-christmas-celebration-2026-doodle-42821.html": "skipped:Doodle の話題"
+  "https://www.seroundtable.com/google-christmas-celebration-2026-doodle-42821.html": "skipped:Doodle の話題",
+  "https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html": "written:ai-visibility-paid-mentions(Google の発表なし=予測として書き分け。公式=生成AI最適化ガイドの「自作自演の言及」・スパムポリシーのサイトの評判。一次情報=AIモード2つの質問の引用元33件の分類)",
+  "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/": "written:ai-visibility-paid-mentions",
+  "https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/": "written:ai-visibility-paid-mentions",
+  "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html": "skipped:Google 広告がAIエージェントを止めるという噂の否定。現時点で広告主の作業なし。広告の定期更新(1/1)で確認",
+  "https://www.seroundtable.com/google-on-content-marketing-in-competitive-niches-42822.html": "skipped:Mueller の一般論(競争の激しい分野ではコンテンツだけでは足りない)。新しい作業なし",
+  "https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html": "skipped:Google 広告の翻訳ツールの対応言語の追加。日本の広告主への影響が小さい。広告の定期更新(1/1)の候補",
+  "https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html": "skipped:長く解約した広告アカウントは再開できないことがあるというヘルプの注記。広告の定期更新(1/1)で ads の記事に1行足す候補",
+  "https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html": "skipped:AIが作った広告アセットの消し方のヘルプ。広告の定期更新(1/1)の候補",
+  "https://www.seroundtable.com/photos/google-winter-holiday-signage-42766.html": "skipped:季節の話題"
 }
