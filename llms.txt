@@ -40,6 +40,8 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [AIのスキルに偽物1万個|入れる前の点検と入れた後の対処](https://aio.shiokonbu.com/ai/ai-agent-skills-malware/): 2026年12月21日、AIエージェントのスキルの一覧サイトskills.shに、人気のスキルと同じ名前の偽物が大量に並びました。何が起きたか、会社で入れる前に見る3か所、入れてしまったときの対処をまとめます。
+- [Copilotは12月31日までにサインイン|会社で確かめる5つ](https://aio.shiokonbu.com/ai/copilot-app-update-december-31/): Microsoftは、更新されたCopilotアプリに2026年12月31日までにサインインしないと、前のチャットや作ったものを移せないと案内しています。対象の人、移るもの・移らないもの、会社で年末までに確かめる5つをまとめます。
 - [Claudeのプロジェクト同士のメッセージとは?仕事の引き継ぎ方](https://aio.shiokonbu.com/ai/claude-projects-message/): Anthropicが2026年12月22日にベータ版で始めた、Claudeのプロジェクト同士のメッセージを解説。別のプロジェクトに決定を伝え、質問し、仕事を渡せます。対象プラン、許可の選び方、会社での分け方をまとめます。
 - [Museネットワークとは?AI同士が予定を調整する使い方と注意点](https://aio.shiokonbu.com/ai/meta-muse-network/): Metaが2026年12月21日に始めたMuseネットワークを解説。自分のMuseと相手のMuseが予定の調整や連絡を代わりに進めます。日本で使えるか、共有する情報の決め方、会社で試すときの注意点をまとめます。
 - [ChatGPT for Marketingとは?販促を1つの会話で作る使い方](https://aio.shiokonbu.com/ai/chatgpt-for-marketing/): OpenAIが2026年12月18日に発表したChatGPT for Marketingを解説。ブランドの資料を覚えさせ、調査から広告・メール・動画・効果測定まで進めます。日本で使えるか、準備する資料と注意点も紹介。
