@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-23T20:39:19Z",
+ "checked": "2026-12-25T18:41:23Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -920,24 +920,6 @@
    "url": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
    "published": "2026-08-28T00:00:00Z",
    "summary": "In 2024, we introduced our site reputation policy to stop a practice where third-party content is published on a trusted website just to exploit that site's good reputation to rank higher in Search. This practice hurts search quality, and creates a bad experience for users.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "google-blog-search",
-   "source_name": "Google 公式ブログ(検索)",
-   "title": "3 new ways to plan and book travel in Search",
-   "url": "https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/",
-   "published": "2026-08-27T16:00:00Z",
-   "summary": "Book hotels and track airfares, plus view miles and rewards with AI Mode in Google Search.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "google-ads",
-   "source_name": "Google 公式ブログ(広告・コマース)",
-   "title": "Reach your audience in new ways with August’s Demand Gen Drop.",
-   "url": "https://blog.google/products/ads-commerce/demand-gen-drop-august-2026/",
-   "published": "2026-08-27T16:00:00Z",
-   "summary": "Drive high-quality leads and acquire customers with new messaging, travel, and creative features in YouTube’s August Demand Gen Drop.",
    "first_seen": "2026-11-09T09:45:34Z"
   }
  ]
