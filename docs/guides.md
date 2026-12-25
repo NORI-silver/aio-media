@@ -119,3 +119,4 @@ aio.shiokonbu.com の Search Console に表示回数がたまってきたら(目
 | 2026-12-15 | aio/btob-aio | GSC の検索語(btob aeo・btobのllmo対策・BtoB向けツールの長い相談)に合わせ、タイトルに LLMO・AEO を入れた。当サイトの4週間の実測、「AEO・LLMOはAIOとちがう?」「BtoBに合うツールや外注先は?」の質問と、違いの記事・計測ツール・費用相場へのリンクを追加 |
 | 2026-12-19 | aio/perplexity | 実際の検索語「perplexity ai とは」(平均8.7位・クリック0、11/19〜12/16)に合わせ、検索結果のタイトルと冒頭の定義に「Perplexity AI」を入れた |
 | 2026-12-22 | aio/aio-learning-resources | 検索語「aio 資格 学習 リソース」(llms.txt が7位・この記事は39位)に合わせ、タイトル・説明・見出しに「学習リソース」を入れ、「学習リソースは何から読めばいい?」の質問を追加 |
+| 2026-12-25 | aio/ai-citation-tracking | 検索語「ai overview 計測」(what-is-aio が7.9位で着地)に合わせ検索結果のタイトルを「AI Overviewsの計測方法…」に。Search Console の生成AIレポートのクリック数・CTR(12/1)・API(12/9)・クエリグループを反映し、古い「クリック数は見られない」を直した。「計測するには?」の質問を追加 |
