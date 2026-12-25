@@ -19,6 +19,14 @@ name = "HOST_LIMITER"
 namespace_id = "1002"
 simple = { limit = 20, period = 60 }
 
+# お問い合わせフォームの送信は1つのIPから1分に3回まで
+[[ratelimits]]
+name = "CONTACT_LIMITER"
+namespace_id = "1003"
+simple = { limit = 3, period = 60 }
+
+# お問い合わせの送り先(Apps Script の URL)は Secret「CONTACT_WEBHOOK」。ここには書かない
+
 # ニュースのプッシュ通知:宛先と鍵を保存する Durable Object(SQLite。無料プランで使える)
 [[durable_objects.bindings]]
 name = "PUSH_HUB"

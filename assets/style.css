@@ -549,3 +549,25 @@ td.ok{color:var(--ok)}td.ng{color:var(--ng);font-weight:700}td.warn{color:var(--
 .push-steps li{margin:4px 0}
 .push-note{margin:.6em 0 0;font-size:.88rem;color:var(--ink2);background:#fff;border-radius:var(--r-sm);padding:8px 12px}
 >>>>>>> origin/main
+
+/* ------------------------------------------------------------------
+   お問い合わせフォーム(/contact/、assets/contact.js)
+------------------------------------------------------------------ */
+.cf{border:1px solid var(--line);border-radius:var(--r);padding:20px;margin:24px 0;background:#fff;box-shadow:var(--shadow)}
+.cf-row{margin:0 0 16px}
+.cf-row>label{display:block;font-weight:700;color:var(--ink);margin:0 0 6px}
+.cf-req{display:inline-block;margin-left:8px;font-size:.72rem;font-weight:700;color:#fff;background:#d4373a;border-radius:4px;padding:1px 6px;vertical-align:2px}
+.cf input[type=text],.cf input[type=email],.cf select,.cf textarea{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:11px 12px;border:1.5px solid var(--line2);border-radius:10px;background:#fff;color:var(--fg)}
+.cf textarea{resize:vertical;min-height:160px;line-height:1.7}
+.cf input:focus,.cf select:focus,.cf textarea:focus{border-color:var(--brand);outline:3px solid #dbe5ff;outline-offset:0}
+.cf-help{margin:4px 0 0;font-size:.82rem;color:var(--muted)}
+.cf-agree{display:flex;gap:8px;align-items:flex-start;font-weight:400}
+.cf-agree input{width:20px;height:20px;margin:3px 0 0;flex:0 0 auto}
+.cf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cf-act{margin:8px 0 0}
+.cf-act .push-btn{min-width:180px}
+.cf-act .push-btn:disabled{opacity:.55;cursor:default}
+.cf-status{margin:10px 0 0;font-size:.92rem;min-height:1.4em}
+.cf-status.cf-err{color:#b3261e;font-weight:700}
+.cf-note{padding:14px 18px;border:1px dashed var(--line2);border-radius:var(--r);color:var(--muted)}
+.cf-done p{margin:6px 0}

@@ -10,8 +10,10 @@
 // - 他のサイトからのブラウザ呼び出しは CORS で断る(ALLOWED_ORIGINS)
 //
 // ニュースのプッシュ通知(/api/push/*)と5分ごとの新着確認は worker/src/push.js
+// お問い合わせフォーム(/api/contact)は worker/src/contact.js
 
 import { handlePush } from "./push.js";
+import { handleContact } from "./contact.js";
 export { PushHub } from "./push.js";
 
 const UA = "AIOCheckerBot/1.0 (+https://aio.shiokonbu.com/aio-checker/)";
@@ -67,6 +69,7 @@ export default {
       return new Response(null, { status: 204, headers: { ...cors, "Access-Control-Allow-Methods": "GET, POST", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400" } });
     }
     if (url.pathname.startsWith("/api/push/")) return handlePush(request, env, url, json, cors);
+    if (url.pathname === "/api/contact" || url.pathname === "/api/contact/status") return handleContact(request, env, url, json, cors);
     if (url.pathname === "/" || url.pathname === "/health") return json({ ok: true, page: SITE + "/aio-checker/" }, 200, cors);
     if (url.pathname !== "/api/check" || request.method !== "GET") return json({ error: "見つかりません" }, 404, cors);
 
