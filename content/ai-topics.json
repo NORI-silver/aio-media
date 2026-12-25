@@ -75,5 +75,13 @@
   "https://openai.com/index/animating-worlds/": "skipped:OpenAI の Animating worlds(12/23)。Voyager の選ばれた会社だけの先行利用で、会社の人がやることにつながらない",
   "http://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html": "skipped:Google Vids の資料から動画(12/10〜、Business Starter から)。日本語に対応しているか公式に書かれておらず、ログインしないと試せない。日本語対応が確かめられたら③枠の候補(地域の音声に東京の日本語あり=12/18)",
   "https://thenextweb.com/news/cloudflare-autonomous-waf-beta-ai-agent-attack-campaigns": "skipped:Cloudflare Autonomous WAF(12/22)。Enterprise の限定ベータで中小企業の仕事に直結しない",
-  "https://www.anthropic.com/news/piloting-a-speed-limit": "skipped:Anthropic の自己改善の速度制限の試行(12/21)。研究・安全の話で会社の人がやることにつながらない"
+  "https://www.anthropic.com/news/piloting-a-speed-limit": "skipped:Anthropic の自己改善の速度制限の試行(12/21)。研究・安全の話で会社の人がやることにつながらない",
+  "https://deploymentsafety.openai.com/sound": "written:ai/chatgpt-sound-generation",
+  "https://help.openai.com/ja-jp/articles/20001764-generating-sound-in-chatgpt-and-codex": "written:ai/chatgpt-sound-generation",
+  "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/": "written:ai/things-mcp-ai-todo",
+  "https://culturedcode.com/things/support/articles/8842121/": "written:ai/things-mcp-ai-todo",
+  "https://openai.com/index/surprising-agent-behavior-in-eim1/": "written:ai/ai-agent-long-tasks-eim1",
+  "https://www.unite.ai/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/": "skipped:アムステルダムの裁判所が Meta の AI メガネの販売停止を命令(12/24、報道)。オランダの裁判の話で、会社の人がやることにつながらない",
+  "https://www.thehindubusinessline.com/info-tech/elevenlabs-to-offer-33-million-credits-to-startups-partner-telangana-on-voice-ai/article71852652.ece": "skipped:ElevenLabs のスタートアップ向けクレジット(12/24、インドのテランガナ州との提携の報道)。インド向けで日本の対象が不明",
+  "https://thenextweb.com/news/google-ai-overviews-ads-intentional-discovery-gemini": "skipped:Google の AI の答えの中の新しい広告のテスト(WSJ の報道)。広告の仕様はニュース・広告の定期更新の担当"
 }
