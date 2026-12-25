@@ -236,5 +236,13 @@
   "https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html": "skipped:Google 広告の翻訳ツールの対応言語の追加。日本の広告主への影響が小さい。広告の定期更新(1/1)の候補",
   "https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html": "skipped:長く解約した広告アカウントは再開できないことがあるというヘルプの注記。広告の定期更新(1/1)で ads の記事に1行足す候補",
   "https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html": "skipped:AIが作った広告アセットの消し方のヘルプ。広告の定期更新(1/1)の候補",
-  "https://www.seroundtable.com/photos/google-winter-holiday-signage-42766.html": "skipped:季節の話題"
+  "https://www.seroundtable.com/photos/google-winter-holiday-signage-42766.html": "skipped:季節の話題",
+  "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html": "written:chatgpt-search-ranking-personalization(OpenAI ヘルプ「ChatGPT 検索のおすすめ、ランキング、パーソナライズ」日本語版で確認:関連性・情報の新しさ・検索意図、メモリ・位置情報・会話の流れ、パーソナライズなし。一次情報=ログインなしの ChatGPT で目的のちがう4質問の引用元23件(外注=支援会社6件、自分で=公式中心、重なり0〜3件、当サイト0件)、GA4 56日の chatgpt.com/openai(当サイト0・ペット167/432、入口は困りごとのガイド))",
+  "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization": "written:chatgpt-search-ranking-personalization",
+  "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html": "merged:news/search-console-mcp-server(12/24 Mueller 氏が Bluesky で「閉じられる」。日付なし。12/25 17:50 JST に initialize はまだ応答。社内の仕組みを MCP の上に作らない、を追記)",
+  "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html": "skipped:AI による概要の中の広告の説明文の表示の話。今日は ChatGPT 検索を優先。広告の定期更新(1/1)で公式を確認",
+  "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html": "skipped:ビジネスプロフィールの電話・メールの確認が早くなった件。今日は公式ヘルプで日本の対象を確かめていない。google-business-profile-new-closed-timing への追記候補",
+  "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html": "skipped:Merchant Center の画像サイズの FAQ。merchant-center-image-500px-2027 の記事の範囲で新しい期限なし",
+  "https://www.seroundtable.com/google-ads-dark-mode-42845.html": "skipped:Google 広告の管理画面のダークモード。成果に影響なし",
+  "https://www.seroundtable.com/bing-christmas-snow-globe-42848.html": "skipped:Bing のクリスマスの飾り。実務に影響なし"
 }
