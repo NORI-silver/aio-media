@@ -378,8 +378,14 @@ SHOTS = {
         marks=[(62, 526, 320, 596, "指紋・顔・画面ロックでログイン", (326, 545))]),
     "article-dates": dict(crop=(340, 60, 1100, 310), mask=[],
         marks=[(354, 270, 588, 300, "見える公開日・更新日", (600, 266))]),
+    # ChatGPT 検索の順位の決め方(news/chatgpt-search-ranking-personalization)。2026-12-25 Claude in Chrome で撮影(1568x753)
+    "openai-search-ranking-help": dict(crop=(460, 30, 950, 525), mask=[],
+        marks=[(466, 106, 944, 178, "質問を検索語に言いかえる", (700, 182)), (476, 250, 944, 372, "関連性・新しさ・検索意図", (735, 232)), (466, 384, 944, 428, "並び順は提携先の検索も影響", (466, 432))]),
+    "openai-search-memory-off": dict(crop=(460, 300, 950, 753), mask=[],
+        marks=[(470, 338, 944, 398, "設定→パーソナライズ→メモリ", (700, 300)), (470, 526, 944, 753, "メモリを切っても効く4つ", (700, 482))]),
+    "chatgpt-search-core-update-answer": dict(crop=(620, 40, 1110, 530), mask=[],
+        marks=[(886, 241, 956, 261, "引用元", (960, 230)), (630, 500, 795, 520, "出典はGoogle公式のページ", (800, 470))]),
 }
-
 
 def render(src, name, spec):
     im = Image.open(src).convert("RGB")
