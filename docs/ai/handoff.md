@@ -77,3 +77,4 @@
 - 2026-11-29 / Claude / 定期作業で aio/google-ai-mode を磨き直し(Search Console の会話調の検索語の実例・表示の確かめ方の質問) / 下のPR / 「AIO対策 費用・相場」で /cost/ の一覧ページが9〜10位に出ているが専用の記事がない(費用の記事を作るか Nori さんに相談)
 - 2026-11-22 / Claude / どのAIでも同じ作業ができるように docs/ai/ と GEMINI.md を用意 / このPR / —
 - 2026-12-12 / Claude / 広告の定期更新(11日の回):P-MAXのランディングページ画像の初期値オン(12/4)の手順、ChatGPT広告の事例の数字と89か国、AIの答えの中の広告の対象12か国と完全一致/フレーズ一致の条件 / 下のPR / 次回は21日。Meta の決算(2027年1月)・ChatGPT広告の日本の数字
+- 2026-12-25 / Claude / お問い合わせ・ご依頼フォーム(/contact/)を追加。Worker /api/contact → Apps Script → 運営者の Gmail。送り先アドレスは公開しない / 下のPR / Nori さんが Apps Script を置き、GitHub Secret CONTACT_WEBHOOK を入れて Deploy worker を動かすまでは「準備中」表示

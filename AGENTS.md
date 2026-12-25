@@ -34,6 +34,7 @@
 | `assets/` | CSS・ロゴ・診断ツールの画面(`checker.js`) |
 | `assets/og/` `tools/ogimage.py` `tools/fonts/` | 記事ごとのサムネイル(OGP画像 1200×630)。build.py がタイトルとカテゴリから自動で作る(変わったものだけ。指紋は `assets/og/manifest.json`)。og:image・twitter:image・Article の image に入る。`assets/og.png` はサイト全体用で、これも自動。フォントは BIZ UDPゴシック(SIL OFL) |
 | `assets/push.js` `worker/src/push.js` | ニュースのプッシュ通知。読者が「通知を受け取る」を押すと宛先を Worker に保存し、Worker が5分ごとに `/news/feed.xml` を見て新しいニュース記事を自動で送る(手で送る操作はいらない)。`/sw.js` `/manifest.webmanifest` `/news/feed.xml` は build.py が作る |
+| `content/pages/contact.md` `assets/contact.js` `worker/src/contact.js` `worker/contact-mail.gs` | お問い合わせ・お仕事のご依頼のフォーム(`/contact/`、2026-12-25 Nori さん「仕事の依頼を受けられるように」)。Worker が確かめて、運営者の Google アカウントの Apps Script(Secret `CONTACT_WEBHOOK`)経由で Gmail に届く。**送り先のアドレスはリポジトリ・サイトに書かない**(フォームだけ載せる、と Nori さんが決めた)。つなぎ方は `worker/README.md` |
 | `assets/img/screens/` `tools/screens.py` | 記事に入れる実際の画面の画像(赤枠つき)と、それを作る道具。本文には `{{screen:名前|キャプション}}` で入れる(`docs/writing.md`) |
 | ルートの `*.html` `*/index.html` `sitemap.xml` `feed.xml` `robots.txt` `llms*.txt` | **生成物。直接直さない**(build.py が上書きする) |
 

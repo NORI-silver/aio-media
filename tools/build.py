@@ -373,7 +373,7 @@ def foot():
 <p>{esc(SITE['tagline'])}。中小企業のマーケ担当者・SEO担当者向けに、一次情報と公式の資料をもとに解説します。</p></div>
 <nav class="ft-col" aria-label="テーマ"><p class="ft-h">テーマ</p><ul>{cats}</ul></nav>
 <nav class="ft-col" aria-label="ツールとサイト情報"><p class="ft-h">ツール</p><ul>{''.join(tools)}</ul>
-<p class="ft-h">サイトについて</p><ul><li><a href="/about/">運営者情報</a></li><li><a href="/editorial-policy/">編集方針</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/llms.txt">llms.txt</a> ・ <a href="/feed.xml">RSS</a> ・ <a href="/news/#notify">ニュース通知</a></li></ul></nav>
+<p class="ft-h">サイトについて</p><ul><li><a href="/about/">運営者情報</a></li><li><a href="/contact/">お問い合わせ・ご依頼</a></li><li><a href="/editorial-policy/">編集方針</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/llms.txt">llms.txt</a> ・ <a href="/feed.xml">RSS</a> ・ <a href="/news/#notify">ニュース通知</a></li></ul></nav>
 </div><div class="wrap ft-bottom"><p>© {year} {esc(SITE['publisher'])}</p></div></footer>
 </body>
 </html>
@@ -721,6 +721,30 @@ CHECKER_FORM = """<form class="checker" id="checker" data-api="{api}">
 """
 
 
+CONTACT_KINDS = ["AIO対策の支援", "広告運用の代行", "LP制作", "記事・取材について", "その他"]  # worker/src/contact.js の KINDS と同じ順・同じ文字
+
+
+def contact_form():
+    """お問い合わせフォーム(送信は assets/contact.js → Worker の /api/contact → 運営者の Gmail。送り先のアドレスはページに出さない)"""
+    if not checker_ready():
+        return '<p class="cf-note">お問い合わせフォームを準備中です。</p>'
+    kinds = "".join(f'<option value="{esc(k)}">{esc(k)}</option>' for k in CONTACT_KINDS)
+    req = '<span class="cf-req">必須</span>'
+    return (f'<form class="cf" id="contact-form" data-api="{esc(SITE["checker_api"].rstrip("/"))}" novalidate>'
+            f'<div class="cf-row"><label for="cf-kind">ご相談の種類{req}</label><select id="cf-kind" name="kind" required><option value="">選んでください</option>{kinds}</select></div>'
+            f'<div class="cf-row"><label for="cf-name">お名前{req}</label><input id="cf-name" name="name" type="text" autocomplete="name" maxlength="60" required></div>'
+            '<div class="cf-row"><label for="cf-company">会社名・屋号</label><input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="100"></div>'
+            f'<div class="cf-row"><label for="cf-email">メールアドレス{req}</label><input id="cf-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required><p class="cf-help">お返事はこのアドレスに送ります。</p></div>'
+            '<div class="cf-row"><label for="cf-url">サイトのURL</label><input id="cf-url" name="url" type="text" inputmode="url" autocomplete="url" maxlength="300" placeholder="https://example.com/"><p class="cf-help">ご相談のサイトがあれば。</p></div>'
+            f'<div class="cf-row"><label for="cf-message">お問い合わせの内容{req}</label><textarea id="cf-message" name="message" rows="8" maxlength="4000" required placeholder="例:自社サイトがAIの答えに出てこないので、何から直せばよいか相談したい。月の広告予算は○万円ほど。"></textarea></div>'
+            '<div class="cf-hp" aria-hidden="true"><label for="cf-website">この欄は空のままにしてください</label><input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>'
+            '<div class="cf-row"><label class="cf-agree"><input id="cf-agree" name="agree" type="checkbox" required> <span><a href="/privacy/#お問い合わせフォームについて">プライバシーポリシー</a>に同意して送る</span></label></div>'
+            '<p class="cf-act"><button type="submit" class="push-btn">送信する</button></p>'
+            '<p class="cf-status" id="cf-status" role="status" aria-live="polite"></p></form>'
+            '<noscript><p class="cf-note">フォームを使うには JavaScript を有効にしてください。</p></noscript>'
+            '<script src="/assets/contact.js" defer></script>\n')
+
+
 def build_page(p):
     body, _, faq = markdown(p["body"])
     bc_html, bc_ld = crumbs([(p["title"], p["path"])])
@@ -747,6 +771,9 @@ def build_page(p):
         mark = "<p>&lt;!--roadmap--&gt;</p>"  # 本文の <!--roadmap--> の行にステップ一覧を入れる
         body = body.replace(mark, roadmap_html()) if mark in body else roadmap_html() + body
         script = roadmap_data() + '<script src="/assets/progress.js" defer></script>\n'
+    elif tpl == "contact":
+        mark = "<p>&lt;!--contact--&gt;</p>"  # 本文の <!--contact--> の行にフォームを入れる
+        body = body.replace(mark, contact_form()) if mark in body else body + contact_form()
     if faq:
         lds.append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in faq]})
