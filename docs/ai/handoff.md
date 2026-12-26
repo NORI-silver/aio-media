@@ -2,6 +2,7 @@
 
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
+- 2026-12-26 / Claude / ai/ai-agent-long-tasks-eim1 の文章を読みやすく書き直し(長い文を分ける・用語の説明を足す。事実は同じ) / PR(この変更) / Nori さんが特定の一文を指していたら追って直す
 
 - 2026-12-25 / Claude / 毎日のニュース(12/25の回):news/chatgpt-search-ranking-personalization(OpenAI ヘルプ「ChatGPT 検索のおすすめ、ランキング、パーソナライズ」12/23ごろ公開・日本語版あり(機械翻訳):関連性・情報の新しさ・検索意図、会話の流れ・位置情報(IP推定も)・メモリで検索語が変わる、情報源パネルの並びは提携先の検索の順位も影響、EEA はメモリ初期オフ、一時チャットの「パーソナライズなし」。一次情報=ログインなしの ChatGPT で目的のちがう4質問の引用元23件:外注・費用=支援会社のサイト6件、同じ会話で「自分でやるなら」=公式中心6件(重なり0)、新しい会話で同じ質問=7件(重なり3)、最新のコアアップデート=公式3+海外記事1、当サイト0件。GA4 10/30〜12/24:当サイト chatgpt.com/openai 0、ペットのサイト 167/432、openai の入口は困りごとのガイド3本)。search-console-mcp-server に Mueller 氏「近いうちに閉じる」(12/24 Bluesky)の続報、aio/chatgpt-search に追記リンク。画面3枚は Claude in Chrome(Browser 1622。help.openai.com・chatgpt.com ログインなし) / 下のPR / 2027-01-25ごろ同じ4質問で引用元を数え直して表に追記。MCP が閉じたら search-console-mcp-server に追記。ビジネスプロフィールの確認の高速化・AI による概要の中の広告の説明文は未確認のまま見送り(広告の定期更新・GBP 記事の追記候補)
 - 2026-12-25 / Claude / 磨き直し(定期作業):aio/ai-citation-tracking を「AI Overviewsの計測方法」の語に。生成AIレポートのクリック数・CTR・API・クエリグループを反映(11月時点の古い記述を更新) / 下のPR / 1月に ai overview 計測 の着地ページが変わったか見る
