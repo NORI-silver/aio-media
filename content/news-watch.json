@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-25T18:41:23Z",
+ "checked": "2026-12-26T01:07:40Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -911,15 +911,6 @@
    "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
    "published": "2026-08-31T04:00:00Z",
    "summary": "ChatGPT Ads reaches $1 billion in annualized revenue run rate and expands globally, supporting broader access to AI through free and affordable options.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "google-search-central",
-   "source_name": "Google 検索セントラル ブログ",
-   "title": "Update to the Site Reputation Policy",
-   "url": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
-   "published": "2026-08-28T00:00:00Z",
-   "summary": "In 2024, we introduced our site reputation policy to stop a practice where third-party content is published on a trusted website just to exploit that site's good reputation to rank higher in Search. This practice hurts search quality, and creates a bad experience for users.",
    "first_seen": "2026-11-09T09:45:34Z"
   }
  ]
