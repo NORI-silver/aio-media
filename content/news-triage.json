@@ -211,7 +211,7 @@
   "https://ppc.land/google-drops-its-18-month-old-ai-search-help-page-as-mostly-outdated/": "skipped:古い AI 機能のヘルプを生成AIガイドにまとめた(12/2)。内容は既存記事(aio/google-ai-mode・glossary/llms-txt)で生成AIガイドを出典にしており、google-cloud-markdown-ai-crawlers でも使用",
   "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html": "written:ga4-ask-advisor-google-trends",
   "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/": "written:ga4-ask-advisor-google-trends",
-  "https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html": "skipped:Mueller の一般的な回答(スパム由来の404は多くを無視・レポートはリセット不可)。新しい作業なし。404の扱いは次の記事で使える",
+  "https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html": "written:search-console-404-triage(12/26 の深掘り。12/18 Mueller 氏の Bluesky「迷惑な404は多くを除外・リセット不可・アクセス解析と合わせて」を、運営者のドメインの404 208件の仕分けで確かめた:85%=176件はこの4か月表示0回で放置可、直すか考えるのはペットのサイトで消して表示のあった32件(表示2,517回・クリック51回)。公式=ページのインデックス登録レポートのヘルプ・HTTPステータスの影響(12/8更新)・2011年の公式ブログ・サイト移転(リダイレクト1年以上))",
   "https://www.seroundtable.com/google-ai-mode-previous-threads-42808.html": "skipped:AIモードの前の会話の判定の不具合を担当者が認めた話。サイト運営者の作業なし",
   "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html": "merged:news/google-cloud-markdown-ai-crawlers",
   "https://www.seroundtable.com/google-racist-ai-overview-42806.html": "skipped:AIによる概要の不適切な答えへの Google の説明。運営者の作業なし",
@@ -244,5 +244,14 @@
   "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html": "skipped:ビジネスプロフィールの電話・メールの確認が早くなった件。今日は公式ヘルプで日本の対象を確かめていない。google-business-profile-new-closed-timing への追記候補",
   "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html": "skipped:Merchant Center の画像サイズの FAQ。merchant-center-image-500px-2027 の記事の範囲で新しい期限なし",
   "https://www.seroundtable.com/google-ads-dark-mode-42845.html": "skipped:Google 広告の管理画面のダークモード。成果に影響なし",
-  "https://www.seroundtable.com/bing-christmas-snow-globe-42848.html": "skipped:Bing のクリスマスの飾り。実務に影響なし"
+  "https://www.seroundtable.com/bing-christmas-snow-globe-42848.html": "skipped:Bing のクリスマスの飾り。実務に影響なし",
+  "https://bsky.app/profile/johnmu.com/post/3n4wltrbsq22c": "written:search-console-404-triage",
+  "https://www.seroundtable.com/recap-12-24-2026-42846.html": "skipped:日々のまとめ記事(個別の話題は別に判断)",
+  "https://www.seroundtable.com/recap-12-25-2026-42858.html": "skipped:日々のまとめ記事(個別の話題は別に判断)",
+  "https://www.seroundtable.com/video-12-25-2026-42849.html": "skipped:週のまとめ動画(個別の話題は別に判断)",
+  "https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html": "skipped:担当者の年末の話題。実務に影響なし",
+  "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html": "skipped:Discover の「売りこみが多すぎるか」のアンケート(古い記事の再掲)。実務の作業なし",
+  "https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html": "skipped:Bing の表示テスト(古い記事の再掲)。実務に影響なし",
+  "https://www.seroundtable.com/bing-continue-exploring-42212.html": "skipped:Bing のトップの表示(古い記事の再掲)。実務に影響なし",
+  "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html": "skipped:Bing の表示テスト(古い記事の再掲)。実務に影響なし"
 }
