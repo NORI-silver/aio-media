@@ -83,5 +83,13 @@
   "https://openai.com/index/surprising-agent-behavior-in-eim1/": "written:ai/ai-agent-long-tasks-eim1",
   "https://www.unite.ai/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/": "skipped:アムステルダムの裁判所が Meta の AI メガネの販売停止を命令(12/24、報道)。オランダの裁判の話で、会社の人がやることにつながらない",
   "https://www.thehindubusinessline.com/info-tech/elevenlabs-to-offer-33-million-credits-to-startups-partner-telangana-on-voice-ai/article71852652.ece": "skipped:ElevenLabs のスタートアップ向けクレジット(12/24、インドのテランガナ州との提携の報道)。インド向けで日本の対象が不明",
-  "https://thenextweb.com/news/google-ai-overviews-ads-intentional-discovery-gemini": "skipped:Google の AI の答えの中の新しい広告のテスト(WSJ の報道)。広告の仕様はニュース・広告の定期更新の担当"
+  "https://thenextweb.com/news/google-ai-overviews-ads-intentional-discovery-gemini": "skipped:Google の AI の答えの中の新しい広告のテスト(WSJ の報道)。広告の仕様はニュース・広告の定期更新の担当",
+  "https://www.promptlayer.com/": "written:ai/promptlayer-api-key-leak",
+  "https://docs.google.com/document/d/16wFwo4O3GJU-HvmZ2vqo0UtzBjVEdu6rI_wLTUm_1Zs": "written:ai/promptlayer-api-key-leak",
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": "written:ai/google-ai-tips-japan",
+  "https://onelittleweb.com/data-studies/ai-tools-ranking-index/": "merged:aio/ai-search-share(OneLittleWeb の年間ランキング(12/8公開・12/23更新)。AIの利用の割合は aio/ai-search-share と重なるため新しい記事にせず追記。運営者のサイト全体の1年分の AI からの訪問も更新)",
+  "https://www.anthropic.com/research/oss-scanner-dec-2026": "skipped:Anthropic の OSS Scanner の結果(12/22)。オープンソースの開発者が申しこむ道具で、中小企業の会社の人がやることにつながらない。同じ日に Anthropic の話が多い",
+  "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause": "skipped:BBVA が AI エージェントに銀行のパスワードを渡すことを契約で禁止(2027-02-24から、報道)。BBVA の公式の発表が見つからず、スペインの銀行の話。日本の銀行の決まりが出たら ai/claude-browser-logins-codes に追記する候補",
+  "https://antigravity.google/blog/antigravity-mobile/": "skipped:Google Antigravity のスマホアプリ(12/21)。開発者向けの道具で、会社の人がやることにつながらない",
+  "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/": "merged:ai/google-ai-tips-japan(Vids の AI 動画 月25本・2027-01-31まで)"
 }
