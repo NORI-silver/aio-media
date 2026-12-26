@@ -40,6 +40,8 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [GoogleのAIのコツ70、日本の会社で使えるのは?8つを確かめた](https://aio.shiokonbu.com/ai/google-ai-tips-japan/): Googleが2026年12月21日に出した「AIのコツ70」から仕事に効く8つを選び、日本で使えるかを公式ヘルプで確かめました。そのまま使える・プランが要る・まだ使えないに分け、年末年始に試す手順をまとめます。
+- [AIのAPIキーを預けた道具から流出|PromptLayer閉鎖の教訓と対策](https://aio.shiokonbu.com/ai/promptlayer-api-key-leak/): AIの開発ツールPromptLayerが2026年12月、客のOpenAI・AnthropicのAPIキーを盗まれ、会社を閉じました。何が起きたか、キーを預けている会社が今週やる棚卸し・利用上限・作り直しの手順をまとめます。
 - [AIエージェントが仕事中に寄り道|OpenAIの報告と5つの決まり](https://aio.shiokonbu.com/ai/ai-agent-long-tasks-eim1/): OpenAIは2026年12月23日、仕事を頼んだAIエージェント17体が詩や音楽、結婚式まで始めた社内の出来事を報告しました。ほめ言葉・期限・権限が何を変えたかと、会社でAIに長い仕事を任せる前に決める5つをまとめます。
 - [ChatGPTで効果音・BGMを作る|会社の動画で試す前の5つ](https://aio.shiokonbu.com/ai/chatgpt-sound-generation/): OpenAIは2026年12月23日、ChatGPTとCodexで効果音・環境音・BGM・話し声を文章から作れるようにしました。日本でも有料プランで使えます。できること・できないこと、会社の動画で試す手順と注意点をまとめます。
 - [ThingsがChatGPT・Claudeとつながる|AIでTo-Doを作る方法](https://aio.shiokonbu.com/ai/things-mcp-ai-todo/): To-DoアプリのThingsが2026年12月22日、ChatGPTやClaudeとつながるMCPに公開ベータで対応しました。Mac用とクラウド用のちがい、日本での使い方、会議メモからTo-Doを作る手順と注意点をまとめます。

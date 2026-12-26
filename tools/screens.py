@@ -20,6 +20,19 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
+    # AIタブ 2026-12-26(ai/ai-tools-web-visits-2026・ai/promptlayer-api-key-leak・ai/google-ai-tips-japan)。Claude in Chrome(1568x753)。Google のヘルプは右上のアイコンを切る
+    "olw-top": dict(crop=(380, 46, 968, 470), mask=[],
+        marks=[(383, 105, 966, 153, "1位 ChatGPT・2位 Gemini", (390, 404)), (383, 190, 966, 215, "4位 Claude(+508%)", (680, 404))]),
+    "olw-country": dict(crop=(380, 44, 968, 500), mask=[],
+        marks=[(383, 300, 966, 326, "日本 +60.1%(10か国で最大)・2位は Gemini", (390, 396))]),
+    "promptlayer-closing": dict(crop=(550, 10, 1018, 720), mask=[],
+        marks=[(558, 100, 1008, 248, "12/18〜19 に客の API キーが盗まれ、会社を閉じる", (560, 52)), (562, 350, 1006, 444, "各社でキーを無効にして作り直す", (562, 452)), (560, 530, 1006, 615, "通知メールは3通", (760, 618))]),
+    "openai-key-safety": dict(crop=(460, 40, 945, 400), mask=[],
+        marks=[(466, 108, 940, 165, "月の利用額の上限+ハードリミット", (640, 168)), (486, 322, 940, 352, "漏れたら API Keys のページですぐ作り直す", (520, 358))]),
+    "sheets-ai-help-350": dict(crop=(100, 140, 580, 330), mask=[],
+        marks=[(120, 256, 548, 300, "選んだ最初の350個のセルだけ", (300, 306))]),
+    "google-tips-blog": dict(crop=(580, 32, 990, 700), mask=[],
+        marks=[(586, 130, 980, 195, "シートは3,000セルまで", (700, 196)), (586, 412, 980, 492, "Gmail の AI 検索", (760, 392)), (586, 600, 980, 682, "Vids は1月31日まで月25本", (620, 680))]),
     # AIタブ 2026-12-25(ai/chatgpt-sound-generation・ai/things-mcp-ai-todo・ai/ai-agent-long-tasks-eim1)。すべて Claude in Chrome(1440x778、未ログイン)
     "sound-help-terms": dict(crop=(190, 40, 1000, 420), mask=[],
         marks=[(204, 260, 978, 360, "すべての有料プラン・世界中・Work で推論高め", (520, 200)), (204, 380, 704, 408, "API ではまだ使えない", (720, 380))]),
