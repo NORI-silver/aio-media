@@ -126,7 +126,7 @@
   "https://blog.google/products-and-platforms/platforms/google-tv/google-tv-annual-recap-2026/": "skipped:Google TV の年間まとめ。検索・広告に関係なし",
   "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026-47prefectures/": "skipped:都道府県別の検索ランキング。話題のまとめで実務への影響なし",
   "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026/": "skipped:2026年の検索ランキング。話題のまとめで実務への影響なし",
-  "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/": "skipped:2026年の検索の使われ方の振り返り。新しい仕様・機能の発表なし",
+  "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/": "written:google-longer-queries-search-console(12/27 に深掘りで記事化。公式=リード氏のブログ(15語超が3倍・AIモードの続きの質問2倍以上)、2022年の匿名化クエリの説明(2〜3か月で数十人未満は表に出ない)、正規表現フィルタ(RE2)、生成AIガイド(言いかえごとのページは大量生成の不正使用)。一次情報=ペットのサイトの質問の形の検索語 28日129種類・219表示・1クリック、?つきは2週間で53→112表示(全体は1.2倍)、当サイトの型どおりの質問 22種類・98表示・0クリック・平均6.5位)",
   "https://blog.google/products-and-platforms/products/search/year-in-search-2026/": "skipped:Year in Search 2026。話題のまとめ",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "skipped:検索の画像生成モデルの更新。サイト運営者の作業なし",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "skipped:GA4 の Ask Advisor で年間の振り返り。宣伝寄りで新しい仕様の変更なし",
@@ -146,7 +146,7 @@
   "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html": "skipped:Google 社員が個別サイトに送った Search Console のメッセージの紹介。新しい仕様・文書の変更なし(403 の扱いは robots-txt-error-handling-2026-12 で触れた範囲)",
   "https://www.seroundtable.com/google-ads-to-gemini-42692.html": "skipped:Gemini アプリへの広告の予定の報道。日本での提供時期・公式の詳細が未確認。次の広告の定期更新で確認",
   "https://www.seroundtable.com/google-reinventing-search-ads-42720.html": "skipped:Google 幹部の発言の報道(検索広告の作り直し)。具体的な仕様変更なし。次の広告の定期更新で確認",
-  "https://www.seroundtable.com/google-search-trends-2026-42723.html": "skipped:2026年の検索トレンドのまとめ。実務の作業なし",
+  "https://www.seroundtable.com/google-search-trends-2026-42723.html": "written:google-longer-queries-search-console(12/27 に深掘りで記事化。公式=リード氏のブログ(15語超が3倍・AIモードの続きの質問2倍以上)、2022年の匿名化クエリの説明(2〜3か月で数十人未満は表に出ない)、正規表現フィルタ(RE2)、生成AIガイド(言いかえごとのページは大量生成の不正使用)。一次情報=ペットのサイトの質問の形の検索語 28日129種類・219表示・1クリック、?つきは2週間で53→112表示(全体は1.2倍)、当サイトの型どおりの質問 22種類・98表示・0クリック・平均6.5位)",
   "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html": "skipped:Search Central Live のスライドの報道(Discover の大量生成対策)。公式文書なし、2月の Discover コアアップデートの説明と同じ趣旨",
   "https://www.seroundtable.com/nano-banana-3-google-search-42707.html": "skipped:検索・Lens の画像生成モデルの更新。サイト運営者の作業なし",
   "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html": "skipped:Search Console の指名検索の分類の精度改善。設定・作業なし",
@@ -250,8 +250,9 @@
   "https://www.seroundtable.com/recap-12-25-2026-42858.html": "skipped:日々のまとめ記事(個別の話題は別に判断)",
   "https://www.seroundtable.com/video-12-25-2026-42849.html": "skipped:週のまとめ動画(個別の話題は別に判断)",
   "https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html": "skipped:担当者の年末の話題。実務に影響なし",
-  "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html": "skipped:Discover の「売りこみが多すぎるか」のアンケート(古い記事の再掲)。実務の作業なし",
-  "https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html": "skipped:Bing の表示テスト(古い記事の再掲)。実務に影響なし",
-  "https://www.seroundtable.com/bing-continue-exploring-42212.html": "skipped:Bing のトップの表示(古い記事の再掲)。実務に影響なし",
-  "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html": "skipped:Bing の表示テスト(古い記事の再掲)。実務に影響なし"
+  "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html": "skipped:Discover の「売りこみが強すぎる?」アンケート(5月ごろからのもの、Google の説明なし)。運営者の作業なし",
+  "https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html": "skipped:Bing の説明文の点線のテスト。実務に影響なし",
+  "https://www.seroundtable.com/bing-continue-exploring-42212.html": "skipped:Bing のトップページの「続きを探す」の欄。実務に影響なし",
+  "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html": "skipped:Bing の表示テスト(古い記事の再掲)。実務に影響なし",
+  "https://blog.google/products-and-platforms/products/search/how-people-searched-in-new-ways-in-2026/": "written:google-longer-queries-search-console(12/27 に深掘りで記事化。公式=リード氏のブログ(15語超が3倍・AIモードの続きの質問2倍以上)、2022年の匿名化クエリの説明(2〜3か月で数十人未満は表に出ない)、正規表現フィルタ(RE2)、生成AIガイド(言いかえごとのページは大量生成の不正使用)。一次情報=ペットのサイトの質問の形の検索語 28日129種類・219表示・1クリック、?つきは2週間で53→112表示(全体は1.2倍)、当サイトの型どおりの質問 22種類・98表示・0クリック・平均6.5位)"
 }
