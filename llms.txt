@@ -40,6 +40,9 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [AIで作った社内アプリは公開前に5つの点検|AIに渡す直し方つき](https://aio.shiokonbu.com/ai/ai-built-app-security-checks/): AIのアプリ作成サービスで作った社内アプリは、ログイン画面があっても中身が丸見えのことがあります。セキュリティ会社が12月22日に出した5つの点検を、ド素人でもできる手順にし、当サイトで試した結果とAIへの直し方の頼み方をまとめます。
+- [ChatGPTのIntel Mac対応は1月15日まで|会社でやる5つ](https://aio.shiokonbu.com/ai/chatgpt-intel-mac-classic-end/): OpenAIは2027年1月15日にIntel搭載MacのChatGPTアプリとCodexの公式サポートを終え、1月30日にはChatGPT Classicも終わります。Macの見分け方と会社でやる5つをまとめます。
+- [Museが日本の7社と連携|freee・STORESで会社がやること](https://aio.shiokonbu.com/ai/muse-japan-partners-freee-stores/): Metaは12月23日、AIエージェント「Muse」とfreee・STORESなど日本の7サービスの連携を発表しました。各社の発表で、できること・使える時期・注意点を確かめ、お店と個人事業主が今やることをまとめます。
 - [GoogleのAIのコツ70、日本の会社で使えるのは?8つを確かめた](https://aio.shiokonbu.com/ai/google-ai-tips-japan/): Googleが2026年12月21日に出した「AIのコツ70」から仕事に効く8つを選び、日本で使えるかを公式ヘルプで確かめました。そのまま使える・プランが要る・まだ使えないに分け、年末年始に試す手順をまとめます。
 - [AIのAPIキーを預けた道具から流出|PromptLayer閉鎖の教訓と対策](https://aio.shiokonbu.com/ai/promptlayer-api-key-leak/): AIの開発ツールPromptLayerが2026年12月、客のOpenAI・AnthropicのAPIキーを盗まれ、会社を閉じました。何が起きたか、キーを預けている会社が今週やる棚卸し・利用上限・作り直しの手順をまとめます。
 - [AIエージェントが仕事中に寄り道|OpenAIの報告と5つの決まり](https://aio.shiokonbu.com/ai/ai-agent-long-tasks-eim1/): OpenAIは2026年12月23日、仕事を頼んだAIエージェント17体が詩や音楽、結婚式まで始めた社内の出来事を報告しました。ほめ言葉・期限・権限が何を変えたかと、会社でAIに長い仕事を任せる前に決める5つをまとめます。
