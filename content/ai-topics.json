@@ -91,5 +91,17 @@
   "https://www.anthropic.com/research/oss-scanner-dec-2026": "skipped:Anthropic の OSS Scanner の結果(12/22)。オープンソースの開発者が申しこむ道具で、中小企業の会社の人がやることにつながらない。同じ日に Anthropic の話が多い",
   "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause": "skipped:BBVA が AI エージェントに銀行のパスワードを渡すことを契約で禁止(2027-02-24から、報道)。BBVA の公式の発表が見つからず、スペインの銀行の話。日本の銀行の決まりが出たら ai/claude-browser-logins-codes に追記する候補",
   "https://antigravity.google/blog/antigravity-mobile/": "skipped:Google Antigravity のスマホアプリ(12/21)。開発者向けの道具で、会社の人がやることにつながらない",
-  "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/": "merged:ai/google-ai-tips-japan(Vids の AI 動画 月25本・2027-01-31まで)"
+  "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/": "merged:ai/google-ai-tips-japan(Vids の AI 動画 月25本・2027-01-31まで)",
+  "https://help.openai.com/ja-jp/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex": "written:ai/chatgpt-intel-mac-classic-end",
+  "https://help.openai.com/ja-jp/articles/20001276-moving-to-the-new-chatgpt-desktop-app": "written:ai/chatgpt-intel-mac-classic-end",
+  "https://about.fb.com/ja/news/2026/12/meet-your-muse-and-new-connectors/": "written:ai/muse-japan-partners-freee-stores",
+  "https://prtimes.jp/main/html/rd/p/000002205.000006428.html": "written:ai/muse-japan-partners-freee-stores",
+  "https://prtimes.jp/main/html/rd/p/000000303.000031375.html": "written:ai/muse-japan-partners-freee-stores",
+  "https://prtimes.jp/main/html/rd/p/000000403.000015664.html": "written:ai/muse-japan-partners-freee-stores",
+  "https://timetreeapp.com/intl/ja/newsroom/2026-12-18/supporting-ai-assistants": "written:ai/muse-japan-partners-freee-stores",
+  "https://www.jpai.or.jp/personal-ai-agenda": "merged:ai/muse-japan-partners-freee-stores(JPAIF のパーソナルAI白書2026(12/25)。AIの買い物代行の責任の分け方・本人確認・エージェントを欺く行為の禁止の提言案と、日本の消費者調査の数字を Muse の記事の上級の章に入れた)",
+  "https://blog.claroc.io/ai-built-app-checks/": "written:ai/ai-built-app-security-checks",
+  "https://blog.claroc.io/israeli-id-numbers-ai-built-apps/": "skipped:Claroc の AI で作ったアプリ約1,500件のログインの穴の調査(12/24ごろ、ai.info の報道)。12/27時点で元の記事が404で数字を確かめられないため、ai/ai-built-app-security-checks では使わず、消えたことだけ書いた",
+  "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/": "skipped:PaperCut NG/MF への AI を使った攻撃と12/29(日本時間12/29朝)の更新予告。印刷サーバーを管理する IT 担当向けで、当サイトの読者(マーケ担当・経営者)の仕事から遠い。公式ページは開いていない",
+  "https://ai.info/news/actively-ai-act-1-sales-model-partner-testing": "skipped:Actively AI の営業向けモデル ACT-1(12/26)。提携先だけのテストで、会社の人がやることにつながらない"
 }
