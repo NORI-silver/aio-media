@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-26T01:07:40Z",
+ "checked": "2026-12-28T22:23:16Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -49,6 +49,15 @@
   }
  },
  "items": [
+  {
+   "source": "google-blog-search",
+   "source_name": "Google 公式ブログ(検索)",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "published": "2026-12-28T16:00:00Z",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "first_seen": "2026-12-28T22:23:16Z"
+  },
   {
    "source": "google-blog-search",
    "source_name": "Google 公式ブログ(検索)",
