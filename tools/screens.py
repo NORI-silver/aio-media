@@ -20,6 +20,15 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
+    # AIタブ 2026-12-28(ai/claude-3d-builds・ai/ai-model-shutdowns-january-2027)。クラウドの Playwright(1000x800、未ログイン)。ヘルプは CSS を足して文字だけ表示
+    "claude-3d-changelog": dict(crop=(30, 170, 900, 845), mask=[],
+        marks=[(40, 620, 860, 690, "始め方", (700, 588)), (40, 715, 860, 805, "対象のプラン", (600, 810))]),
+    "claude-3d-help-plan": dict(crop=(110, 50, 890, 378), mask=[],
+        marks=[(115, 186, 885, 272, "対象のプランと端末", (400, 160)), (115, 288, 885, 340, "先にオンにする設定", (440, 346))]),
+    "claude-3d-help-export": dict(crop=(110, 2500, 890, 2975), mask=[],
+        marks=[(115, 2620, 650, 2880, "3つの形式", (662, 2640)), (115, 2895, 885, 2960, "STEP は形だけ", (662, 2840))]),
+    "claude-model-deprecations-ja": dict(crop=(270, 140, 945, 790), mask=[],
+        marks=[(285, 205, 925, 262, "予定日を過ぎても動いている", (600, 372)), (282, 540, 928, 636, "1月22日に廃止", (640, 456))]),
     # AIタブ 2026-12-27(ai/chatgpt-intel-mac-classic-end・ai/muse-japan-partners-freee-stores・ai/ai-built-app-security-checks)。Claude in Chrome(1568x753、未ログイン)。カーソルは右はしに逃がした
     "openai-intel-overview": dict(crop=(460, 100, 1150, 725), mask=[],
         marks=[(466, 378, 940, 424, "1月15日に終了", (948, 385)), (466, 536, 940, 594, "Intel は移行が必要", (948, 548)), (466, 646, 940, 676, "チャットはウェブ版で", (948, 645))]),

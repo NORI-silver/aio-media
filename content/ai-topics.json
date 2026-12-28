@@ -54,7 +54,7 @@
   "https://claude.com/changelog/structured-outputs-v2": "written:ai/claude-opus-5-6-sonnet-5-6",
   "https://openai.com/index/market-beyond-your-means/": "written:ai/chatgpt-for-marketing",
   "https://openai.com/ja-JP/business/plugins/marketing/": "written:ai/chatgpt-for-marketing",
-  "https://claude.com/changelog/design-3d-parts-in-claude": "skipped:Claude 3D Builds(12/21 ベータ)。同じ日に Anthropic 2本になるため見送り。ものづくりの会社向けに書くなら候補",
+  "https://claude.com/changelog/design-3d-parts-in-claude": "written:ai/claude-3d-builds",
   "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools": "skipped:Adobe の AI エージェント向けの道具(12/16)。大企業向けの CX Enterprise だけで提供時期・地域が書かれていない。Cyber Monday の数字はAIO記事の更新に使える",
   "https://axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy": "skipped:Meta Muse の Interests(広告への利用)。公式の発表ページが見つからず、広告に使う開始日が報道で食いちがう(1/19 と 3/31)",
   "https://www.globenewswire.com/news-release/2026/12/18/3424210/0/en/vicevox-announces-social-media-management-for-ai-agents-claude-chatgpt-and-other-ai-assistants-answer-comments-and-dms-from-a-brand-s-own-accounts.html": "skipped:ViceVox(12/18、SNSのコメント・DMにAIが返信)。プレスリリースのみで日本語・日本の対応が不明",
@@ -103,5 +103,14 @@
   "https://blog.claroc.io/ai-built-app-checks/": "written:ai/ai-built-app-security-checks",
   "https://blog.claroc.io/israeli-id-numbers-ai-built-apps/": "skipped:Claroc の AI で作ったアプリ約1,500件のログインの穴の調査(12/24ごろ、ai.info の報道)。12/27時点で元の記事が404で数字を確かめられないため、ai/ai-built-app-security-checks では使わず、消えたことだけ書いた",
   "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/": "skipped:PaperCut NG/MF への AI を使った攻撃と12/29(日本時間12/29朝)の更新予告。印刷サーバーを管理する IT 担当向けで、当サイトの読者(マーケ担当・経営者)の仕事から遠い。公式ページは開いていない",
-  "https://ai.info/news/actively-ai-act-1-sales-model-partner-testing": "skipped:Actively AI の営業向けモデル ACT-1(12/26)。提携先だけのテストで、会社の人がやることにつながらない"
+  "https://ai.info/news/actively-ai-act-1-sales-model-partner-testing": "skipped:Actively AI の営業向けモデル ACT-1(12/26)。提携先だけのテストで、会社の人がやることにつながらない",
+  "https://support.claude.com/ja/articles/19151300": "written:ai/claude-3d-builds",
+  "https://developers.openai.com/api/docs/deprecations": "written:ai/ai-model-shutdowns-january-2027",
+  "https://platform.claude.com/docs/ja/about-claude/model-deprecations": "written:ai/ai-model-shutdowns-january-2027",
+  "https://flyingcaps.com/blog/ai-model-shutdowns-dec-2026-jan-2027": "written:ai/ai-model-shutdowns-january-2027(12/1 のまとめ記事。公式と代わりのモデルが2か所ちがう=12/21 の Opus/Sonnet 5.6 で公式の案内が変わったため)",
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": "skipped:Gemini の暗号解読への手助けの制限(12/27)。安全の話で、会社の人がやることにつながらない",
+  "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users": "skipped:Claude のログイン保存のベータ(米国の Pro・Max・Ultra)。12/20 の ai/claude-browser-logins-codes で扱いずみ",
+  "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft": "skipped:McKinsey の CFO が AI を多く使う社員に使用を減らすよう電話(FT の報道、12/27)。公式の発表がなく、数字を確かめられない",
+  "https://www.thedailystar.net/news/technology/news/ai-chatbots-abandon-safe-medical-advice-under-pressure-research-4371076": "skipped:Science の研究「13のAIが押し返されると安全な医療の助言を撤回」(12/27、報道)。論文のページ(science.org)を開けず、当サイトで試す手段(ChatGPT をログインなしで開くブラウザ)もこの回はつながらなかった。次の回の候補",
+  "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin": "skipped:中国の決済会社50社超へのAIを使ったとされる攻撃(12/24〜、Caixin・Bloomberg の報道)。公式の発表がなく、日本の会社がやることは過去のセキュリティ記事と重なる"
 }
