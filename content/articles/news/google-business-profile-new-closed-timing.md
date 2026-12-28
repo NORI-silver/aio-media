@@ -20,7 +20,7 @@ summary: Google ビジネスプロフィールは、新しく作ってオーナ�
 
 **Google は2026年12月、ビジネスプロフィールの英語版ヘルプに2つの文を書き足しました。** 1つは「新しいプロフィールや、最近オーナー確認したプロフィールが、検索結果に安定して出るまで最長30日かかることがある」、もう1つは「閉業のマークを付けたり削除したりしても、Google 検索やマップからすぐに消えるとは限らない」です。前の文は海外メディアの Search Engine Roundtable が12月17日に報じたもので(海外メディアの報道で確認)、後の文は Google の英語版ヘルプで確かめました([Request removal of a Business Profile](https://support.google.com/business/answer/16043467?hl=en)、2026年12月19日に確認)。日本語版のヘルプには、まだ後の文がありません(同じ日に確認)。
 
-お店が検索に出るしくみの全体は「[中小企業のSEO](/seo/small-business-seo/)」で説明しています。
+お店が検索に出るしくみの全体は「[中小企業のSEO](/seo/small-business-seo/)」で説明しています。プロフィールが止められたとき(停止)の手順は「[ビジネスプロフィール停止が年末に急増](/news/google-business-profile-suspensions-december-2026/)」にまとめました。
 
 ## 何が書き足された? [初級]
 
