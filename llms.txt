@@ -28,7 +28,7 @@
 - [BtoBのAIO対策(LLMO・AEO)|買い手の94%がAIを使う今やること](https://aio.shiokonbu.com/aio/btob-aio/): BtoB(法人向け)企業がAIO対策をするメリットを、海外の調査(Forrester・Responsive)で解説します。法人の買い手の94%がAIを使い、業者探しの最初の候補がAIで決まる流れと、BtoB企業が今からやる5つを紹介します。
 - [アメリカのAI検索の最新動向と事例2026|数字で見る日本の少し先](https://aio.shiokonbu.com/aio/us-ai-search-cases/): 2026年にアメリカで始まったAI検索の動き(AIモードの予約・買い物、ChatGPTの広告、MetaのMuse)と、AIから小売サイトへの訪問が約8倍になった事例を、日本で使えるかの一覧と公式の数字でまとめます。
 - [ChatGPT検索に表示・引用されるには?やること5つと公式の条件](https://aio.shiokonbu.com/aio/chatgpt-search/): ChatGPT検索に自分のサイトを出す条件を、OpenAI公式の説明で確かめて解説します。OAI-SearchBotの許可、noindexの注意、GA4での確かめ方、実際の流入データまで紹介します。
-- [LLMO対策のやり方チェックリスト|やる10項目とやらなくていい5つ](https://aio.shiokonbu.com/aio/llmo-checklist/): LLMO対策のやり方を、確かめ方つきのチェックリスト10項目にまとめました。Googleが2026年7月のガイドで「無視してよい」と書いた5つと、当サイトで診断ツールを試した結果も紹介します。
+- [LLMO対策のやり方チェックリスト|やる10項目とやらなくていい5つ](https://aio.shiokonbu.com/aio/llmo-checklist/): AIO対策・LLMO対策のやり方を、確かめ方つきのチェックリスト10項目にまとめました。Googleが2026年7月のガイドで「無視してよい」と書いた5つと、当サイトで診断ツールを試した結果も紹介します。
 - [AIモードとは?AI Overviewsとの違いとサイト側の対策](https://aio.shiokonbu.com/aio/google-ai-mode/): GoogleのAIモードは、長い質問に会話で答え、出典リンクを出す検索の画面です。しくみ、自分のページを出す4つの条件、Search Consoleでの数え方と除外の設定を公式情報で解説します。
 - [AIに引用されているか確認する方法と無料ツール|AI Overviews](https://aio.shiokonbu.com/aio/ai-citation-tracking/): 自社サイトがAI Overviews・ChatGPT・Perplexityに引用されているかを確認する方法と無料ツールを解説。Search ConsoleとBingのAIレポート、質問リストと記録表、GA4の見方も紹介。
 - [AIクローラーのrobots.txt設定|GPTBotなどの許可とブロック方法](https://aio.shiokonbu.com/aio/ai-crawler-robots-txt/): GPTBot・OAI-SearchBot・ClaudeBot・PerplexityBotなどAIのボットの役割と、robots.txtで許可・おことわりする書き方を、入口の張り紙のたとえと図でやさしく解説します。
