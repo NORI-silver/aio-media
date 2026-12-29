@@ -258,5 +258,14 @@
   "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html": "written:google-business-profile-suspensions-december-2026(12/23ごろから米国でビジネスプロフィールの停止が急増の報告(Google の説明なし・12/28時点)。住所を表示したコワーキング・バーチャルオフィスに多い。公式=ガイドライン(バーチャルオフィス不可・コワーキングは看板+常駐スタッフ)・再審査請求(1回のみ・最長5営業日・証拠の書類)・停止の修正(重複を作らない・アカウント制限が先・追加の審査)。一次情報=公式ヘルプ3ページの日英読みくらべ(日数は片方だけ・日本語版はAI翻訳・10件「超える/以上」のゆれ)と、過去の停止の波4回の比較)",
   "https://www.seroundtable.com/google-business-profiles-appeals-form-simplified-42593.html": "merged:news/google-business-profile-suspensions-december-2026(11月に再審査請求が1枚の入力画面に。12/28 の停止の記事の中で触れた)",
   "https://searchengineland.com/google-tests-detailed-ad-summaries-in-ai-overviews-504993": "skipped:AI による概要の中の広告の詳しい要約のテスト(米国のテスト・報道のみ)。広告の定期更新(1/1)の候補",
-  "https://searchengineland.com/google-ads-introduces-dark-mode-to-its-web-interface-504998": "skipped:Google 広告の管理画面のダークモード。成果に影響なし"
+  "https://searchengineland.com/google-ads-introduces-dark-mode-to-its-web-interface-504998": "skipped:Google 広告の管理画面のダークモード。成果に影響なし",
+  "https://www.seroundtable.com/tools-affiliate-content-problem-42856.html": "written:google-tools-over-mass-articles(12/24 ミューラー氏が r/SEO で、公開2か月・900ページ中400登録のアフィリエイトサイトに「1回の指示で作れるページは載せる理由が少ない」「使われて紹介される道具を少なく、よく」と回答、追記で「ありふれた計算機は不要・500より5」(SEJ 12/24・SER 12/28 の報道で確認。Reddit はこの環境から開けず)。公式=役に立つコンテンツのガイド(12/9更新)・スパムポリシーの大量生成(12/7更新)。一次情報=当サイトの診断ツールが28日間の表示565回でサイト約2,600回の約2割・記事128本の最大287回、ただしクリック0・短い語は60〜70位、GA4 aio_check 55回のうち37回は直接の3日分(運営の確認の可能性)・12/21 l.meta.ai から1人6回)",
+  "https://searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/": "written:google-tools-over-mass-articles",
+  "https://www.seroundtable.com/google-image-traffic-drop-site-quality-42861.html": "skipped:2月24日から画像検索の表示が消えたサイトの話(Google は「サイト全体の質を」・既知の問題かは不明)。Chrome が未接続で当サイト・pet の画像検索の数字を画面で確かめられず今日は見送り。pet の画像検索の表示を見られる回に深掘り候補",
+  "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html": "skipped:LinkedIn の会社ページの順位が落ちた報告。記事の本文を開けず、Google の説明もなし。実務への影響は小さい",
+  "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html": "skipped:2026年の更新のまとめの図。news/seo-aio-2026-review で扱いずみ",
+  "https://www.seroundtable.com/google-ads-unicode-42857.html": "skipped:広告の見出しに特殊な文字が入った例。実務への影響なし",
+  "https://www.seroundtable.com/google-new-years-2027-fireworks-42867.html": "skipped:季節の話題",
+  "https://www.seroundtable.com/recap-12-28-2026-42866.html": "skipped:日々のまとめ記事(個別の話題は別に判断)",
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": "skipped:新年の目標に検索を使う6つのコツ(利用者向けの紹介)。運営者の作業なし"
 }
