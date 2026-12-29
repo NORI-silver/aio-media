@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-28T22:23:16Z",
+ "checked": "2026-12-29T06:59:35Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -911,15 +911,6 @@
    "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-measurement-stack/",
    "published": "2026-09-02T17:00:00Z",
    "summary": "In this Ads Decoded episode, we discuss how to assess marketing campaigns with attribution, incrementality, and media mix models.",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "openai-news",
-   "source_name": "OpenAI News",
-   "title": "A milestone in expanding access to AI",
-   "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
-   "published": "2026-08-31T04:00:00Z",
-   "summary": "ChatGPT Ads reaches $1 billion in annualized revenue run rate and expands globally, supporting broader access to AI through free and affordable options.",
    "first_seen": "2026-11-09T09:45:34Z"
   }
  ]
