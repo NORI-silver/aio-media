@@ -112,5 +112,17 @@
   "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users": "skipped:Claude のログイン保存のベータ(米国の Pro・Max・Ultra)。12/20 の ai/claude-browser-logins-codes で扱いずみ",
   "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft": "skipped:McKinsey の CFO が AI を多く使う社員に使用を減らすよう電話(FT の報道、12/27)。公式の発表がなく、数字を確かめられない",
   "https://www.thedailystar.net/news/technology/news/ai-chatbots-abandon-safe-medical-advice-under-pressure-research-4371076": "skipped:Science の研究「13のAIが押し返されると安全な医療の助言を撤回」(12/27、報道)。論文のページ(science.org)を開けず、当サイトで試す手段(ChatGPT をログインなしで開くブラウザ)もこの回はつながらなかった。次の回の候補",
-  "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin": "skipped:中国の決済会社50社超へのAIを使ったとされる攻撃(12/24〜、Caixin・Bloomberg の報道)。公式の発表がなく、日本の会社がやることは過去のセキュリティ記事と重なる"
+  "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin": "skipped:中国の決済会社50社超へのAIを使ったとされる攻撃(12/24〜、Caixin・Bloomberg の報道)。公式の発表がなく、日本の会社がやることは過去のセキュリティ記事と重なる",
+  "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md": "written:ai/claude-desktop-hidden-device-check",
+  "https://claude.com/docs/cowork/changelog#v20-3155-2": "written:ai/claude-desktop-hidden-device-check",
+  "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174": "written:ai/claude-desktop-hidden-device-check(担当者 Osmani 氏の X の投稿の引用元。Anthropic の正式な文書は12/29時点でなし)",
+  "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272": "written:ai/muse-terms-germany-warning",
+  "https://muse.ai/terms": "written:ai/muse-terms-germany-warning",
+  "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning": "written:ai/muse-terms-germany-warning",
+  "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446": "skipped:Codex Cloud で iPhone・iPad アプリをブラウザでプレビュー(12/28、Plus・Pro・Business)。OpenAI のヘルプ(using-codex-cloud)と説明書に iPhone の記述がまだなく、投稿者が OpenAI の人か書かれていない。開発者向けでもある。公式のヘルプに載ったら③枠の候補",
+  "https://arxiv.org/abs/2612.35119": "skipped:Senior SWE-bench(12/21、短い指示ではAIのコードの正しさ・質が下がる)。論文の本文を開けず(取得の上限)、数字の細部を確かめられなかった。EvolvingResearch(2612.41016)と合わせて「AIへの頼み方」の③枠の候補",
+  "https://arxiv.org/abs/2612.41016": "skipped:EvolvingResearch(12/24、途中で条件を変えるとAIの調べものが前の条件を落とす)。本文を開けず、使ったモデル名・数字が要旨にない。次の回の③枠の候補",
+  "https://thenextweb.com/news/higgsfield-meta-muse-video-2-ai-video-native-audio": "skipped:Higgsfield が Meta の Muse Video 2 を追加(12/28)。動画の道具の追加だけで、同じ日に Muse の記事があるため",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": "skipped:Amazon Bedrock Managed Agents for OpenAI のプレビュー(12/28)。AWS で開発する会社向けで、中小企業の会社の人がやることにつながらない",
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": "skipped:Mistral の Vibe サンドボックスの侵入と認証情報の作り直しのお願い(12/28、報道)。公式ページを開いていない。開発者向けで、鍵の守り方は ai/promptlayer-api-key-leak と重なる"
 }
