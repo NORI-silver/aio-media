@@ -124,5 +124,11 @@
   "https://arxiv.org/abs/2612.41016": "skipped:EvolvingResearch(12/24、途中で条件を変えるとAIの調べものが前の条件を落とす)。本文を開けず、使ったモデル名・数字が要旨にない。次の回の③枠の候補",
   "https://thenextweb.com/news/higgsfield-meta-muse-video-2-ai-video-native-audio": "skipped:Higgsfield が Meta の Muse Video 2 を追加(12/28)。動画の道具の追加だけで、同じ日に Muse の記事があるため",
   "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": "skipped:Amazon Bedrock Managed Agents for OpenAI のプレビュー(12/28)。AWS で開発する会社向けで、中小企業の会社の人がやることにつながらない",
-  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": "skipped:Mistral の Vibe サンドボックスの侵入と認証情報の作り直しのお願い(12/28、報道)。公式ページを開いていない。開発者向けで、鍵の守り方は ai/promptlayer-api-key-leak と重なる"
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": "skipped:Mistral の Vibe サンドボックスの侵入と認証情報の作り直しのお願い(12/28、報道)。公式ページを開いていない。開発者向けで、鍵の守り方は ai/promptlayer-api-key-leak と重なる",
+  "https://www.anthropic.com/legal/privacy#2026-12-10": "written:ai/claude-training-opt-out-exception(12月10日版。9月10日版・2025年10月8日版と比べて、学習オフの例外は前から・12月は「会話またはアカウント」と自動の仕組みの一文が追加)",
+  "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy": "written:ai/claude-training-opt-out-exception(報道の出どころ。ポリシーは anthropic.com の版の履歴で確認)",
+  "https://support.claude.com/ja/articles/19289096": "merged:ai/claude-desktop-hidden-device-check(Anthropic の正式な説明。12/15〜27・個人向けの10%未満・Team/Enterprise/API は対象外・スマホにも似たコード・19.39161.8 以上で削除を追記)",
+  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/": "skipped:Gemini 4 Hydrogen・Carbon のコードが社員の認証情報で検証環境から持ち出された(12/24〜25、Google 12/29・8-K)。客のデータは影響なしで会社の人がやることは「何もしなくてよい」が中心、12/30 はブラウザがつながらず公式の画面を撮れなかった。続報(犯人・重みかどうか)が出たら再検討",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/": "skipped:Gemini Transcribe 1(12/10、8時間・93言語・話者8人は15分未満のみ)。発表が直近2〜3日でなく、日本語の対応と料金が発表に書かれていない。会議の文字起こしの活用記事にするなら候補",
+  "https://theindependentai.com/news/2026-12-30/chatgpt-pro-promotional-credits-expire": "skipped:ChatGPT Pro のプロモーションのクレジットが12/31に失効という話(X の投稿)。OpenAI の公式のページで確かめられない"
 }
