@@ -267,5 +267,12 @@
   "https://www.seroundtable.com/google-ads-unicode-42857.html": "skipped:広告の見出しに特殊な文字が入った例。実務への影響なし",
   "https://www.seroundtable.com/google-new-years-2027-fireworks-42867.html": "skipped:季節の話題",
   "https://www.seroundtable.com/recap-12-28-2026-42866.html": "skipped:日々のまとめ記事(個別の話題は別に判断)",
-  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": "skipped:新年の目標に検索を使う6つのコツ(利用者向けの紹介)。運営者の作業なし"
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": "skipped:新年の目標に検索を使う6つのコツ(利用者向けの紹介)。運営者の作業なし",
+  "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html": "written:google-ads-lead-form-eligibility(12/30。公式=Google 広告ヘルプ 16726130・17079814(英語に条件・18問・数か質かの章、日本語は古いまま・日本語の表は追加の条件の記載なし)、9423234、ポリシー 9472930(合計5万ドル超 または 1,000ドル超/全体15,000ドル超+広告主の確認、他通貨は月平均レートで換算)、広告主様の適格性確認 9703665。一次情報=4ページの日英読みくらべ・金額の書き方が3通り・当サイトのお問い合わせフォーム6項目をリードフォームの質問の枠に当てはめた。画面4枚は Claude in Chrome(Browser 1622))",
+  "https://developers.google.com/search/blog/2026/12/thank-you-2026": "skipped:年末のあいさつの投稿(本文がクラウドから読めず、新しい仕様・機能の発表は一覧に見当たらない)",
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": "skipped:2026年の発表60件のまとめ(新しい発表なし。年の総括は news/seo-aio-2026-review で扱った)",
+  "https://www.seroundtable.com/google-publisher-center-updates-42847.html": "skipped:Publisher Center(ニュース発行者向け)の更新。中小企業のサイトへの影響は小さい",
+  "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html": "skipped:AIモードの商品画像に場所のタグのテスト(テスト段階・日本で未確認)",
+  "https://www.seroundtable.com/google-shopping-participating-sites-42850.html": "skipped:EU だけのショッピング広告のカルーセル",
+  "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html": "skipped:「政府のサイトではありません」の広告ラベル(米国で見つかった表示・日本での表示は未確認)。広告の定期更新で確認"
 }
