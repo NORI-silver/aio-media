@@ -126,6 +126,7 @@
 - [広告予算の決め方|Google広告・Meta広告の費用と逆算方法](https://aio.shiokonbu.com/cost/ad-budget/): Google広告・Meta広告の予算の決め方を、許容CPAから逆算する方法で解説。課金のしくみ、日予算が多めに使われるルール、学習に必要な件数から見た最低ライン、代理店手数料の考え方まで、計算例つきで紹介します。
 
 ## ニュース・仕様変更
+- [Google広告リードフォームの条件|1,000ドルと広告主の確認](https://aio.shiokonbu.com/news/google-ads-lead-form-eligibility/): Google広告のヘルプが更新され、見出しを押すとすぐ申し込みフォームが開く形の条件(1,000ドル超の利用・広告主の確認・目標の設定)が明記されました。日本語ヘルプとのちがいと、自社の広告がどの形で出るかの見分け方を解説します。
 - [Google「量産記事より道具を」|AI時代に作るページの選び方](https://aio.shiokonbu.com/news/google-tools-over-mass-articles/): Googleのミューラー氏が、AIで量産できる記事には差がつかず、人が使って紹介したくなる道具のほうが強いと答えました。当サイトの診断ツールの数字と、作る道具の選び方・数え方を手順で解説します。
 - [Googleビジネスプロフィール停止が年末に急増|再開の手順と防ぎ方](https://aio.shiokonbu.com/news/google-business-profile-suspensions-december-2026/): 2026年12月23日ごろから、米国でGoogleビジネスプロフィールの停止が急に増えたと報じられました。住所を出したシェアオフィスやバーチャルオフィスに多い傾向です。停止されたときの再審査請求の手順と、止められないための点検をまとめます。
 - [Googleの長い質問の検索が3倍|Search Consoleで探して直す手順](https://aio.shiokonbu.com/news/google-longer-queries-search-console/): Googleで15語を超える検索が3倍になりました。Search Consoleで文章の形の検索語を正規表現で探し、続きの質問・条件つきの質問・ツールの質問に分けてページを直す手順を、2つのサイトの数字で解説します。
