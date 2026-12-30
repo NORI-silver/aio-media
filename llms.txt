@@ -40,6 +40,7 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [Claudeの学習オフの例外とは?12月の変更点と会社でやる3つ](https://aio.shiokonbu.com/ai/claude-training-opt-out-exception/): Claudeの個人向けプランは学習をオフにしても、安全審査の対象になった会話は学習に使われます。12月10日版で何が変わったかを旧版と比べ、会社で今週やる3つをまとめました。
 - [Claude Desktopの隠れた端末チェックとは?会社で今週やる5つ](https://aio.shiokonbu.com/ai/claude-desktop-hidden-device-check/): Claude Desktopが一部のアカウントでパソコンの部品や設定を細かく調べていたと研究者が報告し、12月28日の版でなくなりました。わかっていることと、会社で今週やる5つをまとめます。
 - [Museの規約にドイツで警告|会社で使う前に読む3つの条文](https://aio.shiokonbu.com/ai/muse-terms-germany-warning/): ドイツの消費者団体が12月28日、MetaのAIエージェントMuseの規約に警告を出しました。日本の利用者の規約にも同じ条文があるかを読みくらべ、会社で使う前に決めることをまとめます。
 - [1月に止まるAIモデル|GPT-4oのAPIは1月14日まで、会社の点検手順](https://aio.shiokonbu.com/ai/ai-model-shutdowns-january-2027/): OpenAIのAPIでgpt-4o・gpt-4o-mini・gpt-4.1が2027年1月14日に、Claude Opus 4.5が1月22日に止まります。サイトのAIチャットや外注ツールを会社で確かめる5つの手順をまとめます。

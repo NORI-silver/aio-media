@@ -20,6 +20,15 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
+    # AIタブ 2026-12-30(ai/claude-training-opt-out-exception・ai/claude-desktop-hidden-device-check の追記)。クラウドの Playwright(1000x800、未ログイン)。ヘルプは CSS を足して文字だけ表示
+    "anthropic-privacy-optout-2026-12": dict(crop=(185, 215, 800, 500), mask=[],
+        marks=[(258, 267, 405, 295, "設定で学習をオフにできる", (420, 222)), (194, 317, 482, 345, "審査の対象なら使う", (195, 474)), (194, 392, 792, 470, "AIが全体を見る", (560, 474))]),
+    "anthropic-privacy-optout-2026-09": dict(crop=(185, 215, 800, 425), mask=[],
+        marks=[(194, 293, 766, 346, "9月版は「会話」が審査の対象なら", (300, 350))]),
+    "anthropic-privacy-version-history": dict(crop=(595, 30, 990, 520), mask=[],
+        marks=[(640, 244, 845, 278, "今の版(12月10日)", (700, 200)), (640, 296, 775, 326, "ひとつ前(9月10日)", (700, 335))]),
+    "claude-fraud-test-help-ja": dict(crop=(110, 10, 895, 1010), mask=[],
+        marks=[(115, 85, 885, 190, "個人向けの10%未満・Team と Enterprise は対象外", (300, 190)), (115, 690, 885, 825, "必要より広いコードだった", (500, 650)), (115, 900, 885, 1005, "12月15〜27日・仕事のパソコンも", (470, 828))]),
     # AIタブ 2026-12-29(ai/claude-desktop-hidden-device-check)。クラウドの Playwright(1000x800、未ログイン)。GitHub と Claude の更新履歴・Claude Code の説明書は CSS を足して文字だけ表示
     "umber-report-update": dict(crop=(60, 400, 945, 735), mask=[],
         marks=[(78, 458, 722, 490, "20.3155.2 で削除", (730, 418)), (78, 500, 918, 646, "Mac と Windows の公式の配布物を検査", (300, 650)), (78, 660, 918, 712, "ほかの送信は調べ直していない", (500, 690))]),
