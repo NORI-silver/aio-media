@@ -40,6 +40,8 @@
 - [JavaScriptのサイトはAIに読まれる?SSRの必要性と確かめ方](https://aio.shiokonbu.com/aio/javascript-ai-crawlers/): JavaScriptで本文を表示するサイトは、GooglebotとAIクローラーで読まれ方が違います。CSRとSSRの違い、実験で確かめた結果、AIクローラーの調査データ、自分のサイトの確かめ方と対策を解説します。
 
 ## AIニュース・活用
+- [Copilotのライセンスは使われてる?更新前の使用状況レポートの見方](https://aio.shiokonbu.com/ai/copilot-usage-report-license-review/): Microsoft 365 Copilotを社員に配った会社が、更新の前に使われていないライセンスを見つける方法です。管理センターの使用状況レポートの開き方、数字の意味、12月の数え方の変更、割引が初年度だけの料金の注意をまとめます。
+- [AIの代理電話は切ってよい?韓国の指針とお店の備え方](https://aio.shiokonbu.com/ai/korea-ai-agent-call-guidelines/): 韓国政府は2026年12月30日、利用者の代わりに電話するAIエージェントへの公的機関の受け方の指針を出しました。名のらない・くり返し・暴言なら切ってよい、本人確認が要る質問は答えないなど。日本のお店が今週決めておくことをまとめます。
 - [Claudeの学習オフの例外とは?12月の変更点と会社でやる3つ](https://aio.shiokonbu.com/ai/claude-training-opt-out-exception/): Claudeの個人向けプランは学習をオフにしても、安全審査の対象になった会話は学習に使われます。12月10日版で何が変わったかを旧版と比べ、会社で今週やる3つをまとめました。
 - [Claude Desktopの隠れた端末チェックとは?会社で今週やる5つ](https://aio.shiokonbu.com/ai/claude-desktop-hidden-device-check/): Claude Desktopが一部のアカウントでパソコンの部品や設定を細かく調べていたと研究者が報告し、12月28日の版でなくなりました。わかっていることと、会社で今週やる5つをまとめます。
 - [Museの規約にドイツで警告|会社で使う前に読む3つの条文](https://aio.shiokonbu.com/ai/muse-terms-germany-warning/): ドイツの消費者団体が12月28日、MetaのAIエージェントMuseの規約に警告を出しました。日本の利用者の規約にも同じ条文があるかを読みくらべ、会社で使う前に決めることをまとめます。

@@ -130,5 +130,15 @@
   "https://support.claude.com/ja/articles/19289096": "merged:ai/claude-desktop-hidden-device-check(Anthropic の正式な説明。12/15〜27・個人向けの10%未満・Team/Enterprise/API は対象外・スマホにも似たコード・19.39161.8 以上で削除を追記)",
   "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/": "skipped:Gemini 4 Hydrogen・Carbon のコードが社員の認証情報で検証環境から持ち出された(12/24〜25、Google 12/29・8-K)。客のデータは影響なしで会社の人がやることは「何もしなくてよい」が中心、12/30 はブラウザがつながらず公式の画面を撮れなかった。続報(犯人・重みかどうか)が出たら再検討",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/": "skipped:Gemini Transcribe 1(12/10、8時間・93言語・話者8人は15分未満のみ)。発表が直近2〜3日でなく、日本語の対応と料金が発表に書かれていない。会議の文字起こしの活用記事にするなら候補",
-  "https://theindependentai.com/news/2026-12-30/chatgpt-pro-promotional-credits-expire": "skipped:ChatGPT Pro のプロモーションのクレジットが12/31に失効という話(X の投稿)。OpenAI の公式のページで確かめられない"
+  "https://theindependentai.com/news/2026-12-30/chatgpt-pro-promotional-credits-expire": "skipped:ChatGPT Pro のプロモーションのクレジットが12/31に失効という話(X の投稿)。OpenAI の公式のページで確かめられない",
+  "https://www.korea.kr/news/policyNewsView.do?newsId=148979038": "written:ai/korea-ai-agent-call-guidelines",
+  "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796022": "written:ai/korea-ai-agent-call-guidelines(報道資料。週の利用者 約2.3万→約117万人は政府の数字。添付の指針本文は未読)",
+  "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up": "written:ai/korea-ai-agent-call-guidelines(きっかけの報道。アプリ名は政府の本文になく使わなかった)",
+  "https://learn.microsoft.com/ja-jp/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage": "written:ai/copilot-usage-report-license-review",
+  "https://mc.merill.net/message/MC1593018": "written:ai/copilot-usage-report-license-review(管理者向けのお知らせの公開の写し。12/15 ライセンスの数え方の変更)",
+  "https://www.eweek.com/news/microsoft-365-copilot-usage-reports": "written:ai/copilot-usage-report-license-review(きっかけの報道)",
+  "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers": "merged:ai/claude-opus-5-6-sonnet-5-6(Opus 5.6 のデータ保持。公式の変更履歴と API の説明でくわしい条件を確かめて追記)",
+  "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist": "skipped:Aligned Institute のAIの業者選びのチェックキット(12/28、MIT)。大企業の情報セキュリティ・保険の担当向けで、中小企業の会社の人がやることにつながりにくい。公式のリポジトリは開いていない",
+  "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30": "skipped:SpaceX(xAI)が Claude の答えで Grok を学習させたという NYT の報道(12/30)。公式の発表がなく、会社の人がやることにつながらない",
+  "https://ai.info/news/kakao-hearts-ai-agent-kakaotalk-closed-beta": "skipped:Kakao の Hearts エージェントの限定テスト(12/30)。韓国の一部の人だけで、公式ページを確かめていない"
 }
