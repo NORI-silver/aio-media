@@ -274,5 +274,15 @@
   "https://www.seroundtable.com/google-publisher-center-updates-42847.html": "skipped:Publisher Center(ニュース発行者向け)の更新。中小企業のサイトへの影響は小さい",
   "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html": "skipped:AIモードの商品画像に場所のタグのテスト(テスト段階・日本で未確認)",
   "https://www.seroundtable.com/google-shopping-participating-sites-42850.html": "skipped:EU だけのショッピング広告のカルーセル",
-  "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html": "skipped:「政府のサイトではありません」の広告ラベル(米国で見つかった表示・日本での表示は未確認)。広告の定期更新で確認"
+  "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html": "skipped:「政府のサイトではありません」の広告ラベル(米国で見つかった表示・日本での表示は未確認)。広告の定期更新で確認",
+  "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html": "written:google-ads-restricted-certification-account-pause",
+  "https://support.google.com/adspolicy/answer/19018884": "written:google-ads-restricted-certification-account-pause(公式のお知らせ、12/30投稿・日本語版あり)",
+  "https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html": "skipped:ChatGPT Business Hub の名前の変更は60日に1回(ヘルプ更新)。店舗は米国の既存の掲載だけ・日本語ヘルプが開けず日本の会社が使えるか未確認のまま。日本で確認できたら Business Hub の記事にまとめる",
+  "https://www.seroundtable.com/google-reverting-site-move-42862.html": "skipped:ミューラー氏「1年後にドメインを戻すのは可能だがリスク」(Reddit)。前からの指針の繰り返しで、移転の記事に足す一般論だけ。サイト移転の記事を書くときに引用",
+  "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html": "skipped:広告グループ単位の自動入札(報道)。広告の定期更新(1/1)で ads/smart-bidding に足すか確認",
+  "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html": "skipped:AIが選別した電話リードの表示(見つかった段階)。広告の定期更新で確認",
+  "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html": "skipped:Gemini が数か月前から Google 広告につながっていた話(報道・公式の日本向け説明なし)。AIタブ・広告の定期更新の候補",
+  "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html": "skipped:Doodle(実務に関係なし)",
+  "https://www.seroundtable.com/apples-labonnes-markets-google-seo-42859.html": "skipped:米国の個別の事例の話題",
+  "https://www.seroundtable.com/google-weird-questionable-github-42871.html": "skipped:GitHub のドメインに怪しいページが多いという Google の発言。一般のサイト運営者のやることがない"
 }
