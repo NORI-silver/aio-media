@@ -1,6 +1,6 @@
 {
  "_説明": "tools/news_watch.py が自動で作る。手で直さない。",
- "checked": "2026-12-30T06:13:12Z",
+ "checked": "2026-12-31T21:22:10Z",
  "sources": {
   "google-search-central": {
    "ok": true,
@@ -920,15 +920,6 @@
    "url": "https://developers.google.com/search/blog/2026/09/search-central-live-mexico-and-colombia",
    "published": "2026-09-08T00:00:00Z",
    "summary": "Leer en español",
-   "first_seen": "2026-11-09T09:45:34Z"
-  },
-  {
-   "source": "google-ads",
-   "source_name": "Google 公式ブログ(広告・コマース)",
-   "title": "Build a measurement stack you can rely on to steer your campaigns.",
-   "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-measurement-stack/",
-   "published": "2026-09-02T17:00:00Z",
-   "summary": "In this Ads Decoded episode, we discuss how to assess marketing campaigns with attribution, incrementality, and media mix models.",
    "first_seen": "2026-11-09T09:45:34Z"
   }
  ]
