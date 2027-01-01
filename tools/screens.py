@@ -20,6 +20,10 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
+    # ニュース 2027-01-01(news/remove-low-quality-pages-noindex-404)。12/3 撮影の gsc-index-reasons の画像から、404 と noindex の行だけを切り出して作り直した(元の撮った画像は残っていないため)
+    "gsc-remove-reasons": dict(crop=(0, 0, 1036, 238), mask=[],
+        marks=[(8, 132, 1028, 182, "消した(404)と Google が確かめたページ", (300, 118)),
+               (8, 186, 1028, 236, "noindex を Google が読んだページ", (300, 190))]),
     # AIタブ 2026-12-31(Claude in Chrome、1440x778)
     "korea-ai-call-news": dict(crop=(205, 60, 950, 610), mask=[],
         marks=[(212, 262, 945, 372, "AIと名のらない・くり返し・暴言なら相談員が切ってよい", (230, 368)),

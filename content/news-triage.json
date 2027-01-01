@@ -284,5 +284,8 @@
   "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html": "skipped:Gemini が数か月前から Google 広告につながっていた話(報道・公式の日本向け説明なし)。AIタブ・広告の定期更新の候補",
   "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html": "skipped:Doodle(実務に関係なし)",
   "https://www.seroundtable.com/apples-labonnes-markets-google-seo-42859.html": "skipped:米国の個別の事例の話題",
-  "https://www.seroundtable.com/google-weird-questionable-github-42871.html": "skipped:GitHub のドメインに怪しいページが多いという Google の発言。一般のサイト運営者のやることがない"
+  "https://www.seroundtable.com/google-weird-questionable-github-42871.html": "skipped:GitHub のドメインに怪しいページが多いという Google の発言。一般のサイト運営者のやることがない",
+  "https://www.seroundtable.com/google-ai-content-removal-42875.html": "written:remove-low-quality-pages-noindex-404(ミューラー氏 Bluesky 12/30。pet の /joto/ を消した後の表示と URL 検査7本で実測)",
+  "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html": "skipped:ChatGPT の引用元に Google の AI 用の参照URL(googsrc=ai-uk)がまざる話。英国の Google だけの印で、日本のサイトの実務に影響なし・OpenAI の説明なし",
+  "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html": "skipped:ChatGPT 広告で Instagram の URL が使えなくなった(報道)。日本で ChatGPT 広告を出す広告主はまだ少なく、広告の定期更新で扱う"
 }
