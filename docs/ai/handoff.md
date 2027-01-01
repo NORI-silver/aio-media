@@ -94,3 +94,4 @@
 - 2026-11-22 / Claude / どのAIでも同じ作業ができるように docs/ai/ と GEMINI.md を用意 / このPR / —
 - 2026-12-12 / Claude / 広告の定期更新(11日の回):P-MAXのランディングページ画像の初期値オン(12/4)の手順、ChatGPT広告の事例の数字と89か国、AIの答えの中の広告の対象12か国と完全一致/フレーズ一致の条件 / 下のPR / 次回は21日。Meta の決算(2027年1月)・ChatGPT広告の日本の数字
 - 2026-12-25 / Claude / お問い合わせ・ご依頼フォーム(/contact/)を追加。Worker /api/contact → Apps Script → 運営者の Gmail。送り先アドレスは公開しない / 下のPR / Nori さんが Apps Script を置き、GitHub Secret CONTACT_WEBHOOK を入れて Deploy worker を動かすまでは「準備中」表示
+- 2027-01-01 / Claude / 広告の定期更新(1日の回):新記事 ads/call-only-ads-migration(電話専用広告の2027年2月終了と移し方)、ai-search-ads に ChatGPT 広告の上限入札の終了(1/4の週)と切りかえ手順、us-ad-ai-features・lead-quality を更新 / 下のPR / 次回は11日。2月の終了日が出たら追記、Meta の決算(1月末)

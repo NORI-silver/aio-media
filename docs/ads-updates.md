@@ -34,6 +34,7 @@
 
 - Google の AI による概要・AI モードの「中」の広告が日本で始まるか(今は英語のみ)
 - 動的検索広告の AI Max への自動切り替え(2027年2月から)
+- 電話専用広告の表示終了(2027年2月。日付が出たら ads/call-only-ads-migration を直す)・AI-qualified call leads の日本対応
 - ChatGPT の広告の日本の成果の数字・料金表・日本で自分で申しこめるか、Sponsored Business Agents の提供国
 - Google の featured actions(ベータ)の提供国
 - Meta の次の決算(2027年1月ごろ)の Advantage+ の数字
@@ -45,3 +46,4 @@
 | 2026-12-03 | 新記事 ads/ai-max・ads/ai-search-ads・ads/us-ad-ai-features、Meta 決算の数字(PR #63) |
 | 2026-12-12(11日の回) | 新記事なし。performance-max に「12/4から新しいP-MAXはランディングページ画像がオン」とオフの手順・判断表・FAQ。us-ad-ai-features と ai-search-ads に ChatGPT 広告の事例の数字(だれが測ったか付き)・89か国・Sponsored Business Agents、Google の featured actions(ベータ)、AI の答えの中の広告の対象12か国・完全一致/フレーズ一致の条件・成果が分けて見られない点。推奨の消し方の期間指定は公式発表がないので見送り |
 | 2026-12-21(21日の回) | 新記事 ads/lead-quality(営業・いたずらの問い合わせを減らす:Google のリードフォームの「電話番号の確認を必須にする」と選別用の質問の手順、Meta の確認画面つきフォームと Conversion Leads の条件(月200件など)、「有望な見込み顧客」の取りこみ、有望1件あたりの費用での判断)。12/16 の Google の公式ブログがきっかけ。us-ad-ai-features に ChatGPT 広告の第三者の研究(購入率0.37%対検索広告1.17%、査読前)と Sponsored Business Agents の会話の中身が渡らない点。P-MAX の学習のヘルプ改訂(12/10)は既存記事と食いちがいがないので確認のみ。AI Brief・Merchant Center の「最大◯%」禁止は次回以降 |
+| 2027-01-01(1日の回) | 新記事 ads/call-only-ads-migration(電話専用広告が2027年2月に表示終了:広告タイプの列での探し方、電話番号アセット・レスポンシブ検索広告・「広告経由の通話数」の日本語の画面の名前での手順、電話ボタンの形で出る4条件、何秒以上を成果にするかの決め方、古い広告を消す判断表、住所アセットの番号に行く失敗)。ai-search-ads に ChatGPT 広告の Max Bid・Max CPC が1月4日の週に終わる件(目標は平均で上限ではない、直近の実際の平均を目標に)。us-ad-ai-features の表に米国の AI-qualified call leads(米国・カナダの録音だけ、日本は使えない)と今月やること2つ。lead-quality の FAQ を公式ヘルプの出典に。Shopping の探索入札(1/18)・Merchant Center の画像の自動補正(1/14)・AI 生成アセットの一括削除は次回以降。画面は Chrome がつながらず撮れず |
