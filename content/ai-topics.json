@@ -140,5 +140,16 @@
   "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers": "merged:ai/claude-opus-5-6-sonnet-5-6(Opus 5.6 のデータ保持。公式の変更履歴と API の説明でくわしい条件を確かめて追記)",
   "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist": "skipped:Aligned Institute のAIの業者選びのチェックキット(12/28、MIT)。大企業の情報セキュリティ・保険の担当向けで、中小企業の会社の人がやることにつながりにくい。公式のリポジトリは開いていない",
   "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30": "skipped:SpaceX(xAI)が Claude の答えで Grok を学習させたという NYT の報道(12/30)。公式の発表がなく、会社の人がやることにつながらない",
-  "https://ai.info/news/kakao-hearts-ai-agent-kakaotalk-closed-beta": "skipped:Kakao の Hearts エージェントの限定テスト(12/30)。韓国の一部の人だけで、公式ページを確かめていない"
+  "https://ai.info/news/kakao-hearts-ai-agent-kakaotalk-closed-beta": "skipped:Kakao の Hearts エージェントの限定テスト(12/30)。韓国の一部の人だけで、公式ページを確かめていない",
+  "https://github.com/openai/codex/issues/71902": "written:ai/codex-app-git-diff-analytics-bug",
+  "https://x.com/thsottiaux/status/2138705110570336332": "written:ai/codex-app-git-diff-analytics-bug(Codex の責任者の投稿。当サイトから開けず、MLQ.ai・Gridinsoft の報道の引用で確かめた)",
+  "https://blog.gridinsoft.com/codex-sent-code-analytics-off/": "written:ai/codex-app-git-diff-analytics-bug(報道。Mooth の Mac での試しと対象プランはこの記事の説明として書いた)",
+  "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": "written:ai/codex-app-git-diff-analytics-bug(Mooth の報告。当サイトから開けず、報道の引用だけ使った)",
+  "https://ai.google.dev/gemini-api/docs/pricing#2027-01-01": "written:ai/gemini-3-8-flash-price-increase(3.8 Flash・3.6 Flash が1/1から2倍、Gemini 4 のキャッシュ書きこみが1/12から1.25倍)",
+  "https://dev.to/helmhubtools/gemini-38-flash-api-prices-double-on-january-1-2027-what-it-costs-and-what-else-changes-in-27ll": "written:ai/gemini-3-8-flash-price-increase(きっかけのまとめ記事。数字は公式の料金表で確かめた)",
+  "https://liebreichsoftware.com/studien/openai-jan-2027-deprecation-census": "merged:ai/ai-model-shutdowns-january-2027(193リポジトリの48.2%に止まるモデル名。点検サービスを売る会社の調査で、無作為ではないと明記)",
+  "https://spacexsi.com/news/grok-5": "skipped:Grok 5 のベータ(12/31、SpaceXSI)。申しこみ制で、日本で使えるか・対象プランが発表に書かれていない。会社の人が今週やることにつながらず、この回はブラウザがつながらず画面も撮れなかった。一般に使えるようになったら①枠の候補",
+  "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord": "skipped:AI の会社が外部の安全監査を受ける米国の合意(12/31、報道)。会社の人がやることにつながらない",
+  "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631": "skipped:Anthropic にも Gemini のコード流出と同じころ侵入の試み(Reuters、関係者の話)。公式の発表がなく、影響もなかったとされる",
+  "https://www.aiaffairs.com/technology/alibaba-qwen-image-3-5-long-edit-chains-developers/": "skipped:Alibaba の Qwen-Image-3.5(12/30〜31)。開発者向けの画像モデルで、日本の会社の使い方と料金を公式で確かめていない"
 }
