@@ -287,5 +287,11 @@
   "https://www.seroundtable.com/google-weird-questionable-github-42871.html": "skipped:GitHub のドメインに怪しいページが多いという Google の発言。一般のサイト運営者のやることがない",
   "https://www.seroundtable.com/google-ai-content-removal-42875.html": "written:remove-low-quality-pages-noindex-404(ミューラー氏 Bluesky 12/30。pet の /joto/ を消した後の表示と URL 検査7本で実測)",
   "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html": "skipped:ChatGPT の引用元に Google の AI 用の参照URL(googsrc=ai-uk)がまざる話。英国の Google だけの印で、日本のサイトの実務に影響なし・OpenAI の説明なし",
-  "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html": "skipped:ChatGPT 広告で Instagram の URL が使えなくなった(報道)。日本で ChatGPT 広告を出す広告主はまだ少なく、広告の定期更新で扱う"
+  "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html": "skipped:ChatGPT 広告で Instagram の URL が使えなくなった(報道)。日本で ChatGPT 広告を出す広告主はまだ少なく、広告の定期更新で扱う",
+  "https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent": "written:google-agent-bot-protection(英語11/17・日本語12/8更新のガイド、IPの一覧12/30更新。当サイトのフォームを Google-Agent の UA で送る試し)",
+  "https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/": "skipped:Search Console 12月のまとめ動画の報道。中身は生成AIレポート・API・コア/スパムで既存記事に書いたもの。Google-Agent のガイドだけ拾って新記事にした",
+  "https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html": "skipped:ミューラー氏が元日も回答している話題(実務なし)",
+  "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html": "skipped:Doodle(実務に関係なし)",
+  "https://www.seroundtable.com/video-01-01-2027-42882.html": "skipped:週のまとめ動画(個別の話題は仕分け済み)",
+  "https://www.seroundtable.com/recap-12-31-2026-42880.html": "skipped:12/31のまとめ。Google の llms.txt 957件・非公式 MCP のミューラー氏発言・ChatGPT の大きな画像・広告の自然検索風デザインのテストは、公式の発表がないか既存記事と重なるため見送り"
 }

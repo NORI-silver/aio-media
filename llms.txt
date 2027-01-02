@@ -134,6 +134,7 @@
 - [広告予算の決め方|Google広告・Meta広告の費用と逆算方法](https://aio.shiokonbu.com/cost/ad-budget/): Google広告・Meta広告の予算の決め方を、許容CPAから逆算する方法で解説。課金のしくみ、日予算が多めに使われるルール、学習に必要な件数から見た最低ライン、代理店手数料の考え方まで、計算例つきで紹介します。
 
 ## ニュース・仕様変更
+- [Google-Agentとは?AIエージェントをボット対策で止めない設定](https://aio.shiokonbu.com/news/google-agent-bot-protection/): Google-Agentは利用者に頼まれてサイトを操作するGoogleのAIです。robots.txtは効かず、止めるのはCloudflareやサーバーの国外制限。確かめ方と許可の手順を、当サイトの送信テストつきで解説します。
 - [薄いページの消し方|noindex・404・robots.txtの正しい使い分け](https://aio.shiokonbu.com/news/remove-low-quality-pages-noindex-404/): AIで量産したページを検索から外すには、noindexか404で消し、robots.txtで止めないことが大事です。Googleのミューラー氏の回答と、消したページが3週間後も検索に残った実測から、正しい手順を解説します。
 - [Google広告、認定なしの制限付き広告でアカウント停止|1月から](https://aio.shiokonbu.com/news/google-ads-restricted-certification-account-pause/): Google広告は2027年1月から、認定が必要な広告を認定なしで出すアカウントをまるごと一時停止します。日本で認定が要る5つの業種、1月30日までの点検の手順、広告を消すだけでは解除されない点を解説します。
 - [Google広告リードフォームの条件|1,000ドルと広告主の確認](https://aio.shiokonbu.com/news/google-ads-lead-form-eligibility/): Google広告のヘルプが更新され、見出しを押すとすぐ申し込みフォームが開く形の条件(1,000ドル超の利用・広告主の確認・目標の設定)が明記されました。日本語ヘルプとのちがいと、自社の広告がどの形で出るかの見分け方を解説します。
