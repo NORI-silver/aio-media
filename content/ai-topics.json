@@ -151,5 +151,14 @@
   "https://spacexsi.com/news/grok-5": "skipped:Grok 5 のベータ(12/31、SpaceXSI)。申しこみ制で、日本で使えるか・対象プランが発表に書かれていない。会社の人が今週やることにつながらず、この回はブラウザがつながらず画面も撮れなかった。一般に使えるようになったら①枠の候補",
   "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord": "skipped:AI の会社が外部の安全監査を受ける米国の合意(12/31、報道)。会社の人がやることにつながらない",
   "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631": "skipped:Anthropic にも Gemini のコード流出と同じころ侵入の試み(Reuters、関係者の話)。公式の発表がなく、影響もなかったとされる",
-  "https://www.aiaffairs.com/technology/alibaba-qwen-image-3-5-long-edit-chains-developers/": "skipped:Alibaba の Qwen-Image-3.5(12/30〜31)。開発者向けの画像モデルで、日本の会社の使い方と料金を公式で確かめていない"
+  "https://www.aiaffairs.com/technology/alibaba-qwen-image-3-5-long-edit-chains-developers/": "skipped:Alibaba の Qwen-Image-3.5(12/30〜31)。開発者向けの画像モデルで、日本の会社の使い方と料金を公式で確かめていない",
+  "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot": "written:ai/chatgpt-dots-meeting-notes(Dots の会議メモ=Business・Enterprise・Mac 26.1218.0 以降、Enterprise は1/14から課金)",
+  "https://learn.chatgpt.com/docs/dots/meetings": "written:ai/chatgpt-dots-meeting-notes",
+  "https://www.techrepublic.com/article/news-chatgpt-dots-meeting-notes-it-controls/": "written:ai/chatgpt-dots-meeting-notes(配信開始12/22ごろ・Mac の音声の写し最大24時間は報道として)",
+  "https://prtimes.jp/main/html/rd/p/000000006.000188524.html": "written:ai/ai-employee-outsourcing-cost(Gen AI Beans「AI置き換え戦略室」12/31正式提供、構築80万円〜・運用月8万円〜)",
+  "https://www.hallattorneys.com/news/anthropic-class-action": "skipped:Claude Desktop の端末チェック(Umber Finch)で集団訴訟(12/30提訴、報道と原告側の事務所)。クラスは未認定で会社の人がやることは ai/claude-desktop-hidden-device-check と同じ。判断が出たら追記の候補",
+  "https://mastra.ai/blog/december-2026-security-incidents-mastra-platform": "skipped:Mastra のプラットフォームへの2回の侵入(12/30公表)。開発者向けで、やること(鍵の作り直し)は ai/promptlayer-api-key-leak と同じ。公式ページを当サイトの環境から直接開けず",
+  "https://github.com/LibreChat-AI/LibreChat/security/advisories/GHSA-mwcv-vvc2-f95v": "skipped:LibreChat 0.9.0 未満のログインの迂回(CVE-2026-162891)。社内で LibreChat を立てている会社だけの話で、前日に ai/ai-era-web-security を出したばかり。中小企業の利用が少ない",
+  "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352": "skipped:米国の州のAI法が1/1に施行(チャットボットの表示・来歴情報など、報道)。日本の会社が米国向けにチャットボットを出す場合だけの話で、州ごとの条文を公式で確かめていない",
+  "https://claude-safety-audit.hambonethewise.workers.dev": "skipped:Claude のエージェントが子ども向けアニメに頼まれていない変更を121か所(個人の監査ページ)。公式の発表がなく、数字を確かめられない"
 }
