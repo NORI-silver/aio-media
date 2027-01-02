@@ -142,6 +142,19 @@ def main():
     (ng if missing else ok).append("robots.txt のAIクローラー許可" + (f" がない: {missing}" if missing else ""))
     for f in ("llms.txt", "llms-full.txt", "feed.xml", "CNAME"):
         (ok if os.path.exists(os.path.join(ROOT, f)) else ng).append(f + ("" if os.path.exists(os.path.join(ROOT, f)) else " がない"))
+    # 運営者の個人名・GitHub のユーザー名をサイトに出さない(2027-01-02 運営者の依頼)。
+    # 記事の元(content/)と、公開されるファイル(html・txt・xml・json)を調べる
+    name_re = re.compile(r"(?i)\bnori\b|nori-silver")
+    hits = []
+    for d, dirs, files in os.walk(ROOT):
+        dirs[:] = [x for x in dirs if not x.startswith(".") and x not in ("docs", "tools", "worker", "node_modules")]
+        for fn in files:
+            if fn.endswith((".html", ".txt", ".xml", ".md", ".json", ".webmanifest")):
+                fp = os.path.join(d, fn)
+                if name_re.search(open(fp, encoding="utf-8", errors="ignore").read()):
+                    hits.append(os.path.relpath(fp, ROOT))
+    hits = [h for h in hits if h not in ("AGENTS.md", "CLAUDE.md", "GEMINI.md")]
+    (ng if hits else ok).append("運営者の個人名をサイトに出さない" + (f": {hits}" if hits else ""))
     if not SITE.get("launched"):
         warn.append("公開前モード(site.json の launched が false): 全ページ noindex。公開するときに true にする")
     ok.append(f"{n_pages} ページ(うち記事 {n_articles} 本)を確認")
