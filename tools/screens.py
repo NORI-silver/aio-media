@@ -20,6 +20,10 @@ AVATAR = (748, 6, 794, 58)  # Google 系の画面の右上のアカウントの�
 
 # 名前: crop=(x0,y0,x1,y1), mask=[(x0,y0,x1,y1)], marks=[(x0,y0,x1,y1,"説明"[, (札のx,札のy)])]
 SHOTS = {
+    # AIタブ 2027-01-02(ai/ai-employee-outsourcing-cost)。クラウドの Playwright(1000x800、未ログイン。GitHub の CSS が読めず文字だけ表示)
+    "github-ai-news-rules": dict(crop=(0, 0, 1000, 486), mask=[],
+        marks=[(40, 128, 994, 174, "1日3本。濃い記事がそろわない日は減らして理由を書く", (360, 212)),
+               (2, 452, 362, 478, "同じ日に同じ会社が3本にならないように", (380, 452))]),
     # ニュース 2027-01-01(news/remove-low-quality-pages-noindex-404)。12/3 撮影の gsc-index-reasons の画像から、404 と noindex の行だけを切り出して作り直した(元の撮った画像は残っていないため)
     "gsc-remove-reasons": dict(crop=(0, 0, 1036, 238), mask=[],
         marks=[(8, 132, 1028, 182, "消した(404)と Google が確かめたページ", (300, 118)),
