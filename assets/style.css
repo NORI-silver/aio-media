@@ -206,7 +206,10 @@ a.chip:hover{filter:brightness(.97);color:var(--c,var(--brand))}
 .table{overflow-x:auto;margin:0 0 1.4em;border:1px solid var(--line);border-radius:var(--r-sm);-webkit-overflow-scrolling:touch}
 table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.7}
 th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
-th{background:var(--soft);color:var(--ink);font-weight:700;white-space:nowrap}
+th{background:var(--soft);color:var(--ink);font-weight:700}
+/* スマホで列が1文字幅に縮んで縦書きのように崩れないよう、列に最低の幅をもたせる(はみ出す分は横スクロール) */
+th,td{min-width:7em}
+th:first-child,td:first-child{min-width:6.5em}
 tr:last-child td{border-bottom:0}
 td+td,th+th{border-left:1px solid var(--line)}
 pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:var(--r-sm);overflow-x:auto;font-size:.85rem;line-height:1.65}
